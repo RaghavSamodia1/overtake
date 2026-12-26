@@ -38,7 +38,7 @@ main.text{max-width:680px;margin:auto;padding:36px 20px 24px}
 .lead>p:first-child{font-size:20px;line-height:1.5}
 .toc{background:var(--tint);padding:18px 22px;margin:0 0 30px}
 .toc p{font-weight:600;margin:0 0 6px}.toc ol{margin:0;padding-inline-start:20px}.toc li{padding:4px 0}
-.scroll{overflow-x:auto;margin:22px 0}
+.scroll,.stack{margin:22px 0}.scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}
 th,td{text-align:start;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule)}
 th{font-size:14px;color:var(--soft);font-weight:600}
