@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renault Group product explorer: Overtake</title>
+<meta name="description" content="Renault, Dacia and Alpine, plus the Nissans and Mitsubishis built on their cars. Age, platform, price, engines, sales and what comes next for each one, in Europe, Türkiye, South America, India and South Korea. Cars that share their hardware are grouped, so you can see what a badge changes and what it doesn&#x27;t."><meta name="author" content="Raghav Samodia">
+<link rel="canonical" href="https://raghavsamodia1.github.io/overtake/explorer/renault/">
+<link rel="alternate" type="application/rss+xml" title="Overtake" href="https://raghavsamodia1.github.io/overtake/feed.xml">
+<meta property="og:site_name" content="Overtake"><meta property="og:type" content="website"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Renault Group product explorer: Overtake"><meta property="og:description" content="Renault, Dacia and Alpine, plus the Nissans and Mitsubishis built on their cars. Age, platform, price, engines, sales and what comes next for each one, in Europe, Türkiye, South America, India and South Korea. Cars that share their hardware are grouped, so you can see what a badge changes and what it doesn&#x27;t."><meta property="og:url" content="https://raghavsamodia1.github.io/overtake/explorer/renault/">
+<meta property="og:image" content="https://raghavsamodia1.github.io/overtake/assets/cards/explorer-renault.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Renault Group product explorer: Overtake">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#14192b,#e8ecf6);--soft:light-dark(#525a70,#a9b3cc);--band:#0b1f4b;--panel:light-dark(#fff,#0f1a38);--tint:light-dark(#eef1f8,#0f1a38);--rule:light-dark(#d5dae6,#2a3860);--ev:light-dark(#e0115f,#ee3f80);--ice:light-dark(#2f62c9,#4f86e8);--both:#c98500;--link:light-dark(#b30c4b,#ff7fae);--bar:light-dark(#b9c3da,#3b4d7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:.6em 0;max-width:68ch}
+a{color:var(--link)}
+.w{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,3vw,32px)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+[hidden]{display:none!important}
+header{background:var(--band);color:#fff;padding-block:clamp(28px,5vw,52px) 0}
+h1{font-size:clamp(30px,5vw,50px);font-weight:800;max-width:19ch}
+header p{color:#d3dbef;font-size:17px;max-width:62ch}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin:26px 0 0;padding:0}
+.keys div{border-top:1px solid #3a4f86;padding-top:10px}
+.keys dt{font:700 clamp(26px,3.4vw,38px)/1.1 "Red Hat Display",sans-serif}
+.keys dd{margin:4px 0 0;color:#d3dbef;font-size:14px;line-height:1.4}
+nav{display:flex;gap:4px;margin-top:28px;overflow-x:auto}
+nav a{flex:none;color:#d3dbef;text-decoration:none;font-weight:500;padding:11px 18px;border-radius:8px 8px 0 0;min-height:44px}
+nav a:hover{background:#17306b}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+nav a:focus-visible{outline-offset:-4px;outline-color:#fff}
+main{padding-block:24px 56px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:22px}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--soft);flex:1 1 150px;max-width:230px}
+select,input[type=search]{height:44px;width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--panel);padding:0 10px;font-size:16px;color:var(--ink)}
+.btn,.go{min-height:44px;border:1px solid var(--rule);background:var(--panel);border-radius:8px;padding:0 16px;font-weight:500;cursor:pointer}
+.btn:hover,.go:hover{border-color:var(--ink)}
+.count{color:var(--soft);font-size:14px;margin:0 0 14px}
+h2{font-size:clamp(23px,3vw,30px);font-weight:800;margin-bottom:6px}
+.lede{color:var(--soft);margin:0 0 20px}
+/* findings */
+article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 48px;padding-block:30px;border-top:1px solid var(--rule);align-items:start}
+article:first-of-type{border-top:0;padding-top:8px}
+article h3{font-size:clamp(20px,2.5vw,26px);font-weight:800;max-width:26ch}
+.cav{font-size:14.5px;color:var(--soft)}
+.go{margin-top:6px}
+.vis{background:var(--tint);border-radius:12px;padding:20px}
+.bars{display:grid;gap:14px}
+.b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:15px}
+.b i{grid-row:2;grid-column:1/-1;height:12px;width:var(--w);background:var(--ice);border-radius:0 4px 4px 0;min-width:3px}
+.b i.c1{background:var(--ev)}
+.b b{text-align:right}
+.mini{width:100%;border-collapse:collapse;font-size:15px}
+.mini th,.mini td{padding:7px 0 7px 12px;text-align:right;border-bottom:1px solid var(--rule);font-weight:400;font-variant-numeric:tabular-nums}
+.mini th:first-child,.mini td:first-child{text-align:left;padding-left:0}
+.mini th{color:var(--soft);font-size:14px}
+.mini b{font-weight:700}.mini.l td:first-child{padding-right:20px;line-height:1.4}
+.failed{background:var(--tint);border-radius:12px;padding:24px;margin:20px 0 0}
+.failed dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:14px 0 0}
+.failed dt{font-weight:700}.failed dd{margin:4px 0 0}
+/* legend */
+.leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:0 0 8px;padding:0;list-style:none}
+.leg li{display:flex;gap:7px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block}
+.ice{background:var(--ice)}.both{background:var(--both)}.ev{background:var(--ev)}
+/* map */
+#chart{display:block;width:100%;height:clamp(420px,62vh,620px);overflow:visible}
+#chart text{fill:var(--soft);font-size:13px}
+#chart text.l{fill:var(--ink);font-weight:500;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+#chart line{stroke:var(--rule)}
+#chart circle{stroke:var(--bg);stroke-width:2;cursor:pointer;fill-opacity:.85}
+#chart g:focus-visible{outline:none}#chart g:focus-visible circle,#chart g:hover circle{stroke:var(--ink);fill-opacity:1}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:9px 12px;font-size:14px;line-height:1.4;max-width:260px}
+#tip b{display:block}
+/* siblings */
+details.tune{border:1px solid var(--rule);border-radius:12px;padding:0 18px;margin-bottom:24px}
+summary{cursor:pointer;padding:12px 0;font-weight:500;min-height:44px}
+.sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px 24px;padding-bottom:14px}
+.sl label{font-size:14.5px;display:block}.sl output{float:right;font-weight:700}
+input[type=range]{width:100%;height:44px;accent-color:var(--link);margin:0}
+.fam{border-top:2px solid var(--ink);padding:14px 0 26px}
+.fam h3{font-size:21px;font-weight:800}
+.fam>p{font-size:14.5px;color:var(--soft);margin:4px 0 10px}
+.r{display:grid;grid-template-columns:minmax(150px,1.2fr) minmax(0,2.4fr) 92px 74px;gap:14px;align-items:center;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--rule);padding:4px 0;text-align:left;cursor:pointer}
+.r:hover{background:var(--tint)}
+.r>span:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
+.rh{cursor:default;min-height:0;font-size:13px;color:var(--soft)}.rh:hover{background:none}.rh>span:nth-child(n+3){font-size:13px}
+.nm{font-weight:500}.nm small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.tr{position:relative;height:36px;font-size:13px;font-variant-numeric:tabular-nums}
+.tr::before{content:"";position:absolute;inset-inline:0;top:11px;border-top:1px solid var(--rule)}
+.tr i{position:absolute;top:10px;height:3px;background:var(--bar)}
+.tr .dot{position:absolute;top:5px;margin-left:-6px}
+.tr em{position:absolute;top:17px;font-style:normal;color:var(--soft);transform:translateX(-50%);white-space:nowrap}
+.tr em.a{transform:translateX(-85%)}.tr em.z{transform:translateX(-15%)}.tr em.e{transform:translateX(-100%)}.tr em.s{transform:none}
+.tx{font-size:14.5px;color:var(--soft)}
+.solo{display:flex;flex-wrap:wrap;gap:8px}
+/* plan */
+.pl{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr) minmax(140px,230px);gap:4px 16px;align-items:center;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--rule);padding:3px 0;text-align:left;cursor:pointer}
+.pl:hover{background:var(--tint)}
+.pl.ph{cursor:default;color:var(--soft);font-size:13px;min-height:30px;position:sticky;top:0;background:var(--bg);z-index:2}
+.tl{position:relative;height:30px}
+.tl i{position:absolute;top:9px;height:12px;border-radius:0 4px 4px 0;background:var(--bar)}
+.tl .p{background:repeating-linear-gradient(115deg,var(--ice) 0 3px,transparent 3px 7px);border-radius:0}
+.tl .l{height:0;top:14px;border-top:3px dotted var(--ice);background:none;border-radius:0}
+.tl .g{height:2px;top:14px;background:var(--rule)}
+.tl u{position:absolute;top:8px;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--ice);text-decoration:none}
+.tl u.o{background:var(--bg);border:2px solid var(--ice)}
+.tl b{position:absolute;top:7px;line-height:16px;font-size:13px;font-weight:500;padding-left:6px;white-space:nowrap}
+.tl s{position:absolute;top:0;bottom:0;border-left:1px solid var(--rule);text-decoration:none}
+.tl s.now{border-left:2px solid var(--ev)}
+.ph .tl span{position:absolute;top:5px;transform:translateX(-50%)}
+.pt{font-size:14px;line-height:1.35}.pt.no{color:var(--link)}
+.key{display:inline-block;width:26px;height:12px;background:var(--bar);border-radius:0 4px 4px 0}
+.key.p{background:repeating-linear-gradient(115deg,var(--ice) 0 3px,transparent 3px 7px)}
+.key.l{height:0;border-top:3px dotted var(--ice);background:none;border-radius:0}.key.d,.key.o{width:12px;transform:rotate(45deg);border-radius:0;background:var(--ice)}.key.o{background:none;border:2px solid var(--ice)}
+/* table */
+.scroll{overflow-x:auto}
+table.big{border-collapse:collapse;font-size:14.5px;width:100%;min-width:1080px;font-variant-numeric:tabular-nums}
+.big th,.big td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}
+.big th{padding:0;vertical-align:bottom}
+.big th button{background:none;border:0;padding:8px 10px;min-height:44px;width:100%;text-align:inherit;font-weight:700;cursor:pointer;font-size:14px;line-height:1.25}
+.big th[aria-sort] button{text-decoration:underline;text-underline-offset:4px}
+.big .t{text-align:left}.big td:nth-child(5),.big td:last-child{white-space:nowrap}
+.big .name{position:sticky;left:0;background:var(--bg);text-align:left;z-index:1;width:190px}
+.lk{background:none;border:0;padding:0;text-align:left;cursor:pointer;color:var(--link);font-weight:500;min-height:24px}
+.new{width:100%;border-collapse:collapse;margin-top:10px}.new th,.new td{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:15px}
+.new th{font-size:14px;color:var(--soft);font-weight:500}
+/* dialog */
+dialog{border:0;border-radius:14px;background:var(--panel);color:var(--ink);width:min(780px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0}
+dialog::backdrop{background:#070f26b3}
+.dh{position:sticky;top:0;background:var(--panel);display:flex;justify-content:space-between;gap:12px;align-items:start;padding:18px 22px 12px;border-bottom:1px solid var(--rule);z-index:2}
+.dh h2{margin:0}.dh p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.db{padding:16px 22px 26px}
+.db h3{font-size:18px;margin:24px 0 8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px 20px;margin:0}
+.facts dt{font-size:13.5px;color:var(--soft)}.facts dd{margin:0;font-weight:500}
+.mix{display:flex;gap:2px;height:16px;margin:8px 0}
+.mix i{border-radius:2px}
+.rel{list-style:none;margin:0;padding:0}
+.rel button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;width:100%;background:none;border:0;border-bottom:1px solid var(--rule);padding:10px 0;text-align:left;cursor:pointer;min-height:44px}
+.rel button:hover{background:var(--tint)}
+.rel b{font:700 21px/1.2 "Red Hat Display",sans-serif}
+.rel small{display:block;color:var(--soft);font-size:14px}
+footer{background:var(--tint);padding-block:32px 48px;font-size:15px}
+footer h2{font-size:22px}footer h3{font-size:16px;margin:0 0 4px}
+.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 44px;margin-top:16px}.src p{margin:0}
+@media(max-width:760px){
+.keys{grid-template-columns:repeat(2,minmax(0,1fr))}
+article{grid-template-columns:minmax(0,1fr)}
+.failed dl,.src{grid-template-columns:minmax(0,1fr)}
+.filters label{flex:1 1 calc(50% - 6px);max-width:none}
+.r{grid-template-columns:minmax(0,1fr) auto 62px;gap:0 12px;padding:8px 0}
+.r .tr,.r .tx{grid-row:2;grid-column:1/-1;margin:2px 8px 0}
+.r>span:nth-child(3){grid-column:2;grid-row:1}.r>span:nth-child(4){grid-column:3;grid-row:1}
+.rh>span:nth-child(2){display:none}
+.pl{grid-template-columns:minmax(0,1fr);padding:8px 0}.pl.ph{padding:0}.pl.ph>span:not(.tl){display:none}
+.big .name{width:36vw}nav{gap:2px}nav a{padding-inline:9px;font-size:15px}
+.new thead{display:none}.new tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}.new td{display:block;border:0;padding:1px 0}
+}
+@media(prefers-reduced-motion:no-preference){.btn,.go,nav a{transition:border-color .15s,background .15s}}
+</style>
+<style>
+.site{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;font-size:16px}.site a{color:#fff;text-decoration:none;padding:11px 0}.site a:hover{text-decoration:underline}
+.site .mark{font:800 20px/1.6 "Red Hat Display",system-ui,sans-serif;margin-inline-end:auto;display:flex;gap:10px;align-items:center}.site .mark svg{width:28px;height:28px}
+header{padding-top:6px}.makers{display:flex;flex-wrap:wrap;gap:0 18px;margin:clamp(18px,4vw,40px) 0 10px;font-size:16px;max-width:none}
+.makers a{color:#d3dbef;padding:10px 0;text-underline-offset:5px;text-decoration-thickness:2px}.makers a[aria-current]{color:#fff;font-weight:700;text-decoration-color:#ee3f80;text-decoration-thickness:3px}
+.asof{font-size:15px!important;color:#b9c5e4!important}
+.site a:focus-visible,.makers a:focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#14192b;padding:10px;z-index:9}
+.endl{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:32px;border-top:1px solid var(--rule);padding-top:12px}.endl span{margin-inline-end:auto;padding:9px 0}.endl a{padding:9px 0}
+@media(max-width:480px){.site{gap:0 16px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header><div class="w">
+<div class="site" role="navigation" aria-label="Site"><a class="mark" href="../../"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13306e"/><rect x="24" y="16" width="32" height="13" rx="4" fill="#ee3f80"/><rect x="8" y="35" width="32" height="13" rx="4" fill="#8fb1f5"/></svg>Overtake</a><a href="../">Explorer</a><a href="../../calls/">Calls</a><a href="../../about/">About</a></div>
+<p class="makers"><a href="../stellantis/">Stellantis</a><a href="../renault/" aria-current=page>Renault Group</a></p>
+<h1>49 <span style="white-space:nowrap">Renault-built</span> products, 26 different cars</h1>
+<p>Renault, Dacia and Alpine, plus the Nissans and Mitsubishis built on their cars. Age, platform, price, engines, sales and what comes next for each one, in Europe, Türkiye, South America, India and South Korea. Cars that share their hardware are grouped, so you can see what a badge changes and what it doesn't.</p>
+<p class="asof">By Raghav Samodia. Data to December 2026.</p>
+<dl class="keys"><div><dt>1.67m</dt><dd>Renaults, Dacias and Alpines sold in 2025 in the markets covered, about 71% of the group's worldwide total</dd></div><div><dt>4.2 years</dt><dd>average age of the designs, weighted by sales. Stellantis: 7.1</dd></div><div><dt>12%</dt><dd>of those sales are designs over five years old with no replacement announced. Stellantis: 12%</dd></div><div><dt>+5.1%</dt><dd>sales in the EU, Iceland and Norway in 2025, in a market up 0.5%. Stellantis: −4.0%</dd></div></dl>
+<nav aria-label="Views"><a href="#findings">Findings</a><a href="#map">Map</a><a href="#siblings">Siblings</a><a href="#plan">Plan</a><a href="#table">Table</a></nav>
+</div></header>
+<main class="w" id="main">
+<div class="filters" id="filters" hidden>
+<label for="fq">Find a car<input type="search" id="fq" placeholder="Clio, CMF-B, Bursa"></label>
+<label for="fr">Sold in<select id="fr"><option value="">Every market</option></select></label>
+<label for="fb">Brand<select id="fb"><option value="">All brands</option></select></label>
+<label for="fc">Engines<select id="fc"><option value="">Any</option><option value="ice">Petrol, diesel or hybrid only</option><option value="both">Both electric and not</option><option value="ev">Electric only</option></select></label>
+<button type="button" class="btn" id="reset">Clear</button>
+</div>
+<section id="v-findings">
+<h2>What the data says</h2>
+<p class="lede">Seven findings, each with its weak point. Then three ideas that failed.</p>
+<article><div><h3>Put a Mitsubishi or Nissan badge on a Renault and the price stays the same. The sales don't</h3><p>Renault builds these cars for Nissan and Mitsubishi. The Dutch register records every car's list price, so I can compare the same car with the same engine. In four pairs out of five the prices are within 1% of each other. The fifth, the Mitsubishi Colt, is 3% cheaper than the old Clio it's based on.</p><p>Renault still sells 5.9 cars for every one its guests do. At equal prices, that leaves the badge and the dealers to explain the gap. Stellantis does the reverse with its own brands: it prices the same petrol SUV up to 24% apart.</p><p class="cav">One small country, and the prices include whatever options people chose. I haven't compared dealer numbers. The Micra has its own bodywork, and it, the Grandis and the Eclipse Cross are new, so the sales gap may narrow.</p><button type="button" class="go" data-go="siblings">Compare the twins</button></div><div class="vis"><table class="mini"><thead><tr><th>Same car, same engine</th><th>Renault</th><th>Guest badge</th></tr></thead><tbody><tr><td>Captur and Mitsubishi ASX</td><td>€37,408</td><td>€37,381</td></tr><tr><td>Symbioz and Mitsubishi Grandis</td><td>€40,626</td><td>€40,710</td></tr><tr><td>Scenic and Mitsubishi Eclipse Cross</td><td>€47,967</td><td>€48,021</td></tr><tr><td>Renault 5 and Nissan Micra</td><td>€33,201</td><td>€33,391</td></tr><tr><td>Clio and Mitsubishi Colt</td><td>€30,473</td><td>€29,477</td></tr><tr><td><b>Cars, first four pairs</b></td><td><b>11,030</b></td><td><b>1,865</b></td></tr></tbody></table><p class="cav">Average Dutch list price, January to November 2026</p></div></article>
+<article><div><h3>In India the guest outsells the host</h3><p>Renault and Nissan sell the same three cars in India, all built at the Chennai plant Renault took over. Nissan sold 20,570 of them in six months and Renault 18,888. The Magnite does the work: it outsells its twin, the Renault Kiger, by 2.6 to one, and starts ₹12,000 lower.</p><p>So Renault's guests take one sale in seven in the Dutch pairs and more than half in the Indian ones. What a badge is worth depends on where you ask.</p><p class="cav">These are cars sent to dealers, not cars registered. Renault wins two of the three pairs, and it sold 3,359 Kwids on top, a car Nissan doesn't have.</p><button type="button" class="go" data-go="table">See the table</button></div><div class="vis"><table class="mini"><thead><tr><th>June to November 2026</th><th>Renault</th><th>Nissan</th></tr></thead><tbody><tr><td>Kiger and Magnite</td><td>3,245</td><td><b>8,598</b></td></tr><tr><td>Triber and Gravite</td><td><b>11,301</b></td><td>8,802</td></tr><tr><td>Duster and Tekton</td><td><b>4,342</b></td><td>3,170</td></tr><tr><td>All three</td><td>18,888</td><td><b>20,570</b></td></tr></tbody></table></div></article>
+<article><div><h3>Dacia's discount shrinks as its cars get bigger</h3><p>Dacia and Renault share a platform and a hybrid engine. In the smallest pair the Renault costs 20% more: €27,169 for a Sandero, €32,646 for a Clio. In the middle pair it's 13%. In the biggest, the Bigster and the Symbioz, it's 6%, and the Bigster is 157 mm longer.</p><p>The 1.2-litre petrol engine shows the same slope: 14% for the small pair and 4% for the middle one. Dacia wants a third of its sales from this bigger class by 2030. That's where it has the least price advantage left.</p><p class="cav">Only 73 hybrid Sanderos were sold in the period. The Dacia is the longer car in the two bigger pairs, so metre for metre its advantage shrinks more slowly than this suggests.</p><button type="button" class="go" data-go="map" data-set='{"map":"eu","across":"len"}'>See prices on the map</button></div><div class="vis"><div class="bars"><div class="b"><span>Sandero to Clio</span><i class="c1" style="--w:100.0%"></i><b>20%</b></div><div class="b"><span>Duster to Captur</span><i class="c1" style="--w:64.4%"></i><b>13%</b></div><div class="b"><span>Bigster to Symbioz</span><i class="c1" style="--w:29.6%"></i><b>6%</b></div></div><p class="cav">How much more the Renault lists for, same 1.8-litre hybrid, Netherlands, 2026</p></div></article>
+<article><div><h3>Renault's range is 3 years younger than Stellantis's</h3><p>Both weighted by 2025 sales, on the same definitions. Renault also spreads itself less: 25 products of its own in Europe are 17 different cars, or 1.5 badges a car. Stellantis has 2.3.</p><p>The Sandero and Captur are Renault's biggest ageing cars, and the press expects new ones by 2028. The two biggest with nothing announced sell outside the EU: the Kwid, a 2015 design, and the Megane Sedan, from 2016. The diesel Trafic belongs on that list too, because only the electric one has a successor.</p><p class="cav">The Clio flatters Renault. It counts as new because its replacement came in October 2025, though nearly every Clio sold that year was the old one. Count it as old and 39% becomes 57%, still below Stellantis.</p><button type="button" class="go" data-go="plan" data-set='{"order":"age"}'>See the timeline</button></div><div class="vis"><table class="mini"><thead><tr><th></th><th>Renault Group</th><th>Stellantis</th></tr></thead><tbody><tr><td>Average design age</td><td>4.2 years</td><td>7.1 years</td></tr><tr><td>Sales on designs over five years old</td><td>39%</td><td>74%</td></tr><tr><td>Own products in Europe</td><td>25</td><td>49</td></tr><tr><td>Different cars in Europe</td><td>17</td><td>21</td></tr></tbody></table></div></article>
+<article><div><h3>Electric sales more than doubled to 167,000. Dacia added little of it</h3><p>Renault gives its electric cars their own names and bodies. Stellantis mostly offers an electric version of the same car. The group's electric models went from 78,000 to 167,000 in the EU in 2025, led by the Renault 5 at 74,927. Dacia's only one, the Spring, brought 9% of the growth.</p><p>In Germany the Renault brand is ahead of Stellantis on electric share. The group as a whole is behind, because Dacia sells so few. In the UK the group passed Stellantis in 2025. In the first half of 2026 31% of its cars were electric, against 23%.</p><p class="cav">This doesn't show that separate names work better. Renault also priced the 5 low and launched it into French and British subsidies. The electric Kangoo and Trafic aren't in this EU total.</p><button type="button" class="go" data-go="map" data-set='{"map":"eu"}'>See the prices</button></div><div class="vis"><div class="bars"><div class="b"><span>Renault brand, Germany</span><i class="c1" style="--w:100.0%"></i><b>21%</b></div><div class="b"><span>Dacia, Germany</span><i class="c1" style="--w:34.6%"></i><b>7%</b></div><div class="b"><span>Renault Group, Germany</span><i class="c0" style="--w:66.2%"></i><b>14%</b></div><div class="b"><span>Stellantis, Germany</span><i class="c0" style="--w:73.6%"></i><b>15%</b></div></div><p class="cav">Electric share of 2025 sales</p></div></article>
+<article><div><h3>The new Clio is selling fewer than the old one did</h3><p>The sixth Clio went on sale in October 2025. Across the four countries I can compare, Clio sales are down 16% in 2026. Only Italy is up. In France Renault still sells the old one beside it, and even together they're down 23%. In Türkiye, where it's built, it's down 20%.</p><p>The Renault 5 is up 28% over the same months in the countries that list it.</p><p class="cav">A model change often costs sales while factories switch over, and 2025 was the old Clio's strong final year. France's 2025 base is eleven twelfths of the full year. Next year is the fairer test.</p><button type="button" class="go" data-go="table" data-set='{"sort":9,"dir":1}'>Sort by 2026</button></div><div class="vis"><table class="mini"><thead><tr><th>Clio</th><th>2025</th><th>2026</th><th>Change</th></tr></thead><tbody><tr><td>Netherlands</td><td>4,662</td><td>4,209</td><td>−10%</td></tr><tr><td>Italy</td><td>26,808</td><td>30,680</td><td>+14%</td></tr><tr><td>France</td><td>91,759</td><td>70,253</td><td>−23%</td></tr><tr><td>UK, to June</td><td>8,324</td><td>4,823</td><td>−42%</td></tr></tbody></table><p class="cav">January to November, except the UK</p></div></article>
+<article><div><h3>The Symbioz added 46,000 sales. Its sisters lost 41,000</h3><p>The Symbioz is a Captur stretched by 174 mm on the same wheelbase, and it sits between the Captur and the Austral. In its first full year it gained 46,197 sales. The Captur, Austral and Arkana, the three Renaults closest to it, lost 41,125 between them.</p><p class="cav">Registrations can't show who switched from which car. The Arkana was already on its way out, which explains the largest of the three falls.</p><button type="button" class="go" data-go="siblings">See the family</button></div><div class="vis"><div class="bars"><div class="b"><span>Symbioz</span><i class="c0" style="--w:100.0%"></i><b>+46,197</b></div><div class="b"><span>Captur</span><i class="c1" style="--w:17.7%"></i><b>−8,176</b></div><div class="b"><span>Austral</span><i class="c1" style="--w:26.0%"></i><b>−12,017</b></div><div class="b"><span>Arkana</span><i class="c1" style="--w:45.3%"></i><b>−20,932</b></div></div><p class="cav">Change in EU sales, 2024 to 2025</p></div></article>
+<div class="failed"><h2>Ideas I tested that didn't hold</h2><dl><div><dt>The Renault 5 grew by taking Clio buyers.</dt><dd>Not clearly. Across 16 countries the link between the 5's gain and the Clio's change is −0.50, which leans that way. But the Clio still grew in most of them in 2025, France included.</dd></div><div><dt>Old designs lose sales.</dt><dd>Barely. The link is −0.40 over 20 European models, and −0.13 once the very new ones are left out.</dd></div><div><dt>Nissan and Mitsubishi fill Renault's factories.</dt><dd>Not on these numbers. I can count about 44,000 guest-badged cars and vans in Europe in 2025, next to 1.7 million of Renault's own. The Micra, Grandis and Eclipse Cross had barely started.</dd></div></dl></div>
+</section>
+<section id="v-map" hidden>
+<h2>Price against age</h2>
+<p class="lede" id="mapsub"></p>
+<div class="filters">
+<label for="mm">Prices from<select id="mm"></select></label>
+<label for="mx">Across<select id="mx"><option value="age">Age</option><option value="len">Length</option><option value="ch">Change, 2024 to 2025</option><option value="now">Change so far in 2026</option></select></label>
+<label for="my">Up<select id="my"><option value="price">Starting price</option><option value="vol">2025 sales</option></select></label>
+</div>
+<ul class="leg"><li><span class="dot ice"></span>Petrol, diesel or hybrid only</li><li><span class="dot both"></span>Both electric and not</li><li><span class="dot ev"></span>Electric only</li><li>Bigger circle, more sales in 2025</li></ul>
+<svg id="chart" role="group" aria-label="Chart of products. The Table tab holds the same numbers."></svg>
+<p class="count" id="mapnote"></p>
+</section>
+<section id="v-siblings" hidden>
+<h2>Cars that share their hardware</h2>
+<p class="lede">Each group is one car under several badges, or close to it. The dots are the cheapest German list prices. Select a car for its details and nearest relatives.</p>
+<ul class="leg"><li><span class="dot ice"></span>Petrol or hybrid price</li><li><span class="dot ev"></span>Electric price</li></ul>
+<details class="tune"><summary>Change how likeness is scored</summary>
+<div class="sl" id="sliders"></div>
+<p class="cav">Platform counts in full for the same platform and about half for a close descendant, such as CMF-B and the electric AmpR Small. Wheelbase stops counting at 150 mm apart and length at 300 mm. The count stays at 26 with cut-offs from 80 to 82. At 72 it's 22 and at 88 it's 28.</p>
+<p><button type="button" class="btn" id="sreset">Back to my settings</button></p></details>
+<p class="count" id="famcount"></p>
+<div id="fams"></div>
+</section>
+<section id="v-plan" hidden>
+<h2>When each car arrived and when it's due to go</h2>
+<p class="lede">Bars run from the first sale in this generation. "By 2030" means Renault has promised a new one without a year.</p>
+<div class="filters"><label for="ps">Order<select id="ps"><option value="age">Oldest first</option><option value="v25">Biggest sellers first</option><option value="next">No replacement found first</option></select></label></div>
+<ul class="leg"><li><span class="key"></span>On sale</li><li><span class="key d"></span>Replacement, year given</li><li><span class="key p"></span>Promised by 2030</li><li><span class="key l"></span>After 2030</li><li><span class="key o"></span>Press reports only</li></ul>
+<div id="tls"></div>
+<h2 style="margin-top:44px">New names on the way</h2>
+<p class="lede">Cars in the plan that don't replace one listed above, or that Renault hasn't matched to one.</p>
+<table class="new"><thead><tr><th>Car</th><th>Due</th><th>Who says so</th><th>What's known</th></tr></thead><tbody id="nn"></tbody></table>
+</section>
+<section id="v-table" hidden>
+<h2>Every product</h2>
+<p class="lede">Select a heading to sort. Prices are the cheapest version, in the currency of the market.</p>
+<p class="count" id="tcount"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Product table"><table class="big"><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+</main>
+<footer><div class="w">
+<h2>Where the numbers come from</h2>
+<div class="src"><div><h3>Sales in the EU, Iceland and Norway</h3><p>New passenger cars, 2024 and 2025, from the <a href="https://www.eea.europa.eu/en/datahub">European Environment Agency's CO₂ census</a>. Vans filed as goods vehicles are missing. The 2025 file is provisional. In France it runs about 6% above the trade's own count, so I never set one against the other. Its yearly changes are close: the Sandero is down 15% in both.</p></div>
+<div><h3>British sales</h3><p>New cars and vans by model, 2024 to June 2026, from the Department for Transport's <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files">vehicle licensing file VEH0160</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p></div>
+<div><h3>Europe in 2026</h3><p>No free source covers every country yet. I use the ones that have reported: the <a href="https://opendata.rdw.nl/">Dutch vehicle register</a>, Italy's top 50 from <a href="https://www.unrae.it/dati-statistici/immatricolazioni/7895/immatricolazioni-in-italia-di-autovetture-e-fuoristrada-top-50-modelli-novembre-2026">UNRAE</a>, France's best sellers from <a href="https://www.planeterenault.com/30-alliance/1707-resultats/1597-actualite-automobile/13518-resultats-commerciaux-france-novembre-2026/amp/">Planète Renault</a> and the UK to June. Italy compares the same eleven months. For France, and for Italian cars outside last year's top 50, the 2025 base is eleven twelfths of the full year, so a change of a few points means little.</p></div>
+<div><h3>Prices as sold</h3><p>The Dutch register records each new car's list price with its options and taxes. I read totals by model, wheelbase and engine size, never single cars. The averages reflect what people chose, so a brand whose buyers tick more boxes looks dearer.</p></div>
+<div><h3>Electric share</h3><p>Germany only, 2025, from the registration tables of the <a href="https://www.kba.de/">KBA</a>, the German vehicle authority. I found no free source by model for the whole of Europe.</p></div>
+<div><h3>Brazilian sales</h3><p>Fenabrave registrations as listed by CarroLens for <a href="https://carrolens.com.br/rankings/2024">2024</a>, <a href="https://carrolens.com.br/rankings/2025">2025</a> and <a href="https://carrolens.com.br/rankings/2026">January to November 2026</a>. Only the top 50, so a blank means unlisted, not zero. The 2026 change compares average months, and December is usually strong.</p></div>
+<div><h3>Turkish sales</h3><p>January to November 2026 from <a href="https://autopedya.com.tr/otomobil-satislari/2026">Autopedya</a>, and the 2025 best sellers from <a href="https://haber.doviz.com/gundem-haberleri/otomotiv-pazari-2025-i-rekorla-kapatti-iste-gectigimiz-yilin-en-fazla-satan-otomobil-modelleri/797591">Doviz</a>. Both use the importers' association's figures. Most models have no 2025 figure here, so they're missing from the 2025 totals.</p></div>
+<div><h3>Argentine sales</h3><p>The 2025 best sellers from <a href="https://www.iprofesional.com/autos/445094-una-camioneta-se-corono-lider-en-ventas-del-2025-los-10-ganadores">iProfesional</a> and <a href="https://www.cronista.com/economia-politica/ranking-2025-cuales-fueron-los-10-autos-0-km-mas-vendidos-en-la-argentina">El Cronista</a>, and November 2026 from <a href="https://autotest.com.ar/noticias/la-ford-territory-volvio-a-ser-el-suv-mas-vendido-asi-quedo-el-top-10-en-noviembre-2026/">Autotest</a>. Models outside the top ten are missing.</p></div>
+<div><h3>Korean sales</h3><p>Renault Korea's own domestic figures, as carried by the Korean press, for 2025 and January to November 2026.</p></div>
+<div><h3>Indian sales</h3><p>What factories sent to dealers from June to November 2026, from <a href="https://www.v3cars.com/">V3Cars</a>. I found no full year by model, so India isn't in any 2025 total.</p></div>
+<div><h3>Renault's own totals</h3><p>Renault Group's <a href="https://www.renaultgroup.com/en/">2025 sales release</a>: 2,336,807 cars and vans worldwide. Morocco, North Africa and most of Latin America aren't covered here by model.</p></div>
+<div><h3>List prices</h3><p>Germany: cheapest list price including 19% VAT, from <a href="https://www.autobild.de/marken-modelle">AUTO BILD's tables</a> on 27 December 2026. The Scenic is from <a href="https://www.carwow.de/renault/scenic-e-tech/auto-news/6171/renault-scenic-e-tech-update-modelljahr-modellpflege-2026-mehr-reichweite-neues-basismodell-kompakt-suv">Carwow</a> and the Kangoo from <a href="https://www.elektroauto-news.net/news/renault-kangoo-e-tech-electric-preis">Elektroauto-News</a>. India: <a href="https://www.cardekho.com/cars/Renault">CarDekho</a> and <a href="https://www.timesdrive.in/features/nissan-december-2026-offers-benefits-of-up-to-rs-2-95-lakh-on-magnite-gravite-and-tekton-article-156640205">Times Drive</a>, before tax and registration. Brazil: Automais and <a href="https://www.band.com.br/bandmotor/renault-niagara-custa-a-partir-de-r-139-990-veja-versoes-e-precos">Band</a>. Never compare prices across countries: taxes and equipment differ.</p></div>
+<div><h3>The plan</h3><p>Renault's <a href="https://www.renaultgroup.com/en/popin/growth-ready/">futuREady plan of 10 March 2026</a>, with <a href="https://www.electrive.com/2026/03/23/renault-to-build-electric-scenic-and-rafale-in-spain-from-2028/">Electrive on Palencia</a>, <a href="https://www.largus.fr/actualite-automobile/scoop-renault-captur-2027-la-3e-generation-du-petit-suv-va-bien-changer-en-apparence-40005085.html">L'argus on the Captur</a> and <a href="https://www.largus.fr/actualite-automobile/scoop-renault-rafale-electrique-2028-nos-infos-exclusives-sur-le-futur-suv-haut-de-gamme-30046463.html">the Rafale</a>, <a href="https://www.motor.es/noticias/alpine-nuevos-modelos-2027-2026118229.html">Motor.es on Alpine</a>, <a href="https://www.otempo.com.br/autotempo/2026/9/26/renault-confirma-inedito-carro-nacional-com-chassi-geely-para-2027">O Tempo on Brazil</a> and <a href="https://www.autocarindia.com/car-news/upcoming-renault-launches-and-debuts-in-2027-441673">Autocar India</a>.</p></div>
+<div><h3>Sizes and launch dates</h3><p>Mostly Wikipedia, checked against the Dutch register where the car is sold there. Launch months can be a few months out. A facelift doesn't reset the age.</p></div>
+<div><h3>What's left out</h3><p>Cars Nissan and Mitsubishi build in their own factories, even where they share a platform with a Renault, such as the Nissan Juke. The Korean QM6, which ended in 2025. And Renault's joint-venture Geelys in Brazil, which carry a Geely badge.</p></div>
+<div><h3>My estimates</h3><p>The Striker's wheelbase and prices marked "about". Each is flagged on the car's own page.</p></div></div><div class="endl"><span>Overtake, by Raghav Samodia</span><a href="../">Explorer</a><a href="../../about/">About</a><a href="../../calls/">Calls</a><a href="../../feed.xml">RSS</a></div></div></footer>
+<dialog id="d" aria-labelledby="dn"></dialog>
+<div id="tip" hidden></div>
+<script>
+{
+const D={"P":[{"id":"clio","b":"Renault","n":"Clio","r":"Europe","seg":"B","body":"hatch","p":"CMF-B","launch":"2025-10","pt":"PH","wb":2591,"len":4116,"plant":"Bursa","de":[19990,null],"next":["none"],"note":"Nearly all of the 2025 volume is the previous Clio, a 2019 car. In France the two still sell side by side: 47,851 new and 22,402 old from January to November 2026.","age":1.2,"cls":"ice","part":[["Netherlands",4662,4209],["Italy",26808,30680,0],["France",91759,70253,1]],"nl":[{"e":"1.8 litre","n":3343,"avg":32646,"lo":27894},{"e":"1.2 litre","n":401,"avg":27882,"lo":25895},{"e":"1.6 litre","n":365,"avg":30473,"lo":26195},{"e":"1.0 litre","n":100,"avg":27576,"lo":24795}],"vol":{"eu":[213685,231036,123229,105142],"uk":[17658,15880,8324,4823],"ukv":[0,1,0,0],"tr":[null,51717,47407,38092]},"v24":231343,"v25":298634,"like":[231343,246917],"live":[178960,148057],"de25":{"t":11236,"bev":0,"phev":0},"top":[["FR",119322,107007],["IT",27968,33833],["ES",27101,19700],["DE",11201,11129],["PT",8239,6417]],"s":"Clio","now":{"r":-0.1641011607488997,"s":"Europe"}},{"id":"sandero","b":"Dacia","n":"Sandero","r":"Europe","seg":"B","body":"hatch","p":"CMF-B","launch":"2021-01","face":"2025","pt":"PH","wb":2604,"len":4100,"plant":"Mioveni, Tangier","de":[13790,null],"next":["reported",2028.4,"Autocar expects the next one in 2028, with an electric version. Dacia's previous chief executive had said 2027."],"note":"Türkiye's 2025 figure is the Stepway only.","age":5.9,"cls":"ice","part":[["Netherlands",1710,1149],["Italy",46563,41140,0],["France",59032,55685,1]],"nl":[{"e":"1.2 litre","n":575,"avg":24501,"lo":20500},{"e":"1.0 litre","n":501,"avg":24442,"lo":19400},{"e":"1.8 litre","n":73,"avg":27169,"lo":23300}],"vol":{"eu":[259453,232704,107305,97974],"uk":[10825,6138,3721,3726],"tr":[null,23699,21724,10988]},"v24":270278,"v25":262541,"like":[270278,238842],"live":[132750,112688],"de25":{"t":26438,"bev":0,"phev":0},"top":[["FR",67786,79362],["IT",49191,60015],["ES",38539,32985],["DE",26426,30671],["BE",10396,12671]],"s":"Sandero","now":{"r":-0.08399834273053164,"s":"Europe"}},{"id":"logan","b":"Dacia","n":"Logan","r":"Europe","seg":"B","body":"sedan","p":"CMF-B","launch":"2021-01","face":"2025","pt":"P","wb":2649,"len":4396,"plant":"Mioveni, Tangier","next":["none"],"age":5.9,"cls":"ice","vol":{"eu":[16386,16143,null,null],"tr":[null,null,null,913]},"v24":16386,"v25":16143,"like":[16386,16143],"de25":{"t":32,"bev":0,"phev":0},"top":[["RO",15295,14950],["BG",379,536],["PT",368,250],["HR",64,152],["DE",31,476]],"s":"Logan"},{"id":"jogger","b":"Dacia","n":"Jogger","r":"Europe","seg":"C","body":"mpv","p":"CMF-B","launch":"2022-03","face":"2025","pt":"PH","wb":2897,"len":4547,"plant":"Mioveni","de":[17990,null],"next":["none"],"age":4.8,"cls":"ice","part":[["Netherlands",1290,1161]],"nl":[{"e":"1.8 litre","n":751,"avg":31498,"lo":29400},{"e":"1.0 litre","n":259,"avg":29024,"lo":24181},{"e":"1.2 litre","n":126,"avg":28341,"lo":24000},{"e":"1.6 litre","n":24,"avg":31865,"lo":30576}],"vol":{"eu":[79299,59191,1290,1161],"uk":[10227,5781,3459,3214],"tr":[null,null,null,1522]},"v24":89526,"v25":64972,"like":[89526,64972],"live":[4749,4375],"de25":{"t":12817,"bev":0,"phev":0},"top":[["FR",14854,22352],["DE",12803,15139],["ES",5960,7525],["IT",4897,6577],["RO",3195,4094]],"s":"Jogger"},{"id":"colt","b":"Mitsubishi","n":"Colt","r":"Europe","seg":"B","body":"hatch","p":"CMF-B","launch":"2023-09","pt":"PH","wb":2583,"len":4053,"plant":"Bursa","de":[18290,null],"next":["none"],"note":"The previous Clio with a Mitsubishi badge.","age":3.3,"cls":"ice","part":[["Netherlands",924,333]],"nl":[{"e":"1.6 litre","n":298,"avg":29477,"lo":27599},{"e":"1.0 litre","n":35,"avg":25542,"lo":25099}],"vol":{"eu":[12224,15191,924,333],"uk":[3,4,2,1]},"v24":12227,"v25":15195,"like":[12227,15195],"live":[926,334],"de25":{"t":6074,"bev":0,"phev":0},"top":[["DE",6073,4791],["ES",3418,1398],["AT",1458,948],["PT",1438,949],["NL",969,780]],"s":"Colt"},{"id":"captur","b":"Renault","n":"Captur","r":"Europe","seg":"B","body":"suv","p":"CMF-B","launch":"2020-01","face":"2024","pt":"PH","wb":2639,"len":4239,"plant":"Valladolid","de":[25150,null],"next":["reported",2027.9,"L'argus expects the third Captur to be shown at the end of 2027. Renault hasn't announced it."],"age":6.9,"cls":"ice","part":[["Netherlands",3673,3114],["Italy",23702,25071,0]],"nl":[{"e":"1.8 litre","n":2965,"avg":37408,"lo":30984},{"e":"1.2 litre","n":124,"avg":33740,"lo":30695},{"e":"1.3 litre","n":20,"avg":37887,"lo":34495}],"vol":{"eu":[134007,125831,27375,28185],"uk":[14383,10611,5498,6812],"tr":[null,null,null,620]},"v24":148390,"v25":136442,"like":[148390,136442],"live":[32873,34997],"de25":{"t":7837,"bev":0,"phev":3},"top":[["FR",38805,47979],["IT",25109,31058],["ES",19007,16847],["DE",7828,7491],["PL",6479,6250]],"s":"Captur","now":{"r":0.06461229580506789,"s":"Europe"}},{"id":"asx","b":"Mitsubishi","n":"ASX","r":"Europe","seg":"B","body":"suv","p":"CMF-B","launch":"2023-02","face":"2024","pt":"PH","wb":2639,"len":4238,"plant":"Valladolid","de":[25390,null],"next":["none"],"note":"A Captur with a Mitsubishi badge.","age":3.8,"cls":"ice","part":[["Netherlands",977,566]],"nl":[{"e":"1.8 litre","n":538,"avg":37381,"lo":32858},{"e":"1.2 litre","n":23,"avg":33034,"lo":29999}],"vol":{"eu":[13899,10173,977,566],"uk":[4,0,0,2]},"v24":13903,"v25":10173,"like":[13903,10173],"live":[977,568],"de25":{"t":3819,"bev":0,"phev":64},"top":[["DE",3816,4949],["ES",1371,2227],["PT",1095,852],["AT",1010,941],["NL",989,891]],"s":"ASX"},{"id":"symbioz","b":"Renault","n":"Symbioz","r":"Europe","seg":"C","body":"suv","p":"CMF-B","launch":"2024-07","pt":"PH","wb":2638,"len":4413,"plant":"Valladolid","de":[29000,null],"next":["none"],"age":2.4,"cls":"ice","part":[["Netherlands",2242,2005]],"nl":[{"e":"1.8 litre","n":1967,"avg":40626,"lo":34795},{"e":"1.3 litre","n":38,"avg":39680,"lo":36857}],"vol":{"eu":[13947,60144,2242,2005],"uk":[2668,10255,5467,6610]},"v24":16615,"v25":70399,"like":[16615,70399],"live":[7709,8615],"de25":{"t":3622,"bev":0,"phev":0},"top":[["FR",30901,7590],["ES",6739,1231],["IT",6647,1086],["DE",3621,1503],["BE",2655,515]],"s":"Symbioz","now":{"r":0.11752497081333502,"s":"Europe"}},{"id":"grandis","b":"Mitsubishi","n":"Grandis","r":"Europe","seg":"C","body":"suv","p":"CMF-B","launch":"2025-09","pt":"PH","wb":2638,"len":4413,"plant":"Valladolid","de":[29390,null],"next":["none"],"note":"A Symbioz with a Mitsubishi badge.","age":1.3,"cls":"ice","part":[["Netherlands",45,446]],"nl":[{"e":"1.8 litre","n":446,"avg":40710,"lo":35099}],"vol":{"eu":[0,290,45,446]},"v24":0,"v25":290,"like":[0,290],"live":[45,446],"de25":{"t":59,"bev":0,"phev":0},"top":[["NL",101,0],["ES",78,0],["DE",59,0],["PT",27,0],["FR",20,0]],"s":"Grandis"},{"id":"duster","b":"Dacia","n":"Duster","r":"Europe","seg":"B+","body":"suv","p":"CMF-B","launch":"2024-03","pt":"PH","wb":2657,"len":4343,"plant":"Mioveni","de":[18990,null],"next":["none",null,"An electric version is promised, without a date."],"note":"The 2024 figure mixes two generations.","age":2.8,"cls":"ice","part":[["Netherlands",1334,1128],["Italy",32727,26073,0]],"nl":[{"e":"1.8 litre","n":702,"avg":33107,"lo":30600},{"e":"1.2 litre","n":381,"avg":32533,"lo":26300},{"e":"1.6 litre","n":36,"avg":35006,"lo":33123}],"vol":{"eu":[169695,162833,34061,27201],"uk":[9245,9609,5491,4024],"ukv":[243,1,0,9]},"v24":179183,"v25":172443,"like":[179183,172443],"live":[39552,31234],"de25":{"t":15260,"bev":0,"phev":0},"top":[["FR",41202,46226],["IT",32148,27214],["DE",15250,21417],["ES",14451,13548],["RO",14064,13802]],"s":"Duster","now":{"r":-0.21053296925566345,"s":"Europe"}},{"id":"duster-tr","b":"Renault","n":"Duster (Türkiye)","r":"Türkiye","seg":"B+","body":"suv","p":"CMF-B","launch":"2024-11","pt":"PH","wb":2657,"len":4343,"plant":"Bursa","next":["none"],"note":"The Dacia Duster with a Renault badge, for Türkiye and other markets without Dacia.","age":2.1,"cls":"ice","vol":{"tr":[null,null,null,24551]},"v24":0,"v25":0,"like":[0,0],"s":"Duster","now":{"n":24551,"s":"Türkiye"}},{"id":"bigster","b":"Dacia","n":"Bigster","r":"Europe","seg":"C","body":"suv","p":"CMF-B","launch":"2025-04","pt":"PH","wb":2702,"len":4570,"plant":"Mioveni","de":[23990,null],"next":["none"],"age":1.7,"cls":"ice","part":[["Netherlands",1371,1530]],"nl":[{"e":"1.8 litre","n":1201,"avg":38338,"lo":34600},{"e":"1.2 litre","n":329,"avg":36819,"lo":30400}],"vol":{"eu":[0,62174,1371,1530],"uk":[0,3215,623,2453]},"v24":0,"v25":65389,"like":[0,65389],"live":[1994,3983],"de25":{"t":13767,"bev":0,"phev":0},"top":[["FR",16722,0],["DE",13717,0],["ES",4566,0],["IT",3906,0],["PL",3601,0]],"s":"Bigster"},{"id":"striker","b":"Dacia","n":"Striker","r":"Europe","seg":"C","body":"suv","p":"CMF-B","launch":"2026-10","pt":"PH","wb":2700,"len":4620,"est":"wheelbase","plant":"Bursa","de":[21990,null],"next":["none"],"note":"Dacia hasn't published the wheelbase. 2,700 mm is a press estimate.","age":0.2,"cls":"ice","vol":{"tr":[null,null,null,95]},"v24":0,"v25":0,"like":[0,0],"s":"Striker","now":{"n":95,"s":"Türkiye"}},{"id":"arkana","b":"Renault","n":"Arkana","r":"Europe","seg":"C","body":"suv","p":"CMF-B","launch":"2021-03","face":"2023","pt":"PH","wb":2720,"len":4568,"plant":"Busan","next":["none",null,"Leaving Europe in 2026. The Symbioz covers most of its ground. It carries on in South Korea."],"age":5.8,"cls":"ice","part":[["Netherlands",406,2]],"vol":{"eu":[44020,23088,406,2],"uk":[4456,367,364,0],"kr":[null,5562,5099,5744]},"v24":48476,"v25":29017,"like":[48476,23455],"live":[5869,5746],"de25":{"t":2657,"bev":0,"phev":0},"top":[["ES",6510,8326],["FR",6284,19424],["DE",2653,3390],["RO",1058,1077],["PL",1036,2108]],"s":"Arkana"},{"id":"austral","b":"Renault","n":"Austral","r":"Europe","seg":"C","body":"suv","p":"CMF-CD","launch":"2022-11","face":"2025","pt":"PH","wb":2667,"len":4510,"plant":"Palencia","de":[35150,null],"next":["none"],"age":4.1,"cls":"ice","part":[["Netherlands",1798,1619]],"nl":[{"e":"1.2 litre","n":1570,"avg":49231,"lo":1000000000},{"e":"1.3 litre","n":49,"avg":48513,"lo":45495}],"vol":{"eu":[69198,57181,1798,1619],"uk":[7103,5455,3095,2574],"tr":[null,null,null,7258]},"v24":76301,"v25":62636,"like":[76301,62636],"live":[4893,4193],"de25":{"t":9934,"bev":0,"phev":0},"top":[["FR",19355,26639],["ES",11490,11928],["DE",9917,8137],["IT",4335,7174],["BE",2606,2914]],"s":"Austral"},{"id":"espace","b":"Renault","n":"Espace","r":"Europe","seg":"D","body":"suv","p":"CMF-CD","launch":"2023-06","face":"2025","pt":"H","wb":2738,"len":4722,"plant":"Palencia","de":[44300,null],"next":["reported",2028.9,"L'argus has reported one large seven-seat SUV to replace both the Espace and the Rafale at the end of 2028. Renault hasn't confirmed it."],"age":3.5,"cls":"ice","part":[["Netherlands",747,600]],"nl":[{"e":"1.2 litre","n":598,"avg":54178,"lo":47094}],"vol":{"eu":[20451,17448,747,600],"uk":[1,0,0,0]},"v24":20452,"v25":17448,"like":[20452,17448],"live":[747,600],"de25":{"t":2425,"bev":0,"phev":0},"top":[["FR",8743,11030],["ES",2567,1948],["DE",2425,2447],["IT",1119,1461],["NL",828,958]],"s":"Espace"},{"id":"rafale","b":"Renault","n":"Rafale","r":"Europe","seg":"D","body":"suv","p":"CMF-CD","launch":"2024-05","pt":"HX","wb":2738,"len":4710,"plant":"Palencia","de":[44300,null],"next":["reported",2028.5,"An electric Rafale. A union briefing reported by La Tribuna de Automoción puts it at Palencia from 2028, on Renault's next electric platform. Auto Express says Renault has confirmed the platform."],"age":2.6,"cls":"ice","part":[["Netherlands",452,240]],"nl":[{"e":"1.2 litre","n":240,"avg":59079,"lo":48572}],"vol":{"eu":[11394,22264,452,240],"uk":[575,1405,748,581],"tr":[null,null,null,221]},"v24":11969,"v25":23669,"like":[11969,23669],"live":[1200,821],"de25":{"t":3468,"bev":0,"phev":1997},"top":[["FR",8531,5634],["ES",4367,1597],["DE",3468,1653],["IT",1587,745],["BE",718,273]],"s":"Rafale"},{"id":"megane-sedan","b":"Renault","n":"Megane Sedan","r":"Türkiye","seg":"C","body":"sedan","p":"CMF-CD","launch":"2016-10","face":"2021","pt":"PD","wb":2711,"len":4632,"plant":"Bursa (Karsan)","next":["none",null,"Karsan's five-year contract to build it began at the end of 2022. I found no named successor."],"age":10.2,"cls":"ice","vol":{"tr":[null,48099,44091,27993]},"v24":0,"v25":48099,"like":[0,0],"live":[44091,27993],"s":"Megane Sedan","now":{"r":-0.36510852554943185,"s":"Türkiye"}},{"id":"r5","b":"Renault","n":"5","r":"Europe","seg":"B","body":"hatch","p":"AmpR Small","launch":"2024-11","face":"2026","pt":"E","wb":2540,"len":3922,"plant":"Douai","de":[null,26490],"next":["none"],"age":2.1,"cls":"ev","part":[["Netherlands",4158,4488],["France",34831,41003,1]],"nl":[{"e":"electric","n":4488,"avg":33201,"lo":23795}],"vol":{"eu":[12773,74927,38989,45491],"uk":[5,8541,2368,7539],"tr":[null,null,null,896]},"v24":12778,"v25":83468,"like":[12778,83468],"live":[41357,53030],"de25":{"t":7884,"bev":7884,"phev":0},"top":[["FR",40836,9981],["DE",7882,939],["NL",4993,353],["ES",4123,389],["DK",3051,0]],"s":"5","now":{"r":0.2822496796189278,"s":"Europe"}},{"id":"micra","b":"Nissan","n":"Micra","r":"Europe","seg":"B","body":"hatch","p":"AmpR Small","launch":"2025-09","pt":"E","wb":2541,"len":3974,"plant":"Douai","de":[null,26290],"next":["none"],"note":"A Renault 5 with its own bodywork and a Nissan badge. The 2024 figure is the last of the old Micra.","age":1.3,"cls":"ev","part":[["Netherlands",48,617]],"nl":[{"e":"electric","n":617,"avg":33391,"lo":27900}],"vol":{"eu":[23,729,48,617],"uk":[295,237,116,1433],"ukv":[0,1,1,0]},"v24":318,"v25":967,"like":[318,967],"live":[165,2050],"top":[["FR",391,6],["SE",123,0],["ES",83,0],["NL",69,1],["DK",20,0]],"s":"Micra"},{"id":"a290","b":"Alpine","n":"A290","r":"Europe","seg":"B","body":"hatch","p":"AmpR Small","launch":"2024-11","pt":"E","wb":2534,"len":3990,"plant":"Douai","de":[null,37000],"next":["none"],"note":"The fast Renault 5.","age":2.1,"cls":"ev","part":[["Netherlands",244,224]],"nl":[{"e":"electric","n":224,"avg":44275,"lo":35500}],"vol":{"eu":[169,6192,244,224],"uk":[0,1518,218,1733]},"v24":169,"v25":7710,"like":[169,7710],"live":[462,1957],"de25":{"t":788,"bev":788,"phev":0},"top":[["FR",3831,142],["DE",789,6],["ES",371,3],["BE",308,3],["NL",276,1]],"s":"A290"},{"id":"r4","b":"Renault","n":"4","r":"Europe","seg":"B","body":"suv","p":"AmpR Small","launch":"2025-06","pt":"E","wb":2624,"len":4144,"plant":"Maubeuge","de":[null,27690],"next":["none"],"age":1.5,"cls":"ev","part":[["Netherlands",536,1946]],"nl":[{"e":"electric","n":1946,"avg":36172,"lo":28795}],"vol":{"eu":[0,13020,536,1946],"uk":[7,844,52,2248],"ukv":[1,3,0,0]},"v24":8,"v25":13867,"like":[8,13867],"live":[588,4194],"de25":{"t":1870,"bev":1870,"phev":0},"top":[["FR",6924,0],["DE",1868,0],["NL",747,0],["SE",733,0],["IT",670,0]],"s":"4"},{"id":"twingo","b":"Renault","n":"Twingo","r":"Europe","seg":"A","body":"hatch","p":"AmpR Small","launch":"2026-02","pt":"E","wb":2492,"len":3789,"plant":"Novo Mesto","de":[null,19990],"next":["none"],"note":"Sales before 2026 are the last of the old Twingo, which ended in 2024.","age":0.8,"cls":"ev","part":[["Netherlands",0,1148]],"nl":[{"e":"electric","n":1148,"avg":22417,"lo":19894}],"vol":{"eu":[25156,224,0,1148],"uk":[2,13,4,1]},"v24":25158,"v25":237,"like":[25158,237],"live":[4,1149],"top":[["FR",122,17557],["IT",79,4314],["DE",14,2575],["PT",5,98],["HR",3,226]],"s":"Twingo"},{"id":"spring","b":"Dacia","n":"Spring","r":"Europe","seg":"A","body":"hatch","p":"CMF-A","launch":"2021-10","face":"2024","pt":"E","wb":2423,"len":3701,"plant":"Shiyan","de":[null,17900],"est":"price","next":["dated",2027.1,"The new Spring was shown in September 2026. It's a Twingo underneath, built in Slovenia, and reported to go on sale in early 2027 from €17,900."],"note":"Built in China. AUTO BILD's price matches the new car's, so the old one may differ.","age":5.2,"cls":"ev","part":[["Netherlands",902,424]],"nl":[{"e":"electric","n":419,"avg":20025,"lo":16900}],"vol":{"eu":[20200,28217,902,424],"uk":[1026,5164,2786,1744],"ukv":[5,69,61,81]},"v24":21231,"v25":33450,"like":[21231,33450],"live":[3749,2249],"de25":{"t":5316,"bev":5316,"phev":0},"top":[["FR",7636,5315],["DE",5307,3652],["IT",4808,3490],["BE",2240,644],["ES",2131,697]],"s":"Spring","now":{"r":-0.4121475054229935,"s":"Europe"}},{"id":"megane-e","b":"Renault","n":"Megane E-Tech","r":"Europe","seg":"C","body":"hatch","p":"AmpR Medium","launch":"2022-05","face":"2026","pt":"E","wb":2685,"len":4200,"plant":"Douai","de":[null,35250],"next":["reported",2028.5,"Auto Express expects a new Megane on Renault's next electric platform. Renault says it's still deciding how to replace it."],"age":4.6,"cls":"ev","part":[["Netherlands",1300,908]],"nl":[{"e":"electric","n":908,"avg":37338,"lo":31695}],"vol":{"eu":[24944,14437,1300,908],"tr":[null,null,null,535]},"v24":24944,"v25":14437,"like":[24944,14437],"live":[1300,908],"de25":{"t":538,"bev":502,"phev":1},"top":[["FR",9685,17617],["NL",1594,1829],["DE",503,1298],["IT",491,626],["BE",443,735]],"s":"Megane E-Tech"},{"id":"scenic","b":"Renault","n":"Scenic E-Tech","r":"Europe","seg":"C","body":"suv","p":"AmpR Medium","launch":"2024-03","face":"2026","pt":"E","wb":2785,"len":4470,"plant":"Douai","de":[null,37590],"est":"price","next":["reported",2028.5,"A second electric Scenic, also with a range-extender. A union briefing reported by La Tribuna de Automoción puts it at Palencia from 2028, on Renault's next electric platform. Auto Express says Renault has confirmed the platform."],"age":2.8,"cls":"ev","part":[["Netherlands",2345,1611]],"nl":[{"e":"electric","n":1610,"avg":47967,"lo":38595}],"vol":{"eu":[19721,30420,2345,1611],"uk":[4104,6988,3567,2789],"ukv":[1,0,0,0],"tr":[null,null,null,260],"kr":[null,642,null,null]},"v24":23826,"v25":38050,"like":[23826,37408],"live":[5912,4400],"de25":{"t":1919,"bev":1919,"phev":0},"top":[["FR",16287,9039],["NL",3042,2291],["DK",2256,1624],["BE",2165,1535],["DE",1917,1697]],"s":"Scenic E-Tech","now":{"r":-0.25575101488497975,"s":"Europe"}},{"id":"eclipse","b":"Mitsubishi","n":"Eclipse Cross","r":"Europe","seg":"C","body":"suv","p":"AmpR Medium","launch":"2025-11","pt":"E","wb":2785,"len":4470,"plant":"Douai","de":[null,39990],"next":["none"],"note":"A Scenic with a Mitsubishi badge. Nearly all of the volume before 2026 is the old plug-in hybrid, built in Japan.","age":1.1,"cls":"ev","part":[["Netherlands",57,264]],"nl":[{"e":"electric","n":264,"avg":48021,"lo":41999}],"vol":{"eu":[9337,2742,57,264],"uk":[3,4,1,0],"ukv":[0,1,1,0]},"v24":9340,"v25":2747,"like":[9340,2747],"live":[59,264],"top":[["DE",1315,4875],["ES",837,355],["NL",269,1017],["PT",121,146],["FR",87,1684]],"s":"Eclipse Cross"},{"id":"a390","b":"Alpine","n":"A390","r":"Europe","seg":"C","body":"suv","p":"AmpR Medium","launch":"2025-11","pt":"E","wb":2708,"len":4615,"plant":"Dieppe","de":[null,67500],"next":["none"],"age":1.1,"cls":"ev","part":[["Netherlands",0,45]],"nl":[{"e":"electric","n":45,"avg":77432,"lo":68100}],"vol":{"eu":[0,90,0,45],"uk":[0,0,0,39]},"v24":0,"v25":90,"like":[0,90],"live":[0,84],"top":[["FR",82,0],["BE",7,0],["DE",1,0]],"s":"A390"},{"id":"a110","b":"Alpine","n":"A110","r":"Europe","seg":"Sports","body":"coupe","p":"Alpine","launch":"2017-12","end":"2026","pt":"P","wb":2419,"len":4181,"plant":"Dieppe","next":["reported",2027.5,"Alpine showed a prototype of an electric A110 at Goodwood in 2026. Press reports put the launch in 2027."],"note":"The last list price in Germany was €66,350.","age":9,"cls":"ice","part":[["Netherlands",13,13]],"vol":{"eu":[3651,2147,13,13],"uk":[373,202,104,118]},"v24":4024,"v25":2349,"like":[4024,2349],"live":[117,131],"de25":{"t":212,"bev":0,"phev":0},"top":[["FR",1521,2713],["DE",258,443],["BE",109,151],["IT",74,100],["ES",45,60]],"s":"A110"},{"id":"kangoo","b":"Renault","n":"Kangoo","r":"Europe","seg":"C","body":"van","p":"CMF-CD van","launch":"2021-06","pt":"PDE","wb":2716,"len":4486,"plant":"Maubeuge","de":[null,35850],"est":"price","next":["none",null,"A facelift is due in 2027, not a new generation."],"age":5.5,"cls":"both","part":[["Netherlands",2,1]],"vol":{"eu":[20329,15483,2,1],"uk":[0,1,1,1],"ukv":[7975,4744,2484,1991],"tr":[null,null,null,5519]},"v24":28304,"v25":20228,"like":[28304,20228],"live":[2487,1993],"de25":{"t":3910,"bev":200,"phev":0},"top":[["ES",3951,4526],["DE",3886,4930],["FR",3681,5095],["BE",1172,2039],["PL",640,780]],"s":"Kangoo"},{"id":"townstar","b":"Nissan","n":"Townstar","r":"Europe","seg":"C","body":"van","p":"CMF-CD van","launch":"2021-11","pt":"PE","wb":2716,"len":4488,"plant":"Maubeuge","next":["none"],"note":"A Kangoo with a Nissan badge.","age":5.1,"cls":"both","part":[["Netherlands",16,37]],"vol":{"eu":[4973,5299,16,37],"uk":[2,1,0,0],"ukv":[2435,2350,1269,784],"tr":[null,null,null,436]},"v24":7410,"v25":7650,"like":[7410,7650],"live":[1285,821],"de25":{"t":2865,"bev":123,"phev":0},"top":[["DE",2848,2359],["ES",913,843],["IT",457,677],["BE",416,395],["AT",251,268]],"s":"Townstar"},{"id":"trafic","b":"Renault","n":"Trafic","r":"Europe","seg":"D","body":"van","p":"X82","launch":"2014-09","face":"2021","pt":"DE","wb":3098,"len":5080,"plant":"Sandouville","de":[44328,null],"doubt":true,"next":["dated",2026.95,"An all-new electric Trafic goes into production at Sandouville at the end of 2026."],"rest":["none",null,"Renault says the diesel carries on beside it. I found no successor for the diesel."],"note":"The fall in 2025 is doubtful: these vans can be filed as cars, campers or goods vehicles, and the filing seems to have changed.","age":12.3,"cls":"both","part":[["Netherlands",4,11]],"vol":{"eu":[25316,9169,4,11],"uk":[2949,2941,2008,1012],"ukv":[15507,12187,6030,8285],"tr":[null,null,null,1293]},"v24":43772,"v25":24297,"like":[43772,24297],"live":[8042,9308],"de25":{"t":1502,"bev":0,"phev":0},"top":[["PL",2777,3865],["ES",1478,2482],["FR",1128,7034],["DE",1008,2737],["IT",964,2281]],"s":"Trafic","now":{"r":-0.49155069582504973,"s":"Europe"}},{"id":"primastar","b":"Nissan","n":"Primastar","r":"Europe","seg":"D","body":"van","p":"X82","launch":"2014-09","face":"2021","pt":"D","wb":3098,"len":5080,"plant":"Sandouville","doubt":true,"next":["none"],"note":"A Trafic with a Nissan badge. The change in 2025 is doubtful, because of how vans are filed.","age":12.3,"cls":"ice","vol":{"eu":[3352,3881,null,null],"uk":[14,12,12,0],"ukv":[2907,3261,1510,2574],"tr":[null,null,null,29]},"v24":6273,"v25":7154,"like":[6273,7154],"live":[1522,2574],"de25":{"t":1792,"bev":0,"phev":0},"top":[["DE",1621,1377],["ES",661,297],["IT",547,514],["FR",440,815],["GR",119,0]],"s":"Primastar"},{"id":"master","b":"Renault","n":"Master","r":"Europe","seg":"Large van","body":"van","p":"Master","launch":"2024-03","pt":"DE","wb":3585,"len":5685,"plant":"Batilly","de":[40508,59369],"est":"price","next":["none"],"note":"Volume is UK vans plus Türkiye and Brazil. I have no figure for the rest of Europe, where it sells most.","age":2.8,"cls":"both","vol":{"ukv":[6880,7493,2979,4972],"br":[null,15771,null,null],"tr":[null,null,null,2078]},"v24":6880,"v25":23264,"like":[6880,7493],"live":[2979,4972],"s":"Master"},{"id":"interstar","b":"Nissan","n":"Interstar","r":"Europe","seg":"Large van","body":"van","p":"Master","launch":"2024-08","pt":"DE","wb":3585,"len":5685,"plant":"Batilly","next":["none"],"note":"A Master with a Nissan badge. Volume is UK vans only.","age":2.3,"cls":"both","vol":{"ukv":[1763,2259,1062,1509]},"v24":1763,"v25":2259,"like":[1763,2259],"live":[1062,1509],"s":"Interstar"},{"id":"kwid","b":"Renault","n":"Kwid","r":"South America","seg":"A","body":"hatch","p":"CMF-A","launch":"2015-09","face":"2026","pt":"PE","wb":2422,"len":3680,"plant":"Curitiba, Chennai","brl":82790,"inr":453000,"next":["none"],"note":"Launched in India in 2015 and in Brazil in 2017. The Dacia Spring is its electric sister.","age":11.3,"cls":"both","vol":{"br":[57241,58970,54056,56724],"in":[null,null,null,3359]},"v24":57241,"v25":58970,"like":[57241,58970],"live":[54056,56724],"s":"Kwid","now":{"r":0.04935622317596566,"s":"Brazil"}},{"id":"kardian","b":"Renault","n":"Kardian","r":"South America","seg":"B","body":"suv","p":"RGMP","launch":"2024-03","pt":"P","wb":2604,"len":4119,"plant":"Curitiba","brl":113690,"next":["none"],"age":2.8,"cls":"ice","vol":{"br":[24447,19349,null,null],"ar":[null,null,10993,7332]},"v24":24447,"v25":19349,"like":[24447,19349],"live":[10993,7332],"s":"Kardian"},{"id":"boreal","b":"Renault","n":"Boreal","r":"South America","seg":"C","body":"suv","p":"RGMP","launch":"2025-10","pt":"PH","wb":2700,"len":4550,"plant":"Curitiba, Bursa","brl":182990,"next":["none"],"note":"A longer Duster for Brazil and Türkiye. India gets it in 2027. Outside Brazil's top 50, so its volume here is Türkiye only.","age":1.2,"cls":"ice","vol":{"tr":[null,null,null,15199]},"v24":0,"v25":0,"like":[0,0],"s":"Boreal","now":{"n":15199,"s":"Türkiye"}},{"id":"duster-br","b":"Renault","n":"Duster (Brazil)","r":"South America","seg":"B+","body":"suv","p":"B0","launch":"2020-03","pt":"P","wb":2673,"len":4376,"plant":"Curitiba","next":["by2030",2028,"Renault do Brasil has confirmed the third-generation Duster for local production, without a date."],"note":"Still the second-generation car, on the platform of the 2004 Logan.","age":6.8,"cls":"ice","vol":{"br":[20702,18448,null,null]},"v24":20702,"v25":18448,"like":[20702,18448],"s":"Duster"},{"id":"oroch","b":"Renault","n":"Oroch","r":"South America","seg":"B","body":"pickup","p":"B0","launch":"2015-09","face":"2022","end":"2026","pt":"P","wb":2829,"len":4719,"plant":"Curitiba","next":["dated",2026.87,"Replaced by the Niagara, in Brazilian showrooms since 23 November 2026."],"age":11.3,"cls":"ice","vol":{"br":[12883,null,null,null]},"v24":12883,"v25":0,"like":[0,0],"s":"Oroch"},{"id":"niagara","b":"Renault","n":"Niagara","r":"South America","seg":"C","body":"pickup","p":"RGMP","launch":"2026-11","pt":"PH","wb":2960,"len":4910,"plant":"Córdoba","brl":154990,"next":["none"],"age":0.1,"cls":"ice","vol":{},"v24":0,"v25":0,"like":[0,0],"s":"Niagara"},{"id":"triber","b":"Renault","n":"Triber","r":"India","seg":"B","body":"mpv","p":"CMF-A+","launch":"2019-08","face":"2025","pt":"P","wb":2636,"len":3985,"plant":"Chennai","inr":581000,"next":["none",null,"Indian press expects an update on a new platform. Renault hasn't dated it."],"age":7.3,"cls":"ice","vol":{"in":[null,null,null,11301]},"v24":0,"v25":0,"like":[0,0],"s":"Triber","now":{"n":11301,"s":"India"}},{"id":"gravite","b":"Nissan","n":"Gravite","r":"India","seg":"B","body":"mpv","p":"CMF-A+","launch":"2026-03","pt":"P","wb":2636,"len":3987,"plant":"Chennai","inr":573000,"next":["none"],"note":"A Triber with a Nissan badge.","age":0.8,"cls":"ice","vol":{"in":[null,null,null,8802]},"v24":0,"v25":0,"like":[0,0],"s":"Gravite","now":{"n":8802,"s":"India"}},{"id":"kiger","b":"Renault","n":"Kiger","r":"India","seg":"B","body":"suv","p":"CMF-A+","launch":"2021-02","face":"2025","pt":"P","wb":2500,"len":3990,"plant":"Chennai","inr":581000,"next":["none",null,"Indian press expects an update on a new platform. Renault hasn't dated it."],"age":5.8,"cls":"ice","vol":{"in":[null,null,null,3245]},"v24":0,"v25":0,"like":[0,0],"s":"Kiger","now":{"n":3245,"s":"India"}},{"id":"magnite","b":"Nissan","n":"Magnite","r":"India","seg":"B","body":"suv","p":"CMF-A+","launch":"2020-12","face":"2024","pt":"P","wb":2500,"len":3994,"plant":"Chennai","inr":569000,"next":["none"],"note":"The Kiger's twin, and the one that came first.","age":6,"cls":"ice","vol":{"in":[null,null,null,8598]},"v24":0,"v25":0,"like":[0,0],"s":"Magnite","now":{"n":8598,"s":"India"}},{"id":"duster-in","b":"Renault","n":"Duster (India)","r":"India","seg":"B+","body":"suv","p":"RGMP","launch":"2026-03","pt":"PH","wb":2657,"len":4346,"plant":"Chennai","inr":1049000,"next":["none"],"age":0.8,"cls":"ice","vol":{"in":[null,null,null,4342]},"v24":0,"v25":0,"like":[0,0],"s":"Duster","now":{"n":4342,"s":"India"}},{"id":"tekton","b":"Nissan","n":"Tekton","r":"India","seg":"B+","body":"suv","p":"RGMP","launch":"2026-07","pt":"PH","wb":2657,"len":4348,"plant":"Chennai","inr":1049000,"next":["none"],"note":"A Duster with a Nissan badge and its own nose.","age":0.4,"cls":"ice","vol":{"in":[null,null,null,3170]},"v24":0,"v25":0,"like":[0,0],"s":"Tekton","now":{"n":3170,"s":"India"}},{"id":"gkoleos","b":"Renault","n":"Grand Koleos","r":"South Korea","seg":"D","body":"suv","p":"Geely CMA","launch":"2024-09","pt":"PH","wb":2820,"len":4780,"plant":"Busan","next":["none"],"note":"Based on the Geely Monjaro. Geely owns 34% of Renault Korea.","age":2.3,"cls":"ice","vol":{"kr":[null,40877,37471,13196]},"v24":0,"v25":40877,"like":[0,0],"live":[37471,13196],"s":"Grand Koleos","now":{"r":-0.6478343252114969,"s":"Korea"}},{"id":"filante","b":"Renault","n":"Filante","r":"South Korea","seg":"D","body":"suv","p":"Geely CMA","launch":"2026-03","pt":"H","wb":2820,"len":4915,"plant":"Busan","next":["none"],"age":0.8,"cls":"ice","vol":{"kr":[null,null,null,12646]},"v24":0,"v25":0,"like":[0,0],"s":"Filante","now":{"n":12646,"s":"Korea"}}],"W":{"platform":35,"wheelbase":25,"length":15,"body":15,"power":10},"L":{"CMF-B":"b","RGMP":"b","AmpR Small":"b","CMF-A":"a","CMF-A+":"a"},"B":{"hatch|sedan":0.5,"hatch|suv":0.3,"mpv|van":0.5},"N":[{"n":"Renault Trafic Van E-Tech","when":"End of 2026","y":2026.95,"basis":"company","t":"All-new electric van on its own platform, built at Sandouville. From €49,861 in Germany. The diesel Trafic carries on."},{"n":"Nissan Pixo","when":"Early 2027","y":2027.1,"basis":"company","t":"A Twingo with a Nissan badge, built in Slovenia. Shown in September 2026. Nissan hasn't given a price."},{"n":"Renault seven-seat SUV, India","when":"2027","y":2027.3,"basis":"press","t":"A longer Duster, sold elsewhere as the Boreal."},{"n":"Renault on a Geely platform, Brazil","when":"2027","y":2027.5,"basis":"company","t":"Designed by Renault on Geely's GEA platform and built at Curitiba. Confirmed by the president of Renault Geely do Brasil. No name yet."},{"n":"Renault Bridger","when":"End of 2027","y":2027.9,"basis":"company","t":"Small SUV that starts in India, from a concept shown with the March 2026 plan. The date is from the Indian press."},{"n":"Two electric Fords","when":"From early 2028","y":2028.1,"basis":"company","t":"Built by Renault in northern France on the platform of the Renault 5. Announced by both companies in December 2025."},{"n":"Dacia electric city and small cars","when":"By 2030","y":2030,"basis":"company","t":"Dacia plans four electric cars by 2030, one of them under €18,000."},{"n":"Renault pickup, South America","when":"By 2030","y":2030.1,"basis":"company","t":"A pickup that carries half a tonne, in the March 2026 plan."}],"M":{"eu":{"n":"EU, Iceland and Norway","s":"Europe","now":"countries that have reported 2026, against 2025"},"uk":{"n":"United Kingdom","s":"UK","now":"January to June, 2025 to 2026"},"ukv":{"n":"UK, as vans","s":"UK vans","now":"January to June, 2025 to 2026"},"br":{"n":"Brazil","s":"Brazil","now":"average month of 2025 to average month of January to November 2026","only":"January to November 2026"},"tr":{"n":"Türkiye","s":"Türkiye","now":"average month of 2025 to average month of January to November 2026","only":"January to November 2026"},"ar":{"n":"Argentina","s":"Argentina","now":"January to November, 2025 to 2026","only":"January to November 2026"},"kr":{"n":"South Korea","s":"Korea","now":"average month of 2025 to average month of January to November 2026","only":"January to November 2026"},"in":{"n":"India","s":"India","now":"June to November 2026 only"}},"cur":{"eu":["€","de","Germany"],"br":["R$","brl","Brazil"],"in":["₹","inr","India"]},"who":"Renault","cut":80};
+function similarity(a, b, w = D.W) {
+  const plat = a.p === b.p ? 1 : D.L[a.p] && D.L[a.p] === D.L[b.p] ? .55 : 0;
+  const wb = Math.max(0, 1 - Math.abs(a.wb - b.wb) / 150);
+  const len = Math.max(0, 1 - Math.abs(a.len - b.len) / 300);
+  const body = a.body === b.body ? 1 : D.B[[a.body, b.body].sort().join("|")] || 0;
+  const A = new Set(a.pt), B = new Set(b.pt), I = [...A].filter(x => B.has(x)).length;
+  const power = I / new Set([...A, ...B]).size;
+  const total = w.platform + w.wheelbase + w.length + w.body + w.power;
+  return 100 * (plat * w.platform + wb * w.wheelbase + len * w.length + body * w.body + power * w.power) / total;
+}
+function families(list, cut = D.cut, w = D.W) {
+  let g = list.map(p => [p]);
+  const S = new Map(); const key = (a, b) => a.id < b.id ? a.id + "|" + b.id : b.id + "|" + a.id;
+  for (const a of list) for (const b of list) if (a !== b) S.set(key(a, b), similarity(a, b, w));
+  for (;;) {
+    let best = -1, bi, bj;
+    for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) {
+      let s = 0; for (const a of g[i]) for (const b of g[j]) s += S.get(key(a, b));
+      s /= g[i].length * g[j].length; if (s > best) { best = s; bi = i; bj = j; }
+    }
+    if (best < cut) return g;
+    g[bi] = g[bi].concat(g[bj]); g.splice(bj, 1);
+  }
+}
+const $=i=>document.getElementById(i),P=D.P,NOW=2026.99;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const n0=x=>Math.round(x).toLocaleString("en-GB");
+const by=Object.fromEntries(P.map(p=>[p.id,p]));
+const full=p=>p.b+" "+(p.b==="DS"?p.n.replace(/^DS /,""):p.n);
+const CLS={ice:"Petrol, diesel or hybrid only",both:"Both electric and not",ev:"Electric only"};
+const PT={P:"petrol",D:"diesel",H:"hybrid",X:"plug-in or range-extender",E:"electric"};
+const MK=D.M,CUR=D.cur,mv=(p,m,i)=>p.vol[m]?p.vol[m][i]:null;
+const inM=(p,m)=>!!p.vol[m]||!!(CUR[m]&&p[CUR[m][1]])||(m==="eu"&&p.r==="Europe");
+const pc=x=>x==null?"":(x>0?"+":x<0?"−":"")+Math.abs(x*100).toFixed(0)+"%";
+const ratio=(a,b)=>a>=1000&&b!=null?b/a-1:null;
+// i=0: 2024 to 2025. i=2: so far in 2026 against its own base.
+const change=(p,m,i=2)=>{const v=p.vol[m];if(!v)return null;return v[i]>=(i?300:1000)&&v[i+1]!=null?v[i+1]/v[i]-1:null};
+const ch25=p=>ratio(p.like[0],p.like[1]);
+const about=p=>p.est==="price"?"about ":"";
+function price(p){ // [non-electric text, electric text, sortable number]
+ const f=(s,x)=>x?s+n0(x):"";
+ if(p.de)return[f("€",p.de[0]),f("€",p.de[1]),p.de[0]||p.de[1],"Germany"];
+ if(p.it)return[f("€",p.it[0]),f("€",p.it[1]),p.it[0],"Italy"];
+ if(p.es)return[f("€",p.es[0]),"",p.es[0],"Spain"];
+ if(p.usd)return p.cls==="ev"?["",f("$",p.usd),p.usd,"US"]:[f("$",p.usd),"",p.usd,"US"];
+ if(p.brl)return[f("R$",p.brl),"",p.brl,"Brazil"];
+ if(p.inr)return[f("₹",p.inr),"",p.inr,"India"];
+ return["","",null,""];
+}
+const W0={...D.W},w={...D.W};let cut=D.cut;
+/* filters */
+$("fb").insertAdjacentHTML("beforeend",[...new Set(P.map(p=>p.b))].sort().map(b=>`<option>${esc(b)}</option>`).join(""));
+$("fr").insertAdjacentHTML("beforeend",Object.keys(MK).filter(m=>m!=="ukv"&&P.some(p=>inM(p,m))).map(m=>`<option value="${m}">${MK[m].n}</option>`).join(""));
+$("mm").innerHTML=Object.keys(CUR).map(m=>`<option value="${m}">${CUR[m][2]}</option>`).join("");
+const hit=p=>{const q=$("fq").value.trim().toLowerCase(),r=$("fr").value;
+ return(!q||(full(p)+" "+p.p+" "+p.plant+" "+p.seg).toLowerCase().includes(q))&&(!r||inM(p,r))&&(!$("fb").value||p.b===$("fb").value)&&(!$("fc").value||p.cls===$("fc").value)};
+/* map */
+function axis(lo,hi,n){const s=(hi-lo)/n,m=10**Math.floor(Math.log10(s)),st=[1,2,2.5,5,10].map(k=>k*m).find(k=>k>=s),o=[];for(let v=Math.ceil(lo/st)*st;v<=hi+1e-9;v+=st)o.push(+v.toFixed(6));return o}
+function drawMap(){
+ const m=$("mm").value,X=$("mx").value,Y=$("my").value,cur=CUR[m][0],S=$("chart"),wd=S.clientWidth,h=S.clientHeight;if(!wd)return;
+ const pr=p=>m==="eu"?p.de&&(p.de[0]||p.de[1]):p[CUR[m][1]],vol=p=>p.vol[m]?p.vol[m][1]||p.vol[m][3]||0:0,isC=X==="ch"||X==="now";
+ const gx=p=>X==="age"?p.age:X==="len"?p.len/1000:change(p,m,X==="ch"?0:2),gy=p=>Y==="price"?pr(p):vol(p)||null;
+ const all=P.filter(p=>hit(p)&&inM(p,m)),pts=all.filter(p=>gx(p)!=null&&gy(p)&&!(isC&&gx(p)>1.5));
+ const nX={age:"age",len:"length",ch:"change in sales, 2024 to 2025",now:"change in sales so far in 2026"}[X],nY=Y==="price"?"Starting price":"2025 sales";
+ document.querySelector("#v-map h2").textContent=`${nY} against ${nX}`;
+ $("mapsub").textContent=(X==="age"?"Cars to the right have waited longest for a new generation. ":X==="len"?(Y==="price"?"Cars at the same length but different heights are priced apart by badge, equipment or engine. ":""):X==="ch"?"":`Change compares ${MK[m].now}. `)+"Hover for the numbers, select a circle for the full record."+(m==="eu"?" Prices are German, sales are for the EU, Iceland and Norway.":"");
+ const gone=all.filter(p=>!pts.includes(p));
+ $("mapnote").textContent=pts.length?`${pts.length} cars shown.`+(gone.length?` ${gone.length} left out for want of a ${Y==="price"?"price":"sales figure"}${isC?" or a fair base year":""}: ${gone.slice(0,8).map(p=>p.n).join(", ")}${gone.length>8?" and others":""}.`:""):"No cars match. Clear a filter or change the market.";
+ if(!pts.length){S.innerHTML="";return}
+ const L=62,R=20,T=16,B=44,xs=pts.map(gx),ys=pts.map(gy);
+ let x0=isC?Math.min(-.2,...xs)-.06:X==="len"?Math.min(...xs)-.15:0,x1=Math.max(...xs)+(isC?.1:X==="len"?.15:1),y0=0,y1=Math.max(...ys)*1.1;
+ const px=v=>L+(v-x0)/(x1-x0)*(wd-L-R),py=v=>h-B-(v-y0)/(y1-y0)*(h-T-B),mx=Math.max(...pts.map(vol),1),rad=p=>5+Math.sqrt(vol(p)/mx)*(wd<600?17:28);
+ let o="";
+ for(const t of axis(y0,y1,5))o+=`<line x1="${L}" x2="${wd-R}" y1="${py(t)}" y2="${py(t)}"/><text x="${L-8}" y="${py(t)+4}" text-anchor="end">${Y==="price"?cur:""}${t>=1000?n0(t/1000)+"k":t}</text>`;
+ for(const t of axis(x0,x1,wd<600?4:8))o+=`<text x="${px(t)}" y="${h-B+20}" text-anchor="middle">${isC?pc(t)||"0%":t}</text>`;
+ if(isC&&x0<0)o+=`<line x1="${px(0)}" x2="${px(0)}" y1="${T}" y2="${h-B}" style="stroke:var(--soft)"/>`;
+ o+=`<text x="${wd-R}" y="${h-4}" text-anchor="end">${X==="age"?"Years since launch":X==="len"?"Length, metres":"Change in sales"}</text>`;
+ pts.sort((a,b)=>vol(b)-vol(a));
+ const box=pts.map(p=>{const r=rad(p);return[px(gx(p))-r*.7,py(gy(p))-r*.7,px(gx(p))+r*.7,py(gy(p))+r*.7]}),lab=[];
+ for(const p of pts)o+=`<g tabindex="0" role="button" data-id="${p.id}" aria-label="${esc(full(p))}"><circle cx="${px(gx(p))}" cy="${py(gy(p))}" r="${rad(p)}" style="fill:var(--${p.cls})"/></g>`;
+ for(const p of pts){const r=rad(p),cx=px(gx(p)),cy=py(gy(p)),t=p.s,tw=t.length*7.4;
+  for(const [x,y,a] of [[cx,cy-r-5,"middle"],[cx+r+4,cy+4,"start"],[cx-r-4,cy+4,"end"],[cx,cy+r+14,"middle"]]){
+   const l=a==="middle"?x-tw/2:a==="start"?x:x-tw,b=[l,y-12,l+tw,y+3];
+   if(b[0]<L-4||b[2]>wd||b[1]<0||b[3]>h-B)continue;
+   if([...lab,...box].some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;
+   lab.push(b);o+=`<text class="l" x="${x}" y="${y}" text-anchor="${a}">${esc(t)}</text>`;break}}
+ S.innerHTML=o;
+}
+function tip(e,p){const m=$("mm").value,v=p.vol[m],q=price(p),c=change(p,m);
+ $("tip").innerHTML=`<b>${esc(full(p))}</b>${p.age} years old, ${esc(p.p)}<br>${[q[0]&&about(p)+q[0],q[1]&&"electric "+q[1]].filter(Boolean).join(", ")||"no price found"}<br>${v&&v[1]?n0(v[1])+" sold in 2025":v&&v[3]?n0(v[3])+" sold so far in 2026":"no 2025 sales listed"}${c!=null?`<br>${pc(c)} so far in 2026`:""}`;
+ $("tip").hidden=false;const r=$("tip").getBoundingClientRect();$("tip").style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.clientX+14))+"px";$("tip").style.top=Math.max(8,e.clientY-r.height-12)+"px"}
+$("chart").addEventListener("pointermove",e=>{const g=e.target.closest("g[data-id]");g?tip(e,by[g.dataset.id]):$("tip").hidden=true});
+$("chart").addEventListener("pointerleave",()=>$("tip").hidden=true);
+$("chart").addEventListener("keydown",e=>{const g=e.target.closest("g[data-id]");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(g.dataset.id)}});
+/* siblings */
+const NAMES={platform:"Same platform",wheelbase:"Wheelbase",length:"Length",body:"Body shape",power:"Engines"};
+$("sliders").innerHTML=Object.keys(W0).map(k=>`<label for="w-${k}">${NAMES[k]} <output id="o-${k}">${W0[k]}</output><input type="range" id="w-${k}" min="0" max="50" step="5" value="${W0[k]}"></label>`).join("")+`<label for="w-cut">Cut-off for a group <output id="o-cut">${D.cut}</output><input type="range" id="w-cut" min="60" max="95" step="1" value="${D.cut}"></label>`;
+const LO=13000,HI=1000*Math.ceil(Math.max(...P.flatMap(p=>p.de||p.it||p.es||[]))/1000),at=v=>((v-LO)/(HI-LO)*100);
+function strip(p){const q=price(p);
+ if(!p.de&&!p.it&&!p.es)return`<span class="tx">${q[2]?about(p)+(q[0]||q[1])+" in "+(q[3]==="US"?"the US":q[3]):"No price found"}</span>`;
+ const [a,b]=p.de||p.it||p.es,A=a&&at(a),B=b&&at(b),near=a&&b&&a!==b&&B-A<17,cl=x=>x>93?"e":x<4?"s":"";
+ return`<span class="tr">${a&&b?`<i style="left:${A}%;width:${B-A}%"></i>`:""}${a?`<span class="dot ice" style="left:${A}%"></span>`:""}${b?`<span class="dot ev" style="left:${B}%"></span>`:""}${a&&a!==b?`<em class="${near?"a":cl(A)}" style="left:${A}%">€${n0(a)}${!p.de?" ("+q[3]+")":""}</em>`:""}${b?`<em class="${near?"z":cl(B)}" style="left:${B}%">€${n0(b)}</em>`:""}</span>`}
+function short(g){const s=[...g].sort((a,b)=>b.v25-a.v25||b.age-a.age).map(p=>p.s),u=[...new Set(s)];
+ return u.length>3?`${u[0]}, ${u[1]} and ${u.length-2} more`:u.length===1?u[0]:u.slice(0,-1).join(", ")+" and "+u[u.length-1]}
+let FG=null;
+function drawFam(){
+ FG=FG||families(P,cut,w);
+ const G=FG.map(g=>({g,v:g.reduce((s,p)=>s+p.v25,0),v4:g.reduce((s,p)=>s+p.like[0],0),v5:g.reduce((s,p)=>s+p.like[1],0)})).sort((a,b)=>b.v-a.v).filter(x=>x.g.some(hit));
+ const multi=G.filter(x=>x.g.length>1),solo=G.filter(x=>x.g.length===1);
+ $("famcount").textContent=`${FG.length} different cars from ${P.length} products at these settings: ${FG.filter(g=>g.length>1).length} groups and ${FG.filter(g=>g.length===1).length} cars with no twin.`+(G.length<FG.length?` ${G.length} match your filters. Groups show all their members.`:"");
+ $("fams").innerHTML=multi.map(({g,v,v4,v5})=>{
+  const wb=g.map(p=>p.wb),ln=g.map(p=>p.len),r=(a)=>Math.min(...a)===Math.max(...a)?n0(a[0]):n0(Math.min(...a))+" to "+n0(Math.max(...a)),pl=[...new Set(g.map(p=>p.p))].join(" and "),de=g.filter(p=>p.de&&p.de[0]).map(p=>p.de[0]),c=ratio(v4,v5);
+  return`<div class="fam"><h3>${esc(short(g))}</h3><p>${esc(pl)}. Wheelbase ${r(wb)} mm, length ${r(ln)} mm. ${v?n0(v)+" sold in 2025"+(c!=null?`, ${pc(c)} on 2024`:"")+". ":""}${de.length>1?`Same hardware, €${n0(Math.max(...de)-Math.min(...de))} between the cheapest badge and the dearest.`:""}</p>
+  <div class="r rh"><span>Car and launch year</span><span></span><span>2025 sales</span><span>on 2024</span></div>${[...g].sort((a,b)=>b.v25-a.v25).map(p=>`<button type="button" class="r" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.launch.slice(0,4)}, ${CLS[p.cls].toLowerCase()}</small></span>${strip(p)}<span>${p.v25?n0(p.v25):p.launch<"2025-07"?"unknown":"none"}</span><span>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):p.v25?"":"new"}</span></button>`).join("")}${g.some(p=>p.doubt)?`<p class="cav">* Doubtful: the way these vans are filed seems to have changed.</p>`:""}</div>`}).join("")+(solo.length?`<div class="fam"><h3>No close twin</h3><p>Nothing else in the range scores above the cut-off.</p><div class="solo">${solo.map(({g:[p]})=>`<button type="button" class="btn" data-id="${p.id}">${esc(full(p))}</button>`).join("")}</div></div>`:"")||"<p>No cars match. Clear a filter.</p>";
+}
+$("sliders").addEventListener("input",e=>{const k=e.target.id.slice(2);$("o-"+k).textContent=e.target.value;k==="cut"?cut=+e.target.value:w[k]=+e.target.value;if(!Object.values(w).some(Boolean))w.platform=5;FG=null;drawFam()});
+$("sreset").onclick=()=>{Object.assign(w,W0);cut=D.cut;for(const k in W0){$("w-"+k).value=W0[k];$("o-"+k).textContent=W0[k]}$("w-cut").value=cut;$("o-cut").textContent=cut;FG=null;drawFam()};
+/* plan */
+const Y0=2010,Y1=2031,tx=y=>Math.max(0,(y-Y0)/(Y1-Y0)*100);
+const yr=p=>+p.launch.slice(0,4)+(+p.launch.slice(5)-1)/12;
+const grid=[2015,2020,2025,2030].map(y=>`<s style="left:${tx(y)}%"></s>`).join("")+`<s class="now" style="left:${tx(NOW)}%"></s>`;
+const ORD={none:0,later:0,reported:1,by2030:2,dated:3};
+function nextText(p){const[s,,t]=p.next;if(p.rest)return t+" "+p.rest[2];return t||(p.end?"Ended in "+p.end+".":s==="none"?p.age<5?"None announced. Too new to expect one.":"Nothing found.":"")}
+const due=p=>p.rest?ORD[p.rest[0]]:["none","later"].includes(p.next[0])&&(p.age<5||p.end)?4:ORD[p.next[0]];
+function drawPlan(){
+ const s=$("ps").value,l=P.filter(hit).sort((a,b)=>s==="next"?due(a)-due(b)||b.v25-a.v25:b[s]-a[s]);
+ $("tls").innerHTML=`<div class="pl ph"><span>Car</span><span class="tl">${[2010,2015,2020,2025,2030].map(y=>`<span style="left:${tx(y)}%${y===2010?";transform:none":""}">${y}</span>`).join("")}</span><span>What comes next</span></div>`+(l.map(p=>{
+  const a=tx(yr(p)),e=p.end?tx(+p.end+.1):tx(NOW),[k,y]=p.next;let o=grid+`<i style="left:${a}%;width:${Math.max(e-a,.6)}%"></i>`;
+  if(yr(p)<2021)o+=`<b style="left:${a}%">${p.age.toFixed(0)} years</b>`;
+  if(k==="dated"&&y>NOW)o+=`<i class="g" style="left:${e}%;width:${tx(y)-e}%"></i><u style="left:${tx(y)}%"></u>`;else if(k==="dated")o+=`<u style="left:${tx(y)}%"></u>`;
+  if(k==="by2030")o+=`<i class="p" style="left:${tx(NOW)}%;width:${tx(2030.99)-tx(NOW)}%"></i>`;
+  if(k==="later")o+=`<i class="l" style="left:${tx(NOW)}%;width:${100-tx(NOW)}%"></i>`;
+  if(k==="reported")o+=`<u class="o" style="left:${tx(y)}%"></u>`;
+  if(p.rest&&p.rest[1])o+=`<u class="o" style="left:${tx(p.rest[1])}%"></u>`;
+  return`<button type="button" class="pl" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.v25?n0(p.v25)+" in 2025":p.launch<"2025-07"?"2025 sales unknown":"new"}</small></span><span class="tl">${o}</span><span class="pt ${k==="none"&&!p.next[2]&&!p.end&&p.age>=5?"no":""}">${esc(nextText(p))}</span></button>`}).join("")||"<p>No cars match. Clear a filter.</p>");
+}
+$("nn").innerHTML=[...D.N].sort((a,b)=>a.y-b.y).map(x=>`<tr><td><b>${esc(x.n)}</b></td><td>${esc(x.when)}</td><td>${x.basis==="company"?D.who:"Press reports"}</td><td>${esc(x.t)}</td></tr>`).join("");
+/* table */
+const COL=[["Car",p=>full(p),1],["Platform",p=>p.p,1],["Age, years",p=>p.age],["Length, mm",p=>p.len],["Engines",p=>["ice","both","ev"].indexOf(p.cls),1],["Starts at",p=>price(p)[2]],["Electric from",p=>p.de?p.de[1]:p.it?p.it[1]:p.cls==="ev"?p.usd:null],["2025 sales",p=>p.v25||null],["On 2024",ch25],["So far in 2026",p=>p.now&&p.now.r!=null?p.now.r:null],["Next",p=>due(p),1]];
+let sc=7,sd=-1;
+const NX={dated:"Year given",by2030:"By 2030",reported:"Press only",later:"After 2030",none:"Nothing found"};
+const late=p=>p.now?(p.now.r!=null?pc(p.now.r)||"0%":n0(p.now.n))+" "+p.now.s:"";
+function drawTable(){
+ const l=P.filter(hit),g=COL[sc][1];l.sort((a,b)=>{const x=g(a),y=g(b);if(x==null||y==null)return(x==null)-(y==null);return(typeof x==="string"?x.localeCompare(y):x-y)*sd});
+ $("tcount").textContent=`${l.length} products, ${n0(l.reduce((s,p)=>s+p.v25,0))} sold in 2025.`;
+ $("th").innerHTML=COL.map((c,i)=>`<th scope="col" class="${i?c[2]?"t":"":"name"}"${i===sc?` aria-sort="${sd>0?"ascending":"descending"}"`:""}><button type="button" data-s="${i}">${c[0]}${i===sc?sd>0?" ↑":" ↓":""}</button></th>`).join("");
+ $("tb").innerHTML=l.map(p=>{const q=price(p);return`<tr><td class="name"><button type="button" class="lk" data-id="${p.id}">${esc(full(p))}</button></td><td class="t">${esc(p.p)}</td><td>${p.age.toFixed(1)}</td><td>${n0(p.len)}</td><td class="t">${{ice:"No electric",both:"Both",ev:"Electric"}[p.cls]}</td><td>${q[0]?about(p)+q[0]:""}</td><td>${q[1]}</td><td>${p.v25?n0(p.v25):""}</td><td>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):""}</td><td>${late(p)}</td><td class="t">${p.end&&p.next[0]==="none"?"Ended":p.next[0]==="none"&&p.age<5?"Not due yet":p.rest?"Electric only":NX[p.next[0]]}</td></tr>`}).join("");
+}
+$("th").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const i=+b.dataset.s;sd=i===sc?-sd:COL[i][2]?1:-1;sc=i;drawTable();$("th").querySelector(`[data-s="${i}"]`).focus()});
+/* details */
+const CN={DE:"Germany",FR:"France",IT:"Italy",ES:"Spain",BE:"Belgium",NL:"Netherlands",PT:"Portugal",AT:"Austria",PL:"Poland",GR:"Greece",SE:"Sweden",DK:"Denmark",IE:"Ireland",CZ:"Czechia",HU:"Hungary",RO:"Romania",HR:"Croatia",SI:"Slovenia",SK:"Slovakia",LU:"Luxembourg",NO:"Norway",FI:"Finland",BG:"Bulgaria",EE:"Estonia",LV:"Latvia",LT:"Lithuania",CY:"Cyprus",MT:"Malta",IS:"Iceland"};
+function why(a,b){const o=[a.p===b.p?"same platform":D.L[a.p]&&D.L[a.p]===D.L[b.p]?"related platform":"different platform"],x=Math.abs(a.wb-b.wb),y=b.len-a.len;
+ o.push(x?`wheelbase ${x} mm apart`:"same wheelbase",y?`${Math.abs(y)} mm ${y>0?"longer":"shorter"}`:"same length");
+ const q=a.de&&b.de&&a.de[0]&&b.de[0]?["€",b.de[0]-a.de[0]]:a.usd&&b.usd?["$",b.usd-a.usd]:a.brl&&b.brl?["R$",b.brl-a.brl]:null;
+ if(q)o.push(q[1]?`${q[0]}${n0(Math.abs(q[1]))} ${q[1]>0?"dearer":"cheaper"}`:"same price");return o.join(", ")}
+function show(id){
+ const p=by[id],q=price(p),k=p.de25,rel=P.filter(x=>x!==p).map(x=>[x,similarity(p,x,w)]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ const f=[["On sale since",new Date(p.launch+"-15").toLocaleDateString("en-GB",{month:"long",year:"numeric"})+(p.face?`, updated ${p.face}`:"")],["Age",p.age+" years"],["Platform",p.p],["Length",n0(p.len)+" mm"],["Wheelbase",n0(p.wb)+" mm"+(p.est==="wheelbase"||p.est==="dimensions"?" (estimate)":"")],["Engines",[...p.pt].map(c=>PT[c]).join(", ").replace(/^./,c=>c.toUpperCase())],["Built at",p.plant]];
+ if(q[0])f.push([`Starts at, ${q[3]}`,about(p)+q[0]]);if(q[1])f.push([`Electric from, ${q[3]}`,q[1]]);if(p.brl&&q[3]!=="Brazil")f.push(["Starts at, Brazil","R$"+n0(p.brl)]);if(p.inr&&q[3]!=="India")f.push(["Starts at, India","₹"+n0(p.inr)]);if(!q[2])f.push(["Price","None found"]);
+ const vr=Object.entries(p.vol).map(([m,v])=>`<tr><td>${MK[m].n}${p.est==="volume"&&m==="eu"?" (my estimate)":""}</td>${[0,1].map(i=>`<td>${v[i]==null?m==="br"?"unlisted":"no figure":n0(v[i])}</td>`).join("")}<td>${pc(change(p,m,0))}</td><td>${v[3]==null?"":n0(v[3])+(change(p,m)!=null?` (${pc(change(p,m))||"0%"})`:"")}</td></tr>`).join("");
+ const per=Object.entries(p.vol).filter(([,v])=>v[3]!=null).map(([m,v])=>m==="eu"&&p.part?"Europe: "+p.part.map(x=>x[0]).join(", ").replace(/, ([^,]*)$/," and $1")+" only, January to November, 2025 to 2026":MK[m].s+": "+(v[2]==null?MK[m].only||MK[m].now:MK[m].now));
+ let mix="";if(k){const s=[["Electric",k.bev,"ev"],["Plug-in or range-extender",k.phev,"both"],["Everything else",k.t-k.bev-k.phev,"ice"]].filter(x=>x[1]>0);
+  mix=`<h3>What German buyers chose in 2025</h3><div class="mix">${s.map(x=>`<i class="${x[2]}" style="flex:${x[1]}"></i>`).join("")}</div><ul class="leg">${s.map(x=>`<li><span class="dot ${x[2]}"></span>${x[0]} ${(100*x[1]/k.t).toFixed(0)}%</li>`).join("")}</ul><p class="cav">${n0(k.t)} registrations.</p>`}
+ const T=p.top&&p.top.filter(x=>x[1]>0),tot=p.vol.eu&&p.vol.eu[1];
+ $("d").innerHTML=`<div class="dh"><div><h2 id="dn">${esc(full(p))}</h2><p>${esc(p.r)}, ${{hatch:"hatchback",suv:"SUV",sedan:"saloon",pickup:"pickup",van:"van",mpv:"minivan",coupe:"coupé"}[p.body]}</p></div><button type="button" class="btn" id="dx">Close</button></div><div class="db">
+ <dl class="facts">${f.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
+ <h3>What comes next</h3><p>${esc(nextText(p))}</p>
+ ${p.note?`<h3>Worth knowing</h3><p>${esc(p.note)}</p>`:""}
+ ${vr?`<h3>Sales</h3><div class="scroll"><table class="mini" style="min-width:430px"><thead><tr><th></th><th>2024</th><th>2025</th><th>Change</th><th>2026 so far</th></tr></thead><tbody>${vr}</tbody></table></div>${per.length?`<p class="cav">What the 2026 column covers. ${esc(per.join(". "))}.</p>`:""}`:""}
+ ${p.nl?`<h3>What Dutch buyers' cars listed for in 2026</h3><div class="scroll"><table class="mini"><thead><tr><th>Engine</th><th>Average</th><th>Lowest</th><th>Cars</th></tr></thead><tbody>${p.nl.map(x=>`<tr><td>${x.e[0].toUpperCase()+x.e.slice(1)}</td><td>€${n0(x.avg)}</td><td>${x.lo<1e8?"€"+n0(x.lo):""}</td><td>${n0(x.n)}</td></tr>`).join("")}</tbody></table></div><p class="cav">List price with options and Dutch taxes, January to November, this generation only.</p>`:""}
+ ${T&&T.length&&tot?`<h3>Biggest European markets in 2025</h3><p>${T.map(x=>`${CN[x[0]]||x[0]} ${n0(x[1])} (${(100*x[1]/tot).toFixed(0)}%)`).join(", ")}.</p>`:""}${mix}
+ <h3>Nearest relatives</h3><p class="cav">Out of 100. Price isn't part of the score.</p><ul class="rel">${rel.map(([x,s])=>`<li><button type="button" data-id="${x.id}"><b>${s.toFixed(0)}</b><span>${esc(full(x))}<small>${why(p,x)}</small></span></button></li>`).join("")}</ul></div>`;
+ $("dx").onclick=()=>$("d").close();if(!$("d").open)$("d").showModal();$("d").scrollTop=0;$("dx").focus({preventScroll:true})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b){$("tip").hidden=true;show(b.dataset.id);return}
+ if(e.target===$("d")){$("d").close();return}
+ const g=e.target.closest("[data-go]");if(g){const o=JSON.parse(g.dataset.set||"{}");
+  if(o.map)$("mm").value=o.map;if(o.across)$("mx").value=o.across;if(o.order)$("ps").value=o.order;if(o.sort!=null){sc=o.sort;sd=o.dir||-1}
+  location.hash=g.dataset.go;route();document.querySelector("nav").scrollIntoView()}});
+/* views */
+const V=["findings","map","siblings","plan","table"],DRAW={map:drawMap,siblings:drawFam,plan:drawPlan,table:drawTable};
+let view="";
+function draw(){DRAW[view]&&DRAW[view]()}
+function route(){view=V.includes(location.hash.slice(1))?location.hash.slice(1):"findings";
+ for(const v of V)$("v-"+v).hidden=v!==view;$("filters").hidden=view==="findings";
+ for(const a of document.querySelectorAll("nav a"))a.hash==="#"+view?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");draw()}
+addEventListener("hashchange",route);
+for(const i of ["fq","fr","fb","fc"])$(i).addEventListener("input",()=>{if(i==="fr"&&CUR[$("fr").value])$("mm").value=$("fr").value;draw()});
+for(const i of ["mm","mx","my"])$(i).addEventListener("change",drawMap);
+$("ps").addEventListener("change",drawPlan);
+$("reset").onclick=()=>{for(const i of ["fq","fr","fb","fc"])$(i).value="";draw()};
+const ro=new ResizeObserver(()=>{if(view==="map")drawMap()});ro.observe($("chart"));
+route();
+}
+</script>
+</body>
+</html>

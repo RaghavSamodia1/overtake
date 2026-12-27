@@ -64,3 +64,16 @@ th{font-size:14px;color:var(--soft);font-weight:600}
 .stack table,table.stack{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.4em}.stack td::before{content:attr(data-l);float:inline-start;width:7.9em;margin-inline-start:-8.4em;color:var(--soft);font-size:14px}.stack td:first-child{padding-inline-start:0;font-weight:600;font-size:16px}.stack td:first-child::before{display:none}}
 @media print{.band{background:none;color:#000}nav,.end{display:none}}
 .nb{white-space:nowrap}
+.item .meta a+a{margin-inline-start:18px}
+.tools{max-width:1160px;margin:auto;padding:20px 20px 24px}
+.tools .text{max-width:680px;margin:0}
+.maker{padding-block:30px 26px;border-bottom:1px solid var(--rule)}
+.maker h2{font-weight:800;font-size:clamp(28px,4vw,40px);line-height:1.08;margin:0 0 8px}
+.covers{margin:0 0 20px;max-width:44em}
+.keys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;margin:0 0 18px}
+.keys div{border-top:2px solid var(--ink);padding-top:10px}
+.keys dt{font:700 clamp(24px,3vw,34px)/1.1 "Red Hat Display",system-ui,sans-serif}
+.keys dd{margin:4px 0 0;color:var(--soft);font-size:15px;line-height:1.4}
+.views{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 24px}.views a{display:block;padding:9px 0}
+@media(min-width:920px){.keys{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){nav{gap:16px}}
