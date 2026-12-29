@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volvo product explorer: Overtake</title>
+<meta name="description" content="Every Volvo on sale worldwide in 2025 or 2026. Age, platform, price, engines, sales and what comes next for each one, in Europe, Britain and America, with everywhere else as one figure. Cars that share their hardware are grouped, so you can see where the range overlaps."><meta name="author" content="Raghav Samodia">
+<link rel="canonical" href="https://raghavsamodia1.github.io/overtake/explorer/volvo/">
+<link rel="alternate" type="application/rss+xml" title="Overtake" href="https://raghavsamodia1.github.io/overtake/feed.xml">
+<meta property="og:site_name" content="Overtake"><meta property="og:type" content="website"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Volvo product explorer: Overtake"><meta property="og:description" content="Every Volvo on sale worldwide in 2025 or 2026. Age, platform, price, engines, sales and what comes next for each one, in Europe, Britain and America, with everywhere else as one figure. Cars that share their hardware are grouped, so you can see where the range overlaps."><meta property="og:url" content="https://raghavsamodia1.github.io/overtake/explorer/volvo/">
+<meta property="og:image" content="https://raghavsamodia1.github.io/overtake/assets/cards/explorer-volvo.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Volvo product explorer: Overtake">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070f26);--ink:light-dark(#14192b,#e8ecf6);--soft:light-dark(#525a70,#a9b3cc);--band:#0b1f4b;--panel:light-dark(#fff,#0f1a38);--tint:light-dark(#eef1f8,#0f1a38);--rule:light-dark(#d5dae6,#2a3860);--ev:light-dark(#e0115f,#ee3f80);--ice:light-dark(#2f62c9,#4f86e8);--both:#c98500;--link:light-dark(#b30c4b,#ff7fae);--bar:light-dark(#b9c3da,#3b4d7e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:.6em 0;max-width:68ch}
+a{color:var(--link)}
+.w{max-width:1240px;margin:0 auto;padding-inline:clamp(16px,3vw,32px)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+[hidden]{display:none!important}
+header{background:var(--band);color:#fff;padding-block:clamp(28px,5vw,52px) 0}
+h1{font-size:clamp(30px,5vw,50px);font-weight:800;max-width:19ch}
+header p{color:#d3dbef;font-size:17px;max-width:62ch}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px;margin:26px 0 0;padding:0}
+.keys div{border-top:1px solid #3a4f86;padding-top:10px}
+.keys dt{font:700 clamp(26px,3.4vw,38px)/1.1 "Red Hat Display",sans-serif}
+.keys dd{margin:4px 0 0;color:#d3dbef;font-size:14px;line-height:1.4}
+nav{display:flex;gap:4px;margin-top:28px;overflow-x:auto}
+nav a{flex:none;color:#d3dbef;text-decoration:none;font-weight:500;padding:11px 18px;border-radius:8px 8px 0 0;min-height:44px}
+nav a:hover{background:#17306b}
+nav a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+nav a:focus-visible{outline-offset:-4px;outline-color:#fff}
+main{padding-block:24px 56px}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:22px}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--soft);flex:1 1 150px;max-width:230px}
+select,input[type=search]{height:44px;width:100%;border:1px solid var(--rule);border-radius:8px;background:var(--panel);padding:0 10px;font-size:16px;color:var(--ink)}
+.btn,.go{min-height:44px;border:1px solid var(--rule);background:var(--panel);border-radius:8px;padding:0 16px;font-weight:500;cursor:pointer}
+.btn:hover,.go:hover{border-color:var(--ink)}
+.count{color:var(--soft);font-size:14px;margin:0 0 14px}
+h2{font-size:clamp(23px,3vw,30px);font-weight:800;margin-bottom:6px}
+.lede{color:var(--soft);margin:0 0 20px}
+/* findings */
+article{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 48px;padding-block:30px;border-top:1px solid var(--rule);align-items:start}
+article:first-of-type{border-top:0;padding-top:8px}
+article h3{font-size:clamp(20px,2.5vw,26px);font-weight:800;max-width:26ch}
+.cav{font-size:14.5px;color:var(--soft)}
+.go{margin-top:6px}
+.vis{background:var(--tint);border-radius:12px;padding:20px}
+.bars{display:grid;gap:14px}
+.b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;font-size:15px}
+.b i{grid-row:2;grid-column:1/-1;height:12px;width:var(--w);background:var(--ice);border-radius:0 4px 4px 0;min-width:3px}
+.b i.c1{background:var(--ev)}
+.b b{text-align:right}
+.mini{width:100%;border-collapse:collapse;font-size:15px}
+.mini th,.mini td{padding:7px 0 7px 12px;text-align:right;border-bottom:1px solid var(--rule);font-weight:400;font-variant-numeric:tabular-nums}
+.mini th:first-child,.mini td:first-child{text-align:left;padding-left:0}
+.mini th{color:var(--soft);font-size:14px}
+.mini b{font-weight:700}.mini.l td:first-child{padding-right:20px;line-height:1.4}
+.failed{background:var(--tint);border-radius:12px;padding:24px;margin:20px 0 0}
+.failed dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin:14px 0 0}
+.failed dt{font-weight:700}.failed dd{margin:4px 0 0}
+/* legend */
+.leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:0 0 8px;padding:0;list-style:none}
+.leg li{display:flex;gap:7px;align-items:center}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block}
+.ice{background:var(--ice)}.both{background:var(--both)}.ev{background:var(--ev)}
+/* map */
+#chart{display:block;width:100%;height:clamp(420px,62vh,620px);overflow:visible}
+#chart text{fill:var(--soft);font-size:13px}
+#chart text.l{fill:var(--ink);font-weight:500;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:3px}
+#chart line{stroke:var(--rule)}
+#chart circle{stroke:var(--bg);stroke-width:2;cursor:pointer;fill-opacity:.85}
+#chart g:focus-visible{outline:none}#chart g:focus-visible circle,#chart g:hover circle{stroke:var(--ink);fill-opacity:1}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:9px 12px;font-size:14px;line-height:1.4;max-width:260px}
+#tip b{display:block}
+/* siblings */
+details.tune{border:1px solid var(--rule);border-radius:12px;padding:0 18px;margin-bottom:24px}
+summary{cursor:pointer;padding:12px 0;font-weight:500;min-height:44px}
+.sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px 24px;padding-bottom:14px}
+.sl label{font-size:14.5px;display:block}.sl output{float:right;font-weight:700}
+input[type=range]{width:100%;height:44px;accent-color:var(--link);margin:0}
+.fam{border-top:2px solid var(--ink);padding:14px 0 26px}
+.fam h3{font-size:21px;font-weight:800}
+.fam>p{font-size:14.5px;color:var(--soft);margin:4px 0 10px}
+.r{display:grid;grid-template-columns:minmax(150px,1.2fr) minmax(0,2.4fr) 92px 74px;gap:14px;align-items:center;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--rule);padding:4px 0;text-align:left;cursor:pointer}
+.r:hover{background:var(--tint)}
+.r>span:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
+.rh{cursor:default;min-height:0;font-size:13px;color:var(--soft)}.rh:hover{background:none}.rh>span:nth-child(n+3){font-size:13px}
+.nm{font-weight:500}.nm small{display:block;font-weight:400;color:var(--soft);font-size:13px}
+.tr{position:relative;height:36px;font-size:13px;font-variant-numeric:tabular-nums}
+.tr::before{content:"";position:absolute;inset-inline:0;top:11px;border-top:1px solid var(--rule)}
+.tr i{position:absolute;top:10px;height:3px;background:var(--bar)}
+.tr .dot{position:absolute;top:5px;margin-left:-6px}
+.tr em{position:absolute;top:17px;font-style:normal;color:var(--soft);transform:translateX(-50%);white-space:nowrap}
+.tr em.a{transform:translateX(-85%)}.tr em.z{transform:translateX(-15%)}.tr em.e{transform:translateX(-100%)}.tr em.s{transform:none}
+.tx{font-size:14.5px;color:var(--soft)}
+.solo{display:flex;flex-wrap:wrap;gap:8px}
+/* plan */
+.pl{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr) minmax(140px,230px);gap:4px 16px;align-items:center;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--rule);padding:3px 0;text-align:left;cursor:pointer}
+.pl:hover{background:var(--tint)}
+.pl.ph{cursor:default;color:var(--soft);font-size:13px;min-height:30px;position:sticky;top:0;background:var(--bg);z-index:2}
+.tl{position:relative;height:30px}
+.tl i{position:absolute;top:9px;height:12px;border-radius:0 4px 4px 0;background:var(--bar)}
+.tl .p{background:repeating-linear-gradient(115deg,var(--ice) 0 3px,transparent 3px 7px);border-radius:0}
+.tl .l{height:0;top:14px;border-top:3px dotted var(--ice);background:none;border-radius:0}
+.tl .g{height:2px;top:14px;background:var(--rule)}
+.tl u{position:absolute;top:8px;width:14px;height:14px;margin-left:-7px;transform:rotate(45deg);background:var(--ice);text-decoration:none}
+.tl u.o{background:var(--bg);border:2px solid var(--ice)}
+.tl b{position:absolute;top:7px;line-height:16px;font-size:13px;font-weight:500;padding-left:6px;white-space:nowrap}
+.tl s{position:absolute;top:0;bottom:0;border-left:1px solid var(--rule);text-decoration:none}
+.tl s.now{border-left:2px solid var(--ev)}
+.ph .tl span{position:absolute;top:5px;transform:translateX(-50%)}
+.pt{font-size:14px;line-height:1.35}.pt.no{color:var(--link)}
+.key{display:inline-block;width:26px;height:12px;background:var(--bar);border-radius:0 4px 4px 0}
+.key.p{background:repeating-linear-gradient(115deg,var(--ice) 0 3px,transparent 3px 7px)}
+.key.l{height:0;border-top:3px dotted var(--ice);background:none;border-radius:0}.key.d,.key.o{width:12px;transform:rotate(45deg);border-radius:0;background:var(--ice)}.key.o{background:none;border:2px solid var(--ice)}
+/* table */
+.scroll{overflow-x:auto}
+table.big{border-collapse:collapse;font-size:14.5px;width:100%;min-width:1080px;font-variant-numeric:tabular-nums}
+.big th,.big td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}
+.big th{padding:0;vertical-align:bottom}
+.big th button{background:none;border:0;padding:8px 10px;min-height:44px;width:100%;text-align:inherit;font-weight:700;cursor:pointer;font-size:14px;line-height:1.25}
+.big th[aria-sort] button{text-decoration:underline;text-underline-offset:4px}
+.big .t{text-align:left}.big td:nth-child(5),.big td:last-child{white-space:nowrap}
+.big .name{position:sticky;left:0;background:var(--bg);text-align:left;z-index:1;width:190px}
+.lk{background:none;border:0;padding:0;text-align:left;cursor:pointer;color:var(--link);font-weight:500;min-height:24px}
+.new{width:100%;border-collapse:collapse;margin-top:10px}.new th,.new td{text-align:left;padding:9px 16px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:15px}
+.new th{font-size:14px;color:var(--soft);font-weight:500}
+/* dialog */
+dialog{border:0;border-radius:14px;background:var(--panel);color:var(--ink);width:min(780px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:0}
+dialog::backdrop{background:#070f26b3}
+.dh{position:sticky;top:0;background:var(--panel);display:flex;justify-content:space-between;gap:12px;align-items:start;padding:18px 22px 12px;border-bottom:1px solid var(--rule);z-index:2}
+.dh h2{margin:0}.dh p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.db{padding:16px 22px 26px}
+.db h3{font-size:18px;margin:24px 0 8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px 20px;margin:0}
+.facts dt{font-size:13.5px;color:var(--soft)}.facts dd{margin:0;font-weight:500}
+.mix{display:flex;gap:2px;height:16px;margin:8px 0}
+.mix i{border-radius:2px}
+.rel{list-style:none;margin:0;padding:0}
+.rel button{display:grid;grid-template-columns:46px minmax(0,1fr);gap:12px;width:100%;background:none;border:0;border-bottom:1px solid var(--rule);padding:10px 0;text-align:left;cursor:pointer;min-height:44px}
+.rel button:hover{background:var(--tint)}
+.rel b{font:700 21px/1.2 "Red Hat Display",sans-serif}
+.rel small{display:block;color:var(--soft);font-size:14px}
+footer{background:var(--tint);padding-block:32px 48px;font-size:15px}
+footer h2{font-size:22px}footer h3{font-size:16px;margin:0 0 4px}
+.src{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 44px;margin-top:16px}.src p{margin:0}
+@media(max-width:760px){
+.keys{grid-template-columns:repeat(2,minmax(0,1fr))}
+article{grid-template-columns:minmax(0,1fr)}
+.failed dl,.src{grid-template-columns:minmax(0,1fr)}
+.filters label{flex:1 1 calc(50% - 6px);max-width:none}
+.r{grid-template-columns:minmax(0,1fr) auto 62px;gap:0 12px;padding:8px 0}
+.r .tr,.r .tx{grid-row:2;grid-column:1/-1;margin:2px 8px 0}
+.r>span:nth-child(3){grid-column:2;grid-row:1}.r>span:nth-child(4){grid-column:3;grid-row:1}
+.rh>span:nth-child(2){display:none}
+.pl{grid-template-columns:minmax(0,1fr);padding:8px 0}.pl.ph{padding:0}.pl.ph>span:not(.tl){display:none}
+.big .name{width:36vw}nav{gap:2px}nav a{padding-inline:9px;font-size:15px}
+.new thead{display:none}.new tr{display:block;padding:8px 0;border-bottom:1px solid var(--rule)}.new td{display:block;border:0;padding:1px 0}
+}
+@media(prefers-reduced-motion:no-preference){.btn,.go,nav a{transition:border-color .15s,background .15s}}
+</style>
+<style>
+.site{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;font-size:16px}.site a{color:#fff;text-decoration:none;padding:11px 0}.site a:hover{text-decoration:underline}
+.site .mark{font:800 20px/1.6 "Red Hat Display",system-ui,sans-serif;margin-inline-end:auto;display:flex;gap:10px;align-items:center}.site .mark svg{width:28px;height:28px}
+header{padding-top:6px}.makers{display:flex;flex-wrap:wrap;gap:0 18px;margin:clamp(18px,4vw,40px) 0 10px;font-size:16px;max-width:none}
+.makers a{color:#d3dbef;padding:10px 0;text-underline-offset:5px;text-decoration-thickness:2px}.makers a[aria-current]{color:#fff;font-weight:700;text-decoration-color:#ee3f80;text-decoration-thickness:3px}
+.asof{font-size:15px!important;color:#b9c5e4!important}
+.site a:focus-visible,.makers a:focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#14192b;padding:10px;z-index:9}
+.endl{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:32px;border-top:1px solid var(--rule);padding-top:12px}.endl span{margin-inline-end:auto;padding:9px 0}.endl a{padding:9px 0}
+@media(max-width:480px){.site{gap:0 16px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the data</a>
+<header><div class="w">
+<div class="site" role="navigation" aria-label="Site"><a class="mark" href="../../"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13306e"/><rect x="24" y="16" width="32" height="13" rx="4" fill="#ee3f80"/><rect x="8" y="35" width="32" height="13" rx="4" fill="#8fb1f5"/></svg>Overtake</a><a href="../">Explorer</a><a href="../../calls/">Calls</a><a href="../../about/">About</a></div>
+<p class="makers"><a href="../stellantis/">Stellantis</a><a href="../renault/">Renault Group</a><a href="../volvo/" aria-current=page>Volvo</a></p>
+<h1>14 Volvos, 10 different cars</h1>
+<p>Every Volvo on sale worldwide in 2025 or 2026. Age, platform, price, engines, sales and what comes next for each one, in Europe, Britain and America, with everywhere else as one figure. Cars that share their hardware are grouped, so you can see where the range overlaps.</p>
+<p class="asof">By Raghav Samodia. Data to December 2026.</p>
+<dl class="keys"><div><dt>710,042</dt><dd>Volvos sold worldwide in 2025, down 7% on 2024. This page covers all of them</dd></div><div><dt>8.5 years</dt><dd>average age of the designs, weighted by sales. Stellantis: 7.1. Renault: 4.2</dd></div><div><dt>84%</dt><dd>of those sales are designs over five years old with no replacement announced. Stellantis: 12%</dd></div><div><dt>71%</dt><dd>of sales come from three SUVs: the XC60, the XC40 with its electric twin, and the XC90</dd></div></dl>
+<nav aria-label="Views"><a href="#findings">Findings</a><a href="#map">Map</a><a href="#siblings">Siblings</a><a href="#plan">Plan</a><a href="#table">Table</a></nav>
+</div></header>
+<main class="w" id="main">
+<div class="filters" id="filters" hidden>
+<label for="fq">Find a car<input type="search" id="fq" placeholder="XC60, SPA, Ghent"></label>
+<label for="fr">Sold in<select id="fr"><option value="">Every market</option></select></label>
+<label for="fb">Brand<select id="fb"><option value="">All brands</option></select></label>
+<label for="fc">Engines<select id="fc"><option value="">Any</option><option value="ice">Petrol, diesel or hybrid only</option><option value="both">Both electric and not</option><option value="ev">Electric only</option></select></label>
+<button type="button" class="btn" id="reset">Clear</button>
+</div>
+<section id="v-findings">
+<h2>What the data says</h2>
+<p class="lede">Seven findings, each with its weak point. Then three ideas that failed.</p>
+<article><div><h3>Three SUVs carry Volvo, and none has a replacement announced</h3><p>The XC60 alone is a third of the company, and it went on sale in 2017. All three were updated in 2026, and an update doesn't reset the clock here. Volvo has promised 13 new cars by the end of 2030 and hasn't said that any of them replaces one of these.</p><p>Across the range, 83% of sales are designs more than eight years old. The average is 8.5 years, against 7.1 at Stellantis and 4.2 at Renault.</p><p class="cav">The 13 aren't all named, so a new XC60 or XC90 could be among them. The Stellantis and Renault figures cover the markets I can count for them, and Volvo's covers the world.</p><button type="button" class="go" data-go="plan" data-set='{"order":"age"}'>See the timeline</button></div><div class="vis"><table class="mini"><thead><tr><th>Car</th><th>Sold in 2025</th><th>Share</th><th>Age</th></tr></thead><tbody><tr><td>XC60</td><td>230,655</td><td>32%</td><td>9 years</td></tr><tr><td>XC40 / EX40</td><td>166,920</td><td>24%</td><td>9 years</td></tr><tr><td>XC90</td><td>103,217</td><td>15%</td><td>12 years</td></tr><tr><td><b>All three</b></td><td><b>500,792</b></td><td><b>71%</b></td><td></td></tr></tbody></table></div></article>
+<article><div><h3>Volvo renews the engineering and keeps the look</h3><p>This one is my opinion. Volvo's design is iterative, and it has stopped being innovative. The T-shaped lights known as Thor's Hammer arrived on the XC90, now 12 years old, and new Volvos have worn a version of them since. The EX60 makes the whole lamp hammer-shaped. That's a refinement of the old idea.</p><p>The new thinking is underneath, where buyers can't see it. The XC40's 2026 update was its first real change of face in nine years, and it brought a redrawn hammer. Volvo's design chief will show a concept for a new look in spring 2027.</p><p class="cav">Steady design has a case. People know a Volvo by its lights, and the XC60 was still the best seller in its ninth year. Reviewers are split on the EX60's looks. Registers can't measure any of this.</p><button type="button" class="go" data-go="table" data-set='{"sort":2,"dir":-1}'>Sort by age</button></div><div class="vis"><table class="mini"><thead><tr><th></th><th>XC90, 2015</th><th>EX60, 2026</th></tr></thead><tbody><tr><td>Platform</td><td>SPA</td><td>SPA3</td></tr><tr><td>Battery</td><td>none, or a plug-in's</td><td>part of the structure</td></tr><tr><td>Rear body</td><td>many welded parts</td><td>large castings</td></tr><tr><td>Shape</td><td>upright SUV</td><td>SUV, lower nose</td></tr><tr><td>Lights</td><td>Thor's Hammer</td><td>Thor's Hammer</td></tr></tbody></table></div></article>
+<article><div><h3>The same hardware costs 27% more as an SUV</h3><p>The V60 and XC60 share a platform and engines, and their wheelbases are 7 mm apart. The estate is 68 mm longer. Dutch buyers' XC60s listed for €16,753 more. In Germany the cheapest XC60 starts €11,400 above the cheapest V60.</p><p>My reading is that this is what's killing the estate. If a carmaker can build one body or the other, it builds the one that brings in €17,000 more.</p><p class="cav">Part of the gap is equipment and stronger plug-in versions, which the register doesn't separate. Dutch taxes also differ between versions. List price isn't profit.</p><button type="button" class="go" data-go="siblings">See what shares what</button></div><div class="vis"><div class="bars"><div class="b"><span>XC60</span><i class="c0" style="--w:100.0%"></i><b>€78,367</b></div><div class="b"><span>V60 estate</span><i class="c1" style="--w:78.6%"></i><b>€61,614</b></div></div><p class="cav">Average Dutch list price, 2.0-litre engine, January to November 2026</p></div></article>
+<article><div><h3>In the Netherlands the new EX60 lists for less than the old XC60</h3><p>The electric EX60 is 93 mm longer, nine years newer and on Volvo's latest platform. Its average Dutch list price is €3,114 below the XC60's. In Germany the cheapest EX60 starts €3,000 above the cheapest XC60.</p><p>So on price, the replacement is ready where taxes favour electric cars. Volvo still sells 230,655 XC60s a year, most of them outside Europe, and has no new petrol car for those buyers.</p><p class="cav">Dutch purchase tax falls on carbon dioxide, so it lifts the XC60 and spares the EX60. Only 156 EX60s had been registered there by November, against 3,151 XC60s. These are list prices with options, before any discount.</p><button type="button" class="go" data-go="map" data-set='{"map":"eu","across":"len"}'>See prices against size</button></div><div class="vis"><table class="mini"><thead><tr><th></th><th>XC60</th><th>EX60</th></tr></thead><tbody><tr><td>On sale since</td><td>2017</td><td>2026</td></tr><tr><td>Dutch average</td><td>€78,367</td><td>€75,253</td></tr><tr><td>Dutch cheapest</td><td>€58,914</td><td>€66,774</td></tr><tr><td>German starting price</td><td>€59,990</td><td>€62,990</td></tr><tr><td>Length</td><td>4,710 mm</td><td>4,803 mm</td></tr></tbody></table></div></article>
+<article><div><h3>Saloons and estates account for 77% of the sales Volvo lost</h3><p>Four low cars sold 41,047 fewer in 2025. The V90 ended that October. The S60 has left Europe and America, and the V60 left America in 2026. None has a successor with the same job.</p><p>The one new low car is the electric ES90. In the Netherlands it sold 278 to the end of November 2026, against 1,671 V60s, at an average of €85,334 against €61,614.</p><p class="cav">Volvo chose much of this by withdrawing cars, so it isn't a pure measure of demand. The new ES90, under 500 cars, sits in the other row.</p><button type="button" class="go" data-go="plan" data-set='{"order":"next"}'>See what's ending</button></div><div class="vis"><table class="mini"><thead><tr><th></th><th>2024</th><th>2025</th><th>Change</th></tr></thead><tbody><tr><td>Saloons and estates</td><td>128,238</td><td>87,191</td><td>−32%</td></tr><tr><td>Everything else</td><td>635,151</td><td>622,851</td><td>−2%</td></tr><tr><td><b>Volvo</b></td><td><b>763,389</b></td><td><b>710,042</b></td><td><b>−7%</b></td></tr></tbody></table><p class="cav">Worldwide. Saloons and estates are the S60, S90, V60 and V90</p></div></article>
+<article><div><h3>Volvo's electric sales fell in Europe while Renault's doubled</h3><p>Volvo added the EX90 and the ES90 and sold fewer electric cars. The EX30, its cheapest, went from 98,065 to 78,612 worldwide. The EX90 added 14,505, and it starts at €84,190 in Germany against €34,990 for the EX30.</p><p>Renault's electric models more than doubled in the EU that year, led by a small car. Volvo's next one, reported as the EX50, sits in the middle of its range.</p><p class="cav">2026 looks better. Volvo's electric sales were up 28% worldwide from September to November, with the EX60 arriving. American growth in 2025 came before tax credits ended that autumn.</p><button type="button" class="go" data-go="map" data-set='{"map":"eu"}'>See the electric prices</button></div><div class="vis"><table class="mini"><thead><tr><th>Fully electric</th><th>2024</th><th>2025</th><th>Change</th></tr></thead><tbody><tr><td>Europe</td><td>133,070</td><td>103,608</td><td>−22%</td></tr><tr><td>America</td><td>5,608</td><td>10,708</td><td>+91%</td></tr><tr><td>China</td><td>4,349</td><td>2,342</td><td>−46%</td></tr><tr><td>Everywhere else</td><td>32,167</td><td>35,172</td><td>+9%</td></tr><tr><td><b>Volvo</b></td><td><b>175,194</b></td><td><b>151,830</b></td><td><b>−13%</b></td></tr></tbody></table></div></article>
+<article><div><h3>Two old SUVs are 67% of Volvo's American sales</h3><p>America takes 39% of all XC90s. The XC90 had its best American year in 2025, at ten years old. The average design Volvo sells there is 9.6 years old, against 8.2 in the EU.</p><p>The range around those two is shrinking. The EX30, EX40, EC40, V60 and both saloons have left or are leaving. The EX60 and a second car built at Charleston are the additions.</p><p class="cav">A record year for a ten-year-old car argues against the idea that Volvo must hurry. But the company says American demand was weak in the autumn of 2026.</p><button type="button" class="go" data-go="table">See the table</button></div><div class="vis"><div class="bars"><div class="b"><span>XC60</span><i class="c0" style="--w:100.0%"></i><b>41,105</b></div><div class="b"><span>XC90</span><i class="c0" style="--w:97.8%"></i><b>40,217</b></div><div class="b"><span>XC40 and EX40</span><i class="c1" style="--w:58.3%"></i><b>23,980</b></div><div class="b"><span>EX30</span><i class="c1" style="--w:13.2%"></i><b>5,409</b></div><div class="b"><span>EX90</span><i class="c1" style="--w:9.5%"></i><b>3,913</b></div><div class="b"><span>Everything else</span><i class="c1" style="--w:17.0%"></i><b>6,983</b></div></div><p class="cav">Sold in the United States, 2025</p></div></article>
+<div class="failed"><h2>Ideas I tested that didn't hold</h2><dl><div><dt>Old designs lose sales.</dt><dd>Not at Volvo in 2025. The link is 0.39 over 7 European models, which means the older ones held up slightly better. That's too few cars to prove anything.</dd></div><div><dt>A sloping roof earns a premium.</dt><dd>Barely. The EC40 lists 3% above the EX40 in the Netherlands, and the EX40 sells 7 times as many.</dd></div><div><dt>The XC70 turned China round.</dt><dd>Not in 2025. It sold 14,199 in its first few months, and Volvo's Chinese sales still fell 4%, to 149,549. It may show up in 2026, but Volvo no longer publishes sales by model.</dd></div></dl></div>
+</section>
+<section id="v-map" hidden>
+<h2>Price against age</h2>
+<p class="lede" id="mapsub"></p>
+<div class="filters">
+<label for="mm">Prices from<select id="mm"></select></label>
+<label for="mx">Across<select id="mx"><option value="age">Age</option><option value="len">Length</option><option value="ch">Change, 2024 to 2025</option><option value="now">Change so far in 2026</option></select></label>
+<label for="my">Up<select id="my"><option value="price">Starting price</option><option value="vol">2025 sales</option></select></label>
+</div>
+<ul class="leg"><li><span class="dot ice"></span>Petrol, diesel or hybrid only</li><li><span class="dot both"></span>Both electric and not</li><li><span class="dot ev"></span>Electric only</li><li>Bigger circle, more sales in 2025</li></ul>
+<svg id="chart" role="group" aria-label="Chart of products. The Table tab holds the same numbers."></svg>
+<p class="count" id="mapnote"></p>
+</section>
+<section id="v-siblings" hidden>
+<h2>Cars that share their hardware</h2>
+<p class="lede">Each group is one car underneath, or close to it. The dots are the cheapest German list prices. Select a car for its details and nearest relatives.</p>
+<ul class="leg"><li><span class="dot ice"></span>Petrol or hybrid price</li><li><span class="dot ev"></span>Electric price</li></ul>
+<details class="tune"><summary>Change how likeness is scored</summary>
+<div class="sl" id="sliders"></div>
+<p class="cav">Platform counts in full for the same platform and about half for a close descendant, such as CMA and SMA. Wheelbase stops counting at 150 mm apart and length at 300 mm. The count stays at 10 with cut-offs from 71 to 81. At 72 it's 10 and at 88 it's 12.</p>
+<p><button type="button" class="btn" id="sreset">Back to my settings</button></p></details>
+<p class="count" id="famcount"></p>
+<div id="fams"></div>
+</section>
+<section id="v-plan" hidden>
+<h2>When each car arrived and when it's due to go</h2>
+<p class="lede">Bars run from the first sale in this generation. "By 2030" means Volvo has promised a new one without a year.</p>
+<div class="filters"><label for="ps">Order<select id="ps"><option value="age">Oldest first</option><option value="v25">Biggest sellers first</option><option value="next">No replacement found first</option></select></label></div>
+<ul class="leg"><li><span class="key"></span>On sale</li><li><span class="key d"></span>Replacement, year given</li><li><span class="key p"></span>Promised by 2030</li><li><span class="key l"></span>After 2030</li><li><span class="key o"></span>Press reports only</li></ul>
+<div id="tls"></div>
+<h2 style="margin-top:44px">New names on the way</h2>
+<p class="lede">Cars in the plan that don't replace one listed above, or that Volvo hasn't matched to one.</p>
+<table class="new"><thead><tr><th>Car</th><th>Due</th><th>Who says so</th><th>What's known</th></tr></thead><tbody id="nn"></tbody></table>
+</section>
+<section id="v-table" hidden>
+<h2>Every product</h2>
+<p class="lede">Select a heading to sort. Prices are the cheapest version, in the currency of the market.</p>
+<p class="count" id="tcount"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Product table"><table class="big"><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+</section>
+</main>
+<footer><div class="w">
+<h2>Where the numbers come from</h2>
+<div class="src"><div><h3>Sales in the EU, Iceland and Norway</h3><p>New passenger cars, 2024 and 2025, from the <a href="https://www.eea.europa.eu/en/datahub">European Environment Agency's CO₂ census</a>. Vans filed as goods vehicles are missing. The 2025 file is provisional. In France it runs about 6% above the trade's own count, so I never set one against the other. Its yearly changes are close: the Sandero is down 15% in both.</p></div>
+<div><h3>British sales</h3><p>New cars and vans by model, 2024 to June 2026, from the Department for Transport's <a href="https://www.gov.uk/government/statistical-data-sets/vehicle-licensing-statistics-data-files">vehicle licensing file VEH0160</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>.</p></div>
+<div><h3>Europe in 2026</h3><p>No free source covers every country yet. I use the ones that have reported: the <a href="https://opendata.rdw.nl/">Dutch vehicle register</a>, Italy's top 50 from <a href="https://www.unrae.it/dati-statistici/immatricolazioni/7895/immatricolazioni-in-italia-di-autovetture-e-fuoristrada-top-50-modelli-novembre-2026">UNRAE</a>, France's best sellers from <a href="https://www.planeterenault.com/30-alliance/1707-resultats/1597-actualite-automobile/13518-resultats-commerciaux-france-novembre-2026/amp/">Planète Renault</a> and the UK to June. Italy compares the same eleven months. For France, and for Italian cars outside last year's top 50, the 2025 base is eleven twelfths of the full year, so a change of a few points means little.</p></div>
+<div><h3>Prices as sold</h3><p>The Dutch register records each new car's list price with its options and taxes. I read totals by model, wheelbase and engine size, never single cars. The averages reflect what people chose, so a brand whose buyers tick more boxes looks dearer.</p></div>
+<div><h3>Electric share</h3><p>Germany only, 2025, from the registration tables of the <a href="https://www.kba.de/">KBA</a>, the German vehicle authority. I found no free source by model for the whole of Europe.</p></div>
+<div><h3>Volvo's own totals</h3><p>Worldwide sales by model from Volvo's sales releases for <a href="https://www.marketscreener.com/news/volvo-cars-reports-december-and-2025-sales-ce7e59dcd88af524">December 2025</a>, by region from <a href="https://www.best-selling-cars.com/brands/2025-full-year-global-volvo-worldwide-car-sales-by-country-and-model/">Best Selling Cars</a>. The models add up to Volvo's published 763,389 for 2024 and 710,042 for 2025.</p></div>
+<div><h3>American sales</h3><p>Volvo's <a href="https://www.volvocars.com/us/media/corporate/sales-volumes/2025-12/">table by model for 2025</a>. It has no model table for 2026 that I could find.</p></div>
+<div><h3>Rest of the world</h3><p>Volvo's worldwide figure for each car, less Europe, Britain and America. More than half is China, which Volvo doesn't split by model. Registrations and Volvo's own sales don't fall in the same month, so small numbers here can be off by a few hundred. The European census is also short: with Britain added it has Volvo down 13% in 2025, and Volvo itself says 10%. Treat a single car's European change as rough.</p></div>
+<div><h3>2026 so far</h3><p>Volvo sold <a href="https://www.volvocars.com/intl/media/press-releases/ED22C22650C11324/">150,919 cars from September to November 2026</a>, down 17%, and no longer gives a split by model. So the 2026 changes here come from the Netherlands and Britain, plus Italy where a car makes the top 50.</p></div>
+<div><h3>List prices</h3><p>Germany: cheapest list price including 19% VAT, from <a href="https://www.autobild.de/marken-modelle">AUTO BILD's tables</a> on 29 December 2026. The EX40 is from <a href="https://www.electrive.com/2026/09/11/volvo-ex40-facelift-now-available-from-e47490/">electrive</a>. I couldn't confirm the EC40's price, so it has none.</p></div>
+<div><h3>The plan</h3><p><a href="https://newmobility.news/en/2026/12/21/can-geely-turn-volvo-ghent-into-a-european-automotive-powerhouse/">Newmobility on Ghent</a>, <a href="https://www.carsguide.com.au/car-news/2027-volvo-xc60-given-big-update-so-the-ageing-suv-can-take-on-bmw-x3-audi-q5-and-more">CarsGuide on the XC60</a>, <a href="https://www.hagerty.com/media/news/volvo-drops-sedans-evs-wagons-report/">Hagerty on the V60</a> and <a href="https://www.autonext.co/news/volvo-xc40-ex40-ec40-facelift-prices-us-ex40-dropped">AutoNext on the XC40 family</a>. My own version of what Volvo should build is in <a href="https://raghavsamodia1.github.io/overtake/volvo-product-plan/">the Volvo piece</a>.</p></div>
+<div><h3>Design</h3><p>The history of the lights is from <a href="https://carbuzz.com/volvo-ex60-thors-hammer-headlamps/">CarBuzz</a>. That the design isn't innovative is my opinion, and reviewers disagree with each other about it.</p></div>
+<div><h3>Sizes and launch dates</h3><p>Mostly Wikipedia, checked against the Dutch register where the car is sold there. Launch months can be a few months out. A facelift doesn't reset the age.</p></div></div><div class="endl"><span>Overtake, by Raghav Samodia</span><a href="../">Explorer</a><a href="../../about/">About</a><a href="../../calls/">Calls</a><a href="../../feed.xml">RSS</a></div></div></footer>
+<dialog id="d" aria-labelledby="dn"></dialog>
+<div id="tip" hidden></div>
+<script>
+{
+const D={"P":[{"id":"xc60","b":"Volvo","n":"XC60","r":"Europe","seg":"D","body":"suv","p":"SPA","launch":"2017-07","face":"2026","pt":"HX","wb":2865,"len":4710,"plant":"Torslanda, Chengdu","de":[59990,null],"next":["none",null,"Volvo hasn't announced a new one. The electric EX60 is sold beside it, and the XC60 got a big update in 2026. American production starts in early 2027."],"note":"Volvo's best seller. The EX60 was first meant to replace it.","age":9.4,"cls":"ice","part":[["Netherlands",3171,3167]],"nl":[{"e":"2.0 litre","n":3151,"avg":78367,"lo":58914}],"vol":{"eu":[76938,69829,3171,3167],"uk":[12871,12567,6072,6561],"ukv":[3,0,0,0],"us":[38892,41105,null,null],"row":[102149,107154,null,null]},"v24":230853,"v25":230655,"like":[230853,230655],"live":[9243,9728],"de25":{"t":23326,"bev":0,"phev":14615},"top":[["DE",23332,21835],["SE",15967,16858],["PL",6811,6164],["ES",3650,3800],["NL",2944,3610]],"s":"XC60","now":{"r":0.05247214107973597,"s":"Europe"}},{"id":"xc90","b":"Volvo","n":"XC90","r":"Europe","seg":"E","body":"suv","p":"SPA","launch":"2015-02","face":"2026","pt":"HX","wb":2984,"len":4953,"plant":"Torslanda","de":[81490,null],"next":["none",null,"Volvo has confirmed a bigger SUV, without a date. It hasn't said that car replaces the XC90."],"note":"The oldest design in the range, updated in 2019, 2024 and 2026.","age":11.8,"cls":"ice","part":[["Netherlands",1407,1566]],"nl":[{"e":"2.0 litre","n":1564,"avg":103978,"lo":87161}],"vol":{"eu":[26040,23380,1407,1566],"uk":[9349,8084,4198,4553],"us":[39492,40217,null,null],"row":[33740,31536,null,null]},"v24":108621,"v25":103217,"like":[108621,103217],"live":[5605,6119],"de25":{"t":8954,"bev":0,"phev":8237},"top":[["DE",8973,9456],["PL",1853,1738],["SE",1762,2713],["ES",1311,1516],["CZ",1236,1316]],"s":"XC90"},{"id":"xc40","b":"Volvo","n":"XC40 / EX40","r":"Europe","seg":"C","body":"suv","p":"CMA","launch":"2017-11","face":"2026","pt":"HE","wb":2702,"len":4440,"plant":"Ghent","de":[43990,47490],"next":["none",null,"Volvo hasn't announced a new one. A high-volume car planned at Ghent with Geely may take its place, and nobody has said so."],"rest":["none",null,"That goes for the petrol car and the electric one."],"note":"One car with two names: petrol cars are XC40, electric ones EX40. Counted together because Volvo counts them together, and because electric cars were called XC40 until 2024.","age":9.1,"cls":"both","part":[["Netherlands",4836,5280]],"nl":[{"e":"electric","n":3742,"avg":52544,"lo":41824},{"e":"2.0 litre","n":1537,"avg":58188,"lo":47270}],"vol":{"eu":[77564,80092,4836,5280],"uk":[31241,33988,17128,18264],"us":[26557,23980,null,null],"row":[38528,28860,null,null]},"v24":173890,"v25":166920,"like":[173890,166920],"live":[21964,23544],"de25":{"t":15157,"bev":2641,"phev":2},"top":[["DE",15152,11310],["SE",11280,7113],["ES",7953,9451],["IT",7853,8358],["NL",5985,9538]],"s":"XC40","now":{"r":0.07193589510107445,"s":"Europe"}},{"id":"xc70","b":"Volvo","n":"XC70","r":"China","seg":"D","body":"suv","p":"SMA","launch":"2025-09","pt":"X","wb":2895,"len":4815,"plant":"Taizhou","next":["none"],"note":"A plug-in hybrid for China, related to the Lynk & Co 08.","age":1.3,"cls":"ice","vol":{"row":[0,14199,null,null]},"v24":0,"v25":14199,"like":[0,14199],"s":"XC70"},{"id":"ex30","b":"Volvo","n":"EX30","r":"Europe","seg":"B","body":"suv","p":"SEA","launch":"2023-11","pt":"E","wb":2650,"len":4233,"plant":"Ghent, Zhangjiakou","de":[null,34990],"next":["none"],"note":"On Geely's small electric platform. Includes the Cross Country. Withdrawn from America in 2026.","age":3.1,"cls":"ev","part":[["Netherlands",3898,4413]],"nl":[{"e":"electric","n":4413,"avg":40086,"lo":31895}],"vol":{"eu":[65776,35135,3898,4413],"uk":[9899,10277,4293,4498],"ukv":[0,0,0,4],"us":[240,5409,null,null],"row":[22150,27791,null,null]},"v24":98065,"v25":78612,"like":[98065,78612],"live":[8191,8915],"de25":{"t":4749,"bev":4749,"phev":0},"top":[["NL",5263,10802],["NO",5208,7230],["DE",4748,8772],["SE",4319,7582],["BE",3648,6504]],"s":"EX30","now":{"r":0.08790135514589181,"s":"Europe"}},{"id":"ec40","b":"Volvo","n":"EC40","r":"Europe","seg":"C","body":"suv","p":"CMA","launch":"2021-10","face":"2026","pt":"E","wb":2702,"len":4440,"plant":"Ghent","next":["none",null,"Volvo hasn't announced a new one."],"note":"The EX40 with a sloping roof. Called the C40 until 2024.","age":5.2,"cls":"ev","part":[["Netherlands",694,554]],"nl":[{"e":"electric","n":554,"avg":54045,"lo":47324}],"vol":{"eu":[11262,7473,694,554],"uk":[2100,482,298,218],"us":[1420,412,null,null],"row":[5598,3436,null,null]},"v24":20380,"v25":11803,"like":[20380,11803],"live":[992,772],"de25":{"t":530,"bev":530,"phev":0},"top":[["SE",2134,3268],["BE",1333,1928],["NL",872,1345],["FR",574,691],["NO",559,507]],"s":"EC40","now":{"r":-0.22177419354838712,"s":"Europe"}},{"id":"ex60","b":"Volvo","n":"EX60","r":"Europe","seg":"D","body":"suv","p":"SPA3","launch":"2026-06","pt":"E","wb":2970,"len":4803,"plant":"Torslanda","de":[null,62990],"next":["none"],"note":"Production began in April 2026. The first Volvo with a cast rear body section and a battery built into the structure.","age":0.5,"cls":"ev","part":[["Netherlands",0,156]],"nl":[{"e":"electric","n":156,"avg":75253,"lo":66774}],"vol":{"eu":[0,0,0,156],"uk":[0,0,0,3]},"v24":0,"v25":0,"like":[0,0],"live":[0,159],"s":"EX60"},{"id":"ex90","b":"Volvo","n":"EX90","r":"Europe","seg":"E","body":"suv","p":"SPA2","launch":"2024-07","pt":"E","wb":2985,"len":5037,"plant":"Charleston","de":[null,84190],"next":["none"],"age":2.4,"cls":"ev","part":[["Netherlands",913,328]],"nl":[{"e":"electric","n":328,"avg":105267,"lo":81580}],"vol":{"eu":[862,9936,913,328],"uk":[66,899,345,457],"us":[858,3913,null,null],"row":[20,1563,null,null]},"v24":1806,"v25":16311,"like":[1806,16311],"live":[1258,785],"de25":{"t":1455,"bev":1455,"phev":0},"top":[["NO",2003,51],["SE",1661,347],["BE",1558,25],["DE",1454,102],["NL",964,54]],"s":"EX90","now":{"r":-0.375993640699523,"s":"Europe"}},{"id":"es90","b":"Volvo","n":"ES90","r":"Europe","seg":"E","body":"sedan","p":"SPA2","launch":"2025-06","pt":"E","wb":3102,"len":5000,"plant":"Chengdu","de":[null,83290],"next":["none"],"note":"Registrations in Europe ran ahead of Volvo's own count of 325 in 2025.","age":1.5,"cls":"ev","part":[["Netherlands",3,278]],"nl":[{"e":"electric","n":278,"avg":85334,"lo":67355}],"vol":{"eu":[0,313,3,278],"uk":[0,92,0,81]},"v24":0,"v25":405,"like":[0,405],"live":[3,359],"top":[["SE",166,0],["NO",36,0],["DE",35,0],["NL",27,0],["FR",16,0]],"s":"ES90"},{"id":"em90","b":"Volvo","n":"EM90","r":"China","seg":"E","body":"mpv","p":"SEA","launch":"2023-11","pt":"E","wb":3205,"len":5206,"plant":"Ningbo","next":["none"],"note":"A Zeekr 009 with a Volvo badge and front.","age":3.1,"cls":"ev","vol":{"row":[1536,809,null,null]},"v24":1536,"v25":809,"like":[1536,809],"s":"EM90"},{"id":"v60","b":"Volvo","n":"V60","r":"Europe","seg":"D","body":"hatch","p":"SPA","launch":"2018-05","pt":"HX","wb":2872,"len":4778,"plant":"Ghent","de":[48590,null],"next":["none",null,"Nothing announced. A 2025 report had production ending in 2028. It left America in 2026."],"note":"An estate. Includes the Cross Country. The German engine split also covers a few S60s.","age":8.6,"cls":"ice","part":[["Netherlands",2246,1671]],"nl":[{"e":"2.0 litre","n":1671,"avg":61614,"lo":46630}],"vol":{"eu":[24408,15940,2246,1671],"uk":[435,1993,1181,828],"ukv":[1,0,0,1],"us":[2859,3886,null,null],"row":[6435,5231,null,null]},"v24":34138,"v25":27050,"like":[34138,27050],"live":[3427,2500],"de25":{"t":4211,"bev":0,"phev":2692},"top":[["SE",4708,6523],["DE",4128,6600],["NL",2373,3639],["PL",861,1071],["FR",606,910]],"s":"V60","now":{"r":-0.2707907791070907,"s":"Europe"}},{"id":"v90","b":"Volvo","n":"V90","r":"Europe","seg":"E","body":"hatch","p":"SPA","launch":"2016-09","end":"2025","pt":"HX","wb":2941,"len":4945,"plant":"Torslanda","next":["none",null,"Ended in October 2025, without a replacement."],"note":"An estate. Includes the Cross Country.","age":10.3,"cls":"ice","part":[["Netherlands",421,22]],"nl":[{"e":"2.0 litre","n":22,"avg":77683,"lo":75124}],"vol":{"eu":[6702,4280,421,22],"uk":[487,615,435,87],"us":[532,744,null,null],"row":[2218,2519,null,null]},"v24":9939,"v25":8158,"like":[9939,8158],"live":[856,109],"top":[["SE",2233,3231],["DE",891,1251],["NL",402,235],["PL",301,378],["BE",68,199]],"s":"V90","now":{"r":-0.8726635514018691,"s":"Europe"}},{"id":"s60","b":"Volvo","n":"S60","r":"China","seg":"D","body":"sedan","p":"SPA","launch":"2018-08","pt":"HX","wb":2872,"len":4761,"plant":"Daqing","next":["none",null,"Nothing announced. It left Europe and America in 2024 and is still built in China."],"age":8.3,"cls":"ice","part":[["Netherlands",34,0]],"vol":{"eu":[3441,170,34,0],"uk":[119,62,23,34],"ukv":[1,0,0,0],"us":[13029,940,null,null],"row":[27361,25111,null,null]},"v24":43951,"v25":26283,"like":[43951,26283],"live":[57,34],"top":[["DE",74,1237],["BE",35,104],["NL",14,372],["ES",11,234],["IT",11,38]],"s":"S60"},{"id":"s90","b":"Volvo","n":"S90","r":"China","seg":"E","body":"sedan","p":"SPA","launch":"2016-09","face":"2025","pt":"HX","wb":3061,"len":5083,"plant":"Daqing","next":["none",null,"Nothing announced. The electric ES90 is sold beside it."],"note":"Sizes are for the long version, which is nearly all of its sales.","age":10.3,"cls":"ice","part":[["Netherlands",2,0]],"vol":{"eu":[1438,177,2,0],"uk":[26,7,6,0],"us":[1364,1001,null,null],"row":[37382,24515,null,null]},"v24":40210,"v25":25700,"like":[40210,25700],"live":[8,0],"top":[["IT",68,16],["DE",61,679],["RO",13,61],["BE",9,26],["SK",8,7]],"s":"S90"}],"W":{"platform":35,"wheelbase":25,"length":15,"body":15,"power":10},"L":{"CMA":"c","SMA":"c","SPA":"s","SPA2":"s","SPA3":"s"},"B":{"hatch|sedan":0.5,"hatch|suv":0.3,"mpv|van":0.5},"N":[{"n":"Long-range hybrid for China","when":"Mid-2027","y":2027.5,"basis":"company","t":"Two cars tailored to China are due in mid-2027, out of six promised for China. Volvo hasn't named them."},{"n":"EX50","when":"After summer 2027","y":2027.75,"basis":"press","t":"An electric SUV between the EX40 and the EX60. The name, and the new Košice factory in Slovakia, come from press reports."},{"n":"High-volume car with Geely, Ghent","when":"2028","y":2028.5,"basis":"press","t":"Volvo and Geely Auto have said they'll develop it together. The date is from the press, which expects it to sit between the EX30 and the XC40."},{"n":"Second car at Charleston","when":"By 2030","y":2030,"basis":"company","t":"A new car for America with more than one kind of engine. It joins the EX90, and the XC60 from early 2027."},{"n":"SUV bigger than the XC90","when":"No date","y":2030.5,"basis":"company","t":"Confirmed by Volvo's design chief, mainly for America. It may be the same car as the one above."}],"M":{"eu":{"n":"EU, Iceland and Norway","s":"Europe","now":"countries that have reported 2026, against 2025"},"uk":{"n":"United Kingdom","s":"UK","now":"January to June, 2025 to 2026"},"ukv":{"n":"UK, as vans","s":"UK vans","now":"January to June, 2025 to 2026"},"us":{"n":"United States","s":"US","now":"January to September, 2025 to 2026","only":"January to September 2026"},"row":{"n":"Rest of the world","s":"Rest","now":""}},"cur":{"eu":["€","de","Germany"]},"who":"Volvo","cut":80};
+function similarity(a, b, w = D.W) {
+  const plat = a.p === b.p ? 1 : D.L[a.p] && D.L[a.p] === D.L[b.p] ? .55 : 0;
+  const wb = Math.max(0, 1 - Math.abs(a.wb - b.wb) / 150);
+  const len = Math.max(0, 1 - Math.abs(a.len - b.len) / 300);
+  const body = a.body === b.body ? 1 : D.B[[a.body, b.body].sort().join("|")] || 0;
+  const A = new Set(a.pt), B = new Set(b.pt), I = [...A].filter(x => B.has(x)).length;
+  const power = I / new Set([...A, ...B]).size;
+  const total = w.platform + w.wheelbase + w.length + w.body + w.power;
+  return 100 * (plat * w.platform + wb * w.wheelbase + len * w.length + body * w.body + power * w.power) / total;
+}
+function families(list, cut = D.cut, w = D.W) {
+  let g = list.map(p => [p]);
+  const S = new Map(); const key = (a, b) => a.id < b.id ? a.id + "|" + b.id : b.id + "|" + a.id;
+  for (const a of list) for (const b of list) if (a !== b) S.set(key(a, b), similarity(a, b, w));
+  for (;;) {
+    let best = -1, bi, bj;
+    for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) {
+      let s = 0; for (const a of g[i]) for (const b of g[j]) s += S.get(key(a, b));
+      s /= g[i].length * g[j].length; if (s > best) { best = s; bi = i; bj = j; }
+    }
+    if (best < cut) return g;
+    g[bi] = g[bi].concat(g[bj]); g.splice(bj, 1);
+  }
+}
+const $=i=>document.getElementById(i),P=D.P,NOW=2026.99;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const n0=x=>Math.round(x).toLocaleString("en-GB");
+const by=Object.fromEntries(P.map(p=>[p.id,p]));
+const full=p=>p.b+" "+(p.b==="DS"?p.n.replace(/^DS /,""):p.n);
+const CLS={ice:"Petrol, diesel or hybrid only",both:"Both electric and not",ev:"Electric only"};
+const PT={P:"petrol",D:"diesel",H:"hybrid",X:"plug-in or range-extender",E:"electric"};
+const MK=D.M,CUR=D.cur,mv=(p,m,i)=>p.vol[m]?p.vol[m][i]:null;
+const inM=(p,m)=>!!p.vol[m]||!!(CUR[m]&&p[CUR[m][1]])||(m==="eu"&&p.r==="Europe");
+const pc=x=>x==null?"":Math.abs(x)<.005?"0%":(x>0?"+":x<0?"−":"")+Math.abs(x*100).toFixed(0)+"%";
+const ratio=(a,b)=>a>=1000&&b!=null?b/a-1:null;
+// i=0: 2024 to 2025. i=2: so far in 2026 against its own base.
+const change=(p,m,i=2)=>{const v=p.vol[m];if(!v)return null;return v[i]>=(i?300:1000)&&v[i+1]!=null?v[i+1]/v[i]-1:null};
+const ch25=p=>ratio(p.like[0],p.like[1]);
+const about=p=>p.est==="price"?"about ":"";
+function price(p){ // [non-electric text, electric text, sortable number]
+ const f=(s,x)=>x?s+n0(x):"";
+ if(p.de)return[f("€",p.de[0]),f("€",p.de[1]),p.de[0]||p.de[1],"Germany"];
+ if(p.it)return[f("€",p.it[0]),f("€",p.it[1]),p.it[0],"Italy"];
+ if(p.es)return[f("€",p.es[0]),"",p.es[0],"Spain"];
+ if(p.usd)return p.cls==="ev"?["",f("$",p.usd),p.usd,"US"]:[f("$",p.usd),"",p.usd,"US"];
+ if(p.brl)return[f("R$",p.brl),"",p.brl,"Brazil"];
+ if(p.inr)return[f("₹",p.inr),"",p.inr,"India"];
+ return["","",null,""];
+}
+const W0={...D.W},w={...D.W};let cut=D.cut;
+/* filters */
+$("fb").insertAdjacentHTML("beforeend",[...new Set(P.map(p=>p.b))].sort().map(b=>`<option>${esc(b)}</option>`).join(""));
+$("fr").insertAdjacentHTML("beforeend",Object.keys(MK).filter(m=>m!=="ukv"&&P.some(p=>inM(p,m))).map(m=>`<option value="${m}">${MK[m].n}</option>`).join(""));
+$("mm").innerHTML=Object.keys(CUR).map(m=>`<option value="${m}">${CUR[m][2]}</option>`).join("");
+const hit=p=>{const q=$("fq").value.trim().toLowerCase(),r=$("fr").value;
+ return(!q||(full(p)+" "+p.p+" "+p.plant+" "+p.seg).toLowerCase().includes(q))&&(!r||inM(p,r))&&(!$("fb").value||p.b===$("fb").value)&&(!$("fc").value||p.cls===$("fc").value)};
+/* map */
+function axis(lo,hi,n){const s=(hi-lo)/n,m=10**Math.floor(Math.log10(s)),st=[1,2,2.5,5,10].map(k=>k*m).find(k=>k>=s),o=[];for(let v=Math.ceil(lo/st)*st;v<=hi+1e-9;v+=st)o.push(+v.toFixed(6));return o}
+function drawMap(){
+ const m=$("mm").value,X=$("mx").value,Y=$("my").value,cur=CUR[m][0],S=$("chart"),wd=S.clientWidth,h=S.clientHeight;if(!wd)return;
+ const pr=p=>m==="eu"?p.de&&(p.de[0]||p.de[1]):p[CUR[m][1]],vol=p=>p.vol[m]?p.vol[m][1]||p.vol[m][3]||0:0,isC=X==="ch"||X==="now";
+ const gx=p=>X==="age"?p.age:X==="len"?p.len/1000:change(p,m,X==="ch"?0:2),gy=p=>Y==="price"?pr(p):vol(p)||null;
+ const all=P.filter(p=>hit(p)&&inM(p,m)),pts=all.filter(p=>gx(p)!=null&&gy(p)&&!(isC&&gx(p)>1.5));
+ const nX={age:"age",len:"length",ch:"change in sales, 2024 to 2025",now:"change in sales so far in 2026"}[X],nY=Y==="price"?"Starting price":"2025 sales";
+ document.querySelector("#v-map h2").textContent=`${nY} against ${nX}`;
+ $("mapsub").textContent=(X==="age"?"Cars to the right have waited longest for a new generation. ":X==="len"?(Y==="price"?"Cars at the same length but different heights are priced apart by badge, equipment or engine. ":""):X==="ch"?"":`Change compares ${MK[m].now}. `)+"Hover for the numbers, select a circle for the full record."+(m==="eu"?" Prices are German, sales are for the EU, Iceland and Norway.":"");
+ const gone=all.filter(p=>!pts.includes(p));
+ $("mapnote").textContent=pts.length?`${pts.length} cars shown.`+(gone.length?` ${gone.length} left out for want of a ${Y==="price"?"price":"sales figure"}${isC?" or a fair base year":""}: ${gone.slice(0,8).map(p=>p.n).join(", ")}${gone.length>8?" and others":""}.`:""):"No cars match. Clear a filter or change the market.";
+ if(!pts.length){S.innerHTML="";return}
+ const L=62,R=20,T=16,B=44,xs=pts.map(gx),ys=pts.map(gy);
+ let x0=isC?Math.min(-.2,...xs)-.06:X==="len"?Math.min(...xs)-.15:0,x1=Math.max(...xs)+(isC?.1:X==="len"?.15:1),y0=0,y1=Math.max(...ys)*1.1;
+ const px=v=>L+(v-x0)/(x1-x0)*(wd-L-R),py=v=>h-B-(v-y0)/(y1-y0)*(h-T-B),mx=Math.max(...pts.map(vol),1),rad=p=>5+Math.sqrt(vol(p)/mx)*(wd<600?17:28);
+ let o="";
+ for(const t of axis(y0,y1,5))o+=`<line x1="${L}" x2="${wd-R}" y1="${py(t)}" y2="${py(t)}"/><text x="${L-8}" y="${py(t)+4}" text-anchor="end">${Y==="price"?cur:""}${t>=1000?n0(t/1000)+"k":t}</text>`;
+ for(const t of axis(x0,x1,wd<600?4:8))o+=`<text x="${px(t)}" y="${h-B+20}" text-anchor="middle">${isC?pc(t)||"0%":t}</text>`;
+ if(isC&&x0<0)o+=`<line x1="${px(0)}" x2="${px(0)}" y1="${T}" y2="${h-B}" style="stroke:var(--soft)"/>`;
+ o+=`<text x="${wd-R}" y="${h-4}" text-anchor="end">${X==="age"?"Years since launch":X==="len"?"Length, metres":"Change in sales"}</text>`;
+ pts.sort((a,b)=>vol(b)-vol(a));
+ const box=pts.map(p=>{const r=rad(p);return[px(gx(p))-r*.7,py(gy(p))-r*.7,px(gx(p))+r*.7,py(gy(p))+r*.7]}),lab=[];
+ for(const p of pts)o+=`<g tabindex="0" role="button" data-id="${p.id}" aria-label="${esc(full(p))}"><circle cx="${px(gx(p))}" cy="${py(gy(p))}" r="${rad(p)}" style="fill:var(--${p.cls})"/></g>`;
+ for(const p of pts){const r=rad(p),cx=px(gx(p)),cy=py(gy(p)),t=p.s,tw=t.length*7.4;
+  for(const [x,y,a] of [[cx,cy-r-5,"middle"],[cx+r+4,cy+4,"start"],[cx-r-4,cy+4,"end"],[cx,cy+r+14,"middle"]]){
+   const l=a==="middle"?x-tw/2:a==="start"?x:x-tw,b=[l,y-12,l+tw,y+3];
+   if(b[0]<L-4||b[2]>wd||b[1]<0||b[3]>h-B)continue;
+   if([...lab,...box].some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;
+   lab.push(b);o+=`<text class="l" x="${x}" y="${y}" text-anchor="${a}">${esc(t)}</text>`;break}}
+ S.innerHTML=o;
+}
+function tip(e,p){const m=$("mm").value,v=p.vol[m],q=price(p),c=change(p,m);
+ $("tip").innerHTML=`<b>${esc(full(p))}</b>${p.age} years old, ${esc(p.p)}<br>${[q[0]&&about(p)+q[0],q[1]&&"electric "+q[1]].filter(Boolean).join(", ")||"no price found"}<br>${v&&v[1]?n0(v[1])+" sold in 2025":v&&v[3]?n0(v[3])+" sold so far in 2026":"no 2025 sales listed"}${c!=null?`<br>${pc(c)} so far in 2026`:""}`;
+ $("tip").hidden=false;const r=$("tip").getBoundingClientRect();$("tip").style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.clientX+14))+"px";$("tip").style.top=Math.max(8,e.clientY-r.height-12)+"px"}
+$("chart").addEventListener("pointermove",e=>{const g=e.target.closest("g[data-id]");g?tip(e,by[g.dataset.id]):$("tip").hidden=true});
+$("chart").addEventListener("pointerleave",()=>$("tip").hidden=true);
+$("chart").addEventListener("keydown",e=>{const g=e.target.closest("g[data-id]");if(g&&(e.key==="Enter"||e.key===" ")){e.preventDefault();show(g.dataset.id)}});
+/* siblings */
+const NAMES={platform:"Same platform",wheelbase:"Wheelbase",length:"Length",body:"Body shape",power:"Engines"};
+$("sliders").innerHTML=Object.keys(W0).map(k=>`<label for="w-${k}">${NAMES[k]} <output id="o-${k}">${W0[k]}</output><input type="range" id="w-${k}" min="0" max="50" step="5" value="${W0[k]}"></label>`).join("")+`<label for="w-cut">Cut-off for a group <output id="o-cut">${D.cut}</output><input type="range" id="w-cut" min="60" max="95" step="1" value="${D.cut}"></label>`;
+const LO=13000,HI=1000*Math.ceil(Math.max(...P.flatMap(p=>p.de||p.it||p.es||[]))/1000),at=v=>((v-LO)/(HI-LO)*100);
+function strip(p){const q=price(p);
+ if(!p.de&&!p.it&&!p.es)return`<span class="tx">${q[2]?about(p)+(q[0]||q[1])+" in "+(q[3]==="US"?"the US":q[3]):"No price found"}</span>`;
+ const [a,b]=p.de||p.it||p.es,A=a&&at(a),B=b&&at(b),near=a&&b&&a!==b&&B-A<17,cl=x=>x>93?"e":x<4?"s":"";
+ return`<span class="tr">${a&&b?`<i style="left:${A}%;width:${B-A}%"></i>`:""}${a?`<span class="dot ice" style="left:${A}%"></span>`:""}${b?`<span class="dot ev" style="left:${B}%"></span>`:""}${a&&a!==b?`<em class="${near?"a":cl(A)}" style="left:${A}%">€${n0(a)}${!p.de?" ("+q[3]+")":""}</em>`:""}${b?`<em class="${near?"z":cl(B)}" style="left:${B}%">€${n0(b)}</em>`:""}</span>`}
+function short(g){const s=[...g].sort((a,b)=>b.v25-a.v25||b.age-a.age).map(p=>p.s),u=[...new Set(s)];
+ return u.length>3?`${u[0]}, ${u[1]} and ${u.length-2} more`:u.length===1?u[0]:u.slice(0,-1).join(", ")+" and "+u[u.length-1]}
+let FG=null;
+function drawFam(){
+ FG=FG||families(P,cut,w);
+ const G=FG.map(g=>({g,v:g.reduce((s,p)=>s+p.v25,0),v4:g.reduce((s,p)=>s+p.like[0],0),v5:g.reduce((s,p)=>s+p.like[1],0)})).sort((a,b)=>b.v-a.v).filter(x=>x.g.some(hit));
+ const multi=G.filter(x=>x.g.length>1),solo=G.filter(x=>x.g.length===1);
+ $("famcount").textContent=`${FG.length} different cars from ${P.length} products at these settings: ${FG.filter(g=>g.length>1).length} groups and ${FG.filter(g=>g.length===1).length} cars with no twin.`+(G.length<FG.length?` ${G.length} match your filters. Groups show all their members.`:"");
+ $("fams").innerHTML=multi.map(({g,v,v4,v5})=>{
+  const wb=g.map(p=>p.wb),ln=g.map(p=>p.len),r=(a)=>Math.min(...a)===Math.max(...a)?n0(a[0]):n0(Math.min(...a))+" to "+n0(Math.max(...a)),pl=[...new Set(g.map(p=>p.p))].join(" and "),de=g.filter(p=>p.de&&p.de[0]).map(p=>p.de[0]),c=ratio(v4,v5);
+  return`<div class="fam"><h3>${esc(short(g))}</h3><p>${esc(pl)}. Wheelbase ${r(wb)} mm, length ${r(ln)} mm. ${v?n0(v)+" sold in 2025"+(c!=null?`, ${pc(c)} on 2024`:"")+". ":""}${de.length>1?`Same hardware, €${n0(Math.max(...de)-Math.min(...de))} between the cheapest and the dearest.`:""}</p>
+  <div class="r rh"><span>Car and launch year</span><span></span><span>2025 sales</span><span>on 2024</span></div>${[...g].sort((a,b)=>b.v25-a.v25).map(p=>`<button type="button" class="r" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.launch.slice(0,4)}, ${CLS[p.cls].toLowerCase()}</small></span>${strip(p)}<span>${p.v25?n0(p.v25):p.launch<"2025-07"?"unknown":"none"}</span><span>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):p.v25?"":"new"}</span></button>`).join("")}${g.some(p=>p.doubt)?`<p class="cav">* Doubtful: the way these vans are filed seems to have changed.</p>`:""}</div>`}).join("")+(solo.length?`<div class="fam"><h3>No close twin</h3><p>Nothing else in the range scores above the cut-off.</p><div class="solo">${solo.map(({g:[p]})=>`<button type="button" class="btn" data-id="${p.id}">${esc(full(p))}</button>`).join("")}</div></div>`:"")||"<p>No cars match. Clear a filter.</p>";
+}
+$("sliders").addEventListener("input",e=>{const k=e.target.id.slice(2);$("o-"+k).textContent=e.target.value;k==="cut"?cut=+e.target.value:w[k]=+e.target.value;if(!Object.values(w).some(Boolean))w.platform=5;FG=null;drawFam()});
+$("sreset").onclick=()=>{Object.assign(w,W0);cut=D.cut;for(const k in W0){$("w-"+k).value=W0[k];$("o-"+k).textContent=W0[k]}$("w-cut").value=cut;$("o-cut").textContent=cut;FG=null;drawFam()};
+/* plan */
+const Y0=2010,Y1=2031,tx=y=>Math.max(0,(y-Y0)/(Y1-Y0)*100);
+const yr=p=>+p.launch.slice(0,4)+(+p.launch.slice(5)-1)/12;
+const grid=[2015,2020,2025,2030].map(y=>`<s style="left:${tx(y)}%"></s>`).join("")+`<s class="now" style="left:${tx(NOW)}%"></s>`;
+const ORD={none:0,later:0,reported:1,by2030:2,dated:3};
+function nextText(p){const[s,,t]=p.next;if(p.rest)return t+" "+p.rest[2];return t||(p.end?"Ended in "+p.end+".":s==="none"?p.age<5?"None announced. Too new to expect one.":"Nothing found.":"")}
+const due=p=>p.rest?ORD[p.rest[0]]:["none","later"].includes(p.next[0])&&(p.age<5||p.end)?4:ORD[p.next[0]];
+function drawPlan(){
+ const s=$("ps").value,l=P.filter(hit).sort((a,b)=>s==="next"?due(a)-due(b)||b.v25-a.v25:b[s]-a[s]);
+ $("tls").innerHTML=`<div class="pl ph"><span>Car</span><span class="tl">${[2010,2015,2020,2025,2030].map(y=>`<span style="left:${tx(y)}%${y===2010?";transform:none":""}">${y}</span>`).join("")}</span><span>What comes next</span></div>`+(l.map(p=>{
+  const a=tx(yr(p)),e=p.end?tx(+p.end+.1):tx(NOW),[k,y]=p.next;let o=grid+`<i style="left:${a}%;width:${Math.max(e-a,.6)}%"></i>`;
+  if(yr(p)<2021)o+=`<b style="left:${a}%">${p.age.toFixed(0)} years</b>`;
+  if(k==="dated"&&y>NOW)o+=`<i class="g" style="left:${e}%;width:${tx(y)-e}%"></i><u style="left:${tx(y)}%"></u>`;else if(k==="dated")o+=`<u style="left:${tx(y)}%"></u>`;
+  if(k==="by2030")o+=`<i class="p" style="left:${tx(NOW)}%;width:${tx(2030.99)-tx(NOW)}%"></i>`;
+  if(k==="later")o+=`<i class="l" style="left:${tx(NOW)}%;width:${100-tx(NOW)}%"></i>`;
+  if(k==="reported")o+=`<u class="o" style="left:${tx(y)}%"></u>`;
+  if(p.rest&&p.rest[1])o+=`<u class="o" style="left:${tx(p.rest[1])}%"></u>`;
+  return`<button type="button" class="pl" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.v25?n0(p.v25)+" in 2025":p.launch<"2025-07"?"2025 sales unknown":"new"}</small></span><span class="tl">${o}</span><span class="pt ${k==="none"&&!p.next[2]&&!p.end&&p.age>=5?"no":""}">${esc(nextText(p))}</span></button>`}).join("")||"<p>No cars match. Clear a filter.</p>");
+}
+$("nn").innerHTML=[...D.N].sort((a,b)=>a.y-b.y).map(x=>`<tr><td><b>${esc(x.n)}</b></td><td>${esc(x.when)}</td><td>${x.basis==="company"?D.who:"Press reports"}</td><td>${esc(x.t)}</td></tr>`).join("");
+/* table */
+const COL=[["Car",p=>full(p),1],["Platform",p=>p.p,1],["Age, years",p=>p.age],["Length, mm",p=>p.len],["Engines",p=>["ice","both","ev"].indexOf(p.cls),1],["Starts at",p=>price(p)[2]],["Electric from",p=>p.de?p.de[1]:p.it?p.it[1]:p.cls==="ev"?p.usd:null],["2025 sales",p=>p.v25||null],["On 2024",ch25],["So far in 2026",p=>p.now&&p.now.r!=null?p.now.r:null],["Next",p=>due(p),1]];
+let sc=7,sd=-1;
+const NX={dated:"Year given",by2030:"By 2030",reported:"Press only",later:"After 2030",none:"Nothing found"};
+const late=p=>p.now?(p.now.r!=null?pc(p.now.r)||"0%":n0(p.now.n))+" "+p.now.s:"";
+function drawTable(){
+ const l=P.filter(hit),g=COL[sc][1];l.sort((a,b)=>{const x=g(a),y=g(b);if(x==null||y==null)return(x==null)-(y==null);return(typeof x==="string"?x.localeCompare(y):x-y)*sd});
+ $("tcount").textContent=`${l.length} products, ${n0(l.reduce((s,p)=>s+p.v25,0))} sold in 2025.`;
+ $("th").innerHTML=COL.map((c,i)=>`<th scope="col" class="${i?c[2]?"t":"":"name"}"${i===sc?` aria-sort="${sd>0?"ascending":"descending"}"`:""}><button type="button" data-s="${i}">${c[0]}${i===sc?sd>0?" ↑":" ↓":""}</button></th>`).join("");
+ $("tb").innerHTML=l.map(p=>{const q=price(p);return`<tr><td class="name"><button type="button" class="lk" data-id="${p.id}">${esc(full(p))}</button></td><td class="t">${esc(p.p)}</td><td>${p.age.toFixed(1)}</td><td>${n0(p.len)}</td><td class="t">${{ice:"No electric",both:"Both",ev:"Electric"}[p.cls]}</td><td>${q[0]?about(p)+q[0]:""}</td><td>${q[1]}</td><td>${p.v25?n0(p.v25):""}</td><td>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):""}</td><td>${late(p)}</td><td class="t">${p.end&&p.next[0]==="none"?"Ended":p.next[0]==="none"&&p.age<5?"Not due yet":p.rest?"Electric only":NX[p.next[0]]}</td></tr>`}).join("");
+}
+$("th").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const i=+b.dataset.s;sd=i===sc?-sd:COL[i][2]?1:-1;sc=i;drawTable();$("th").querySelector(`[data-s="${i}"]`).focus()});
+/* details */
+const CN={DE:"Germany",FR:"France",IT:"Italy",ES:"Spain",BE:"Belgium",NL:"Netherlands",PT:"Portugal",AT:"Austria",PL:"Poland",GR:"Greece",SE:"Sweden",DK:"Denmark",IE:"Ireland",CZ:"Czechia",HU:"Hungary",RO:"Romania",HR:"Croatia",SI:"Slovenia",SK:"Slovakia",LU:"Luxembourg",NO:"Norway",FI:"Finland",BG:"Bulgaria",EE:"Estonia",LV:"Latvia",LT:"Lithuania",CY:"Cyprus",MT:"Malta",IS:"Iceland"};
+function why(a,b){const o=[a.p===b.p?"same platform":D.L[a.p]&&D.L[a.p]===D.L[b.p]?"related platform":"different platform"],x=Math.abs(a.wb-b.wb),y=b.len-a.len;
+ o.push(x?`wheelbase ${x} mm apart`:"same wheelbase",y?`${Math.abs(y)} mm ${y>0?"longer":"shorter"}`:"same length");
+ const q=a.de&&b.de&&a.de[0]&&b.de[0]?["€",b.de[0]-a.de[0]]:a.usd&&b.usd?["$",b.usd-a.usd]:a.brl&&b.brl?["R$",b.brl-a.brl]:null;
+ if(q)o.push(q[1]?`${q[0]}${n0(Math.abs(q[1]))} ${q[1]>0?"dearer":"cheaper"}`:"same price");return o.join(", ")}
+function show(id){
+ const p=by[id],q=price(p),k=p.de25,rel=P.filter(x=>x!==p).map(x=>[x,similarity(p,x,w)]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+ const f=[["On sale since",new Date(p.launch+"-15").toLocaleDateString("en-GB",{month:"long",year:"numeric"})+(p.face?`, updated ${p.face}`:"")],["Age",p.age+" years"],["Platform",p.p],["Length",n0(p.len)+" mm"],["Wheelbase",n0(p.wb)+" mm"+(p.est==="wheelbase"||p.est==="dimensions"?" (estimate)":"")],["Engines",[...p.pt].map(c=>PT[c]).join(", ").replace(/^./,c=>c.toUpperCase())],["Built at",p.plant]];
+ if(q[0])f.push([`Starts at, ${q[3]}`,about(p)+q[0]]);if(q[1])f.push([`Electric from, ${q[3]}`,q[1]]);if(p.brl&&q[3]!=="Brazil")f.push(["Starts at, Brazil","R$"+n0(p.brl)]);if(p.inr&&q[3]!=="India")f.push(["Starts at, India","₹"+n0(p.inr)]);if(!q[2])f.push(["Price","None found"]);
+ const vr=Object.entries(p.vol).map(([m,v])=>`<tr><td>${MK[m].n}${p.est==="volume"&&m==="eu"?" (my estimate)":""}</td>${[0,1].map(i=>`<td>${v[i]==null?m==="br"?"unlisted":"no figure":n0(v[i])}</td>`).join("")}<td>${pc(change(p,m,0))}</td><td>${v[3]==null?"":n0(v[3])+(change(p,m)!=null?` (${pc(change(p,m))||"0%"})`:"")}</td></tr>`).join("");
+ const per=Object.entries(p.vol).filter(([,v])=>v[3]!=null).map(([m,v])=>m==="eu"&&p.part?"Europe: "+p.part.map(x=>x[0]).join(", ").replace(/, ([^,]*)$/," and $1")+" only, January to November, 2025 to 2026":MK[m].s+": "+(v[2]==null?MK[m].only||MK[m].now:MK[m].now));
+ let mix="";if(k){const s=[["Electric",k.bev,"ev"],["Plug-in or range-extender",k.phev,"both"],["Everything else",k.t-k.bev-k.phev,"ice"]].filter(x=>x[1]>0);
+  mix=`<h3>What German buyers chose in 2025</h3><div class="mix">${s.map(x=>`<i class="${x[2]}" style="flex:${x[1]}"></i>`).join("")}</div><ul class="leg">${s.map(x=>`<li><span class="dot ${x[2]}"></span>${x[0]} ${(100*x[1]/k.t).toFixed(0)}%</li>`).join("")}</ul><p class="cav">${n0(k.t)} registrations.</p>`}
+ const T=p.top&&p.top.filter(x=>x[1]>0),tot=p.vol.eu&&p.vol.eu[1];
+ $("d").innerHTML=`<div class="dh"><div><h2 id="dn">${esc(full(p))}</h2><p>${esc(p.r)}, ${{hatch:"hatchback",suv:"SUV",sedan:"saloon",pickup:"pickup",van:"van",mpv:"minivan",coupe:"coupé"}[p.body]}</p></div><button type="button" class="btn" id="dx">Close</button></div><div class="db">
+ <dl class="facts">${f.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
+ <h3>What comes next</h3><p>${esc(nextText(p))}</p>
+ ${p.note?`<h3>Worth knowing</h3><p>${esc(p.note)}</p>`:""}
+ ${vr?`<h3>Sales</h3><div class="scroll"><table class="mini" style="min-width:430px"><thead><tr><th></th><th>2024</th><th>2025</th><th>Change</th><th>2026 so far</th></tr></thead><tbody>${vr}</tbody></table></div>${per.length?`<p class="cav">What the 2026 column covers. ${esc(per.join(". "))}.</p>`:""}`:""}
+ ${p.nl?`<h3>What Dutch buyers' cars listed for in 2026</h3><div class="scroll"><table class="mini"><thead><tr><th>Engine</th><th>Average</th><th>Lowest</th><th>Cars</th></tr></thead><tbody>${p.nl.map(x=>`<tr><td>${x.e[0].toUpperCase()+x.e.slice(1)}</td><td>€${n0(x.avg)}</td><td>${x.lo<1e8?"€"+n0(x.lo):""}</td><td>${n0(x.n)}</td></tr>`).join("")}</tbody></table></div><p class="cav">List price with options and Dutch taxes, January to November, this generation only.</p>`:""}
+ ${T&&T.length&&tot?`<h3>Biggest European markets in 2025</h3><p>${T.map(x=>`${CN[x[0]]||x[0]} ${n0(x[1])} (${(100*x[1]/tot).toFixed(0)}%)`).join(", ")}.</p>`:""}${mix}
+ <h3>Nearest relatives</h3><p class="cav">Out of 100. Price isn't part of the score.</p><ul class="rel">${rel.map(([x,s])=>`<li><button type="button" data-id="${x.id}"><b>${s.toFixed(0)}</b><span>${esc(full(x))}<small>${why(p,x)}</small></span></button></li>`).join("")}</ul></div>`;
+ $("dx").onclick=()=>$("d").close();if(!$("d").open)$("d").showModal();$("d").scrollTop=0;$("dx").focus({preventScroll:true})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-id]");if(b){$("tip").hidden=true;show(b.dataset.id);return}
+ if(e.target===$("d")){$("d").close();return}
+ const g=e.target.closest("[data-go]");if(g){const o=JSON.parse(g.dataset.set||"{}");
+  if(o.map)$("mm").value=o.map;if(o.across)$("mx").value=o.across;if(o.order)$("ps").value=o.order;if(o.sort!=null){sc=o.sort;sd=o.dir||-1}
+  location.hash=g.dataset.go;route();document.querySelector("nav").scrollIntoView()}});
+/* views */
+const V=["findings","map","siblings","plan","table"],DRAW={map:drawMap,siblings:drawFam,plan:drawPlan,table:drawTable};
+let view="";
+function draw(){DRAW[view]&&DRAW[view]()}
+function route(){view=V.includes(location.hash.slice(1))?location.hash.slice(1):"findings";
+ for(const v of V)$("v-"+v).hidden=v!==view;$("filters").hidden=view==="findings";
+ for(const a of document.querySelectorAll("nav a"))a.hash==="#"+view?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");draw()}
+addEventListener("hashchange",route);
+for(const i of ["fq","fr","fb","fc"])$(i).addEventListener("input",()=>{if(i==="fr"&&CUR[$("fr").value])$("mm").value=$("fr").value;draw()});
+for(const i of ["mm","mx","my"])$(i).addEventListener("change",drawMap);
+$("ps").addEventListener("change",drawPlan);
+$("reset").onclick=()=>{for(const i of ["fq","fr","fb","fc"])$(i).value="";draw()};
+const ro=new ResizeObserver(()=>{if(view==="map")drawMap()});ro.observe($("chart"));
+route();
+}
+</script>
+</body>
+</html>

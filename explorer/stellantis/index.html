@@ -185,7 +185,7 @@ header{padding-top:6px}.makers{display:flex;flex-wrap:wrap;gap:0 18px;margin:cla
 <a class="skip" href="#main">Skip to the data</a>
 <header><div class="w">
 <div class="site" role="navigation" aria-label="Site"><a class="mark" href="../../"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#13306e"/><rect x="24" y="16" width="32" height="13" rx="4" fill="#ee3f80"/><rect x="8" y="35" width="32" height="13" rx="4" fill="#8fb1f5"/></svg>Overtake</a><a href="../">Explorer</a><a href="../../calls/">Calls</a><a href="../../about/">About</a></div>
-<p class="makers"><a href="../stellantis/" aria-current=page>Stellantis</a><a href="../renault/">Renault Group</a></p>
+<p class="makers"><a href="../stellantis/" aria-current=page>Stellantis</a><a href="../renault/">Renault Group</a><a href="../volvo/">Volvo</a></p>
 <h1>81 Stellantis products, 41 different cars</h1>
 <p>Age, platform, price, engines, sales and what comes next for each one, in Europe, the Americas, Türkiye and India. Cars that share their hardware are grouped, so you can see what a badge changes and what it doesn't.</p>
 <p class="asof">By Raghav Samodia. Data to December 2026.</p>
@@ -228,7 +228,7 @@ header{padding-top:6px}.makers{display:flex;flex-wrap:wrap;gap:0 18px;margin:cla
 </section>
 <section id="v-siblings" hidden>
 <h2>Cars that share their hardware</h2>
-<p class="lede">Each group is one car under several badges, or close to it. The dots are the cheapest German list prices. Select a car for its details and nearest relatives.</p>
+<p class="lede">Each group is one car underneath, or close to it. The dots are the cheapest German list prices. Select a car for its details and nearest relatives.</p>
 <ul class="leg"><li><span class="dot ice"></span>Petrol or hybrid price</li><li><span class="dot ev"></span>Electric price</li></ul>
 <details class="tune"><summary>Change how likeness is scored</summary>
 <div class="sl" id="sliders"></div>
@@ -308,7 +308,7 @@ const CLS={ice:"Petrol, diesel or hybrid only",both:"Both electric and not",ev:"
 const PT={P:"petrol",D:"diesel",H:"hybrid",X:"plug-in or range-extender",E:"electric"};
 const MK=D.M,CUR=D.cur,mv=(p,m,i)=>p.vol[m]?p.vol[m][i]:null;
 const inM=(p,m)=>!!p.vol[m]||!!(CUR[m]&&p[CUR[m][1]])||(m==="eu"&&p.r==="Europe");
-const pc=x=>x==null?"":(x>0?"+":x<0?"−":"")+Math.abs(x*100).toFixed(0)+"%";
+const pc=x=>x==null?"":Math.abs(x)<.005?"0%":(x>0?"+":x<0?"−":"")+Math.abs(x*100).toFixed(0)+"%";
 const ratio=(a,b)=>a>=1000&&b!=null?b/a-1:null;
 // i=0: 2024 to 2025. i=2: so far in 2026 against its own base.
 const change=(p,m,i=2)=>{const v=p.vol[m];if(!v)return null;return v[i]>=(i?300:1000)&&v[i+1]!=null?v[i+1]/v[i]-1:null};
@@ -387,7 +387,7 @@ function drawFam(){
  $("famcount").textContent=`${FG.length} different cars from ${P.length} products at these settings: ${FG.filter(g=>g.length>1).length} groups and ${FG.filter(g=>g.length===1).length} cars with no twin.`+(G.length<FG.length?` ${G.length} match your filters. Groups show all their members.`:"");
  $("fams").innerHTML=multi.map(({g,v,v4,v5})=>{
   const wb=g.map(p=>p.wb),ln=g.map(p=>p.len),r=(a)=>Math.min(...a)===Math.max(...a)?n0(a[0]):n0(Math.min(...a))+" to "+n0(Math.max(...a)),pl=[...new Set(g.map(p=>p.p))].join(" and "),de=g.filter(p=>p.de&&p.de[0]).map(p=>p.de[0]),c=ratio(v4,v5);
-  return`<div class="fam"><h3>${esc(short(g))}</h3><p>${esc(pl)}. Wheelbase ${r(wb)} mm, length ${r(ln)} mm. ${v?n0(v)+" sold in 2025"+(c!=null?`, ${pc(c)} on 2024`:"")+". ":""}${de.length>1?`Same hardware, €${n0(Math.max(...de)-Math.min(...de))} between the cheapest badge and the dearest.`:""}</p>
+  return`<div class="fam"><h3>${esc(short(g))}</h3><p>${esc(pl)}. Wheelbase ${r(wb)} mm, length ${r(ln)} mm. ${v?n0(v)+" sold in 2025"+(c!=null?`, ${pc(c)} on 2024`:"")+". ":""}${de.length>1?`Same hardware, €${n0(Math.max(...de)-Math.min(...de))} between the cheapest and the dearest.`:""}</p>
   <div class="r rh"><span>Car and launch year</span><span></span><span>2025 sales</span><span>on 2024</span></div>${[...g].sort((a,b)=>b.v25-a.v25).map(p=>`<button type="button" class="r" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.launch.slice(0,4)}, ${CLS[p.cls].toLowerCase()}</small></span>${strip(p)}<span>${p.v25?n0(p.v25):p.launch<"2025-07"?"unknown":"none"}</span><span>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):p.v25?"":"new"}</span></button>`).join("")}${g.some(p=>p.doubt)?`<p class="cav">* Doubtful: the way these vans are filed seems to have changed.</p>`:""}</div>`}).join("")+(solo.length?`<div class="fam"><h3>No close twin</h3><p>Nothing else in the range scores above the cut-off.</p><div class="solo">${solo.map(({g:[p]})=>`<button type="button" class="btn" data-id="${p.id}">${esc(full(p))}</button>`).join("")}</div></div>`:"")||"<p>No cars match. Clear a filter.</p>";
 }
 $("sliders").addEventListener("input",e=>{const k=e.target.id.slice(2);$("o-"+k).textContent=e.target.value;k==="cut"?cut=+e.target.value:w[k]=+e.target.value;if(!Object.values(w).some(Boolean))w.platform=5;FG=null;drawFam()});
