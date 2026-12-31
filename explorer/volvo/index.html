@@ -103,6 +103,25 @@ input[type=range]{width:100%;height:44px;accent-color:var(--link);margin:0}
 .tr em{position:absolute;top:17px;font-style:normal;color:var(--soft);transform:translateX(-50%);white-space:nowrap}
 .tr em.a{transform:translateX(-85%)}.tr em.z{transform:translateX(-15%)}.tr em.e{transform:translateX(-100%)}.tr em.s{transform:none}
 .tx{font-size:14.5px;color:var(--soft)}
+/* brand map: who shares cars with whom */
+.bm{margin:0 0 44px}.bm>h3,#famhead{font-size:21px;font-weight:800}
+.bm>p{color:var(--soft);font-size:14.5px;margin:4px 0 12px}
+.bmg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:12px 40px;align-items:start}
+#web{display:block;width:100%;height:600px;overflow:visible}
+#web path.k{fill:none;stroke:var(--bar);cursor:pointer}#web path.hit{fill:none;stroke:transparent;stroke-width:16;cursor:pointer}
+#web path.k.off{opacity:.25}#web path.k.on{stroke:var(--link)}
+#web .n{cursor:pointer}#web .n .base{fill:var(--bg);stroke:var(--ice);stroke-width:2}#web .n .pie{fill:var(--ice)}#web .n .halo{fill:var(--bg)}
+#web .n.off{opacity:.45}#web .n:hover .base,#web .n.me .base{stroke:var(--ink);stroke-width:3}
+#web .n:focus-visible{outline:none}#web .n:focus-visible .base{stroke:var(--link);stroke-width:4}
+#web text{font-size:14px;font-weight:500;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+#web text.c{font-weight:700;font-size:15px;text-anchor:middle;pointer-events:none}
+.bp h4{font:800 18px/1.25 "Red Hat Display",sans-serif;margin:0 0 4px}.bp p{font-size:14.5px;color:var(--soft);margin:0 0 10px}
+.bp ul{list-style:none;margin:0;padding:0}.bp li{border-bottom:1px solid var(--rule);padding:8px 0;font-size:15px}.bp li small{display:block;color:var(--soft);font-size:13.5px;line-height:1.4}
+.bp li b{float:right;font-weight:700}
+.br{display:grid;grid-template-columns:92px minmax(0,1fr) 44px;gap:10px;align-items:center;width:100%;min-height:36px;background:none;border:0;padding:0;text-align:left;cursor:pointer;font-size:15px}
+.br:hover{background:var(--tint)}.br i{height:12px;border-radius:0 4px 4px 0;background:var(--ice);width:var(--w)}.br b{text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+.bp .btn{margin-top:14px}
+.pie1{width:14px;height:14px;border-radius:50%;border:2px solid var(--ice);background:conic-gradient(var(--ice) 65%,transparent 0);flex:none}.lk1{width:24px;height:7px;background:var(--bar);flex:none}
 .solo{display:flex;flex-wrap:wrap;gap:8px}
 /* plan */
 .pl{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr) minmax(140px,230px);gap:4px 16px;align-items:center;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--rule);padding:3px 0;text-align:left;cursor:pointer}
@@ -160,6 +179,7 @@ article{grid-template-columns:minmax(0,1fr)}
 .failed dl,.src{grid-template-columns:minmax(0,1fr)}
 .filters label{flex:1 1 calc(50% - 6px);max-width:none}
 .r{grid-template-columns:minmax(0,1fr) auto 62px;gap:0 12px;padding:8px 0}
+.bmg{grid-template-columns:minmax(0,1fr)}#web{height:480px}.br{min-height:44px}
 .r .tr,.r .tx{grid-row:2;grid-column:1/-1;margin:2px 8px 0}
 .r>span:nth-child(3){grid-column:2;grid-row:1}.r>span:nth-child(4){grid-column:3;grid-row:1}
 .rh>span:nth-child(2){display:none}
@@ -233,6 +253,7 @@ header{padding-top:6px}.makers{display:flex;flex-wrap:wrap;gap:0 18px;margin:cla
 <p class="cav">Platform counts in full for the same platform and about half for a close descendant, such as CMA and SMA. Wheelbase stops counting at 150 mm apart and length at 300 mm. The count stays at 10 with cut-offs from 71 to 81. At 72 it's 10 and at 88 it's 12.</p>
 <p><button type="button" class="btn" id="sreset">Back to my settings</button></p></details>
 <p class="count" id="famcount"></p>
+
 <div id="fams"></div>
 </section>
 <section id="v-plan" hidden>
@@ -380,6 +401,7 @@ let FG=null;
 function drawFam(){
  FG=FG||families(P,cut,w);
  const G=FG.map(g=>({g,v:g.reduce((s,p)=>s+p.v25,0),v4:g.reduce((s,p)=>s+p.like[0],0),v5:g.reduce((s,p)=>s+p.like[1],0)})).sort((a,b)=>b.v-a.v).filter(x=>x.g.some(hit));
+ if(D.web)drawWeb();
  const multi=G.filter(x=>x.g.length>1),solo=G.filter(x=>x.g.length===1);
  $("famcount").textContent=`${FG.length} different cars from ${P.length} products at these settings: ${FG.filter(g=>g.length>1).length} groups and ${FG.filter(g=>g.length===1).length} cars with no twin.`+(G.length<FG.length?` ${G.length} match your filters. Groups show all their members.`:"");
  $("fams").innerHTML=multi.map(({g,v,v4,v5})=>{
@@ -387,6 +409,44 @@ function drawFam(){
   return`<div class="fam"><h3>${esc(short(g))}</h3><p>${esc(pl)}. Wheelbase ${r(wb)} mm, length ${r(ln)} mm. ${v?n0(v)+" sold in 2025"+(c!=null?`, ${pc(c)} on 2024`:"")+". ":""}${de.length>1?`Same hardware, €${n0(Math.max(...de)-Math.min(...de))} between the cheapest and the dearest.`:""}</p>
   <div class="r rh"><span>Car and launch year</span><span></span><span>2025 sales</span><span>on 2024</span></div>${[...g].sort((a,b)=>b.v25-a.v25).map(p=>`<button type="button" class="r" data-id="${p.id}"><span class="nm">${esc(full(p))}<small>${p.launch.slice(0,4)}, ${CLS[p.cls].toLowerCase()}</small></span>${strip(p)}<span>${p.v25?n0(p.v25):p.launch<"2025-07"?"unknown":"none"}</span><span>${ch25(p)!=null?pc(ch25(p))+(p.doubt?"*":""):p.v25?"":"new"}</span></button>`).join("")}${g.some(p=>p.doubt)?`<p class="cav">* Doubtful: the way these vans are filed seems to have changed.</p>`:""}</div>`}).join("")+(solo.length?`<div class="fam"><h3>No close twin</h3><p>Nothing else in the range scores above the cut-off.</p><div class="solo">${solo.map(({g:[p]})=>`<button type="button" class="btn" data-id="${p.id}">${esc(full(p))}</button>`).join("")}</div></div>`:"")||"<p>No cars match. Clear a filter.</p>";
 }
+// The brand map. A link's width is the number of cars two brands share, so it follows the likeness sliders. It ignores the filters, except that the chosen brand is lit up.
+let ring=null;const plural=(n,w)=>n+" "+w+(n===1?"":"s");
+function ties(){
+ const B=[...new Set(P.map(p=>p.b))],cross=FG.filter(g=>new Set(g.map(p=>p.b)).size>1),L=[];
+ B.forEach((a,i)=>B.slice(i+1).forEach(b=>{const l=cross.filter(g=>g.some(p=>p.b===a)&&g.some(p=>p.b===b));if(l.length)L.push({a,b,l})}));
+ const S=Object.fromEntries(B.map(b=>{const own=P.filter(p=>p.b===b),v=l=>l.reduce((s,p)=>s+p.v25,0),t=v(own),x=v(cross.flat().filter(p=>p.b===b));return[b,{t,x,r:t?x/t:0}]}));
+ return{B,cross,L,S}}
+function drawWeb(){
+ const {B,cross,L,S}=ties(),svg=$("web"),wd=svg.clientWidth,h=svg.clientHeight;if(!wd)return;
+ if(!ring){ // seat strongly tied brands next to each other, by swapping seats until nothing improves
+  ring=[...B];const N=B.length,cost=o=>L.reduce((s,k)=>{const d=Math.abs(o.indexOf(k.a)-o.indexOf(k.b));return s+k.l.length*Math.min(d,N-d)},0)+B.filter(b=>!L.some(k=>k.a===b||k.b===b)).reduce((s,b)=>s+(N-1-o.indexOf(b)),0)*.5;
+  for(let go=true,c=cost(ring);go;){go=false;for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const o=[...ring];[o[i],o[j]]=[o[j],o[i]];const x=cost(o);if(x<c-1e-9){ring=o;c=x;go=true}}}}
+ const me=$("fb").value,cx=wd/2,cy=h/2,rx=wd/2-(wd<480?78:112),ry=h/2-52,mx=Math.max(...B.map(b=>S[b].t)),at={};
+ ring.forEach((b,i)=>{const t=2*Math.PI*i/ring.length-Math.PI/2;at[b]={x:cx+rx*Math.cos(t),y:cy+ry*Math.sin(t),c:Math.cos(t),s:Math.sin(t),r:8+Math.sqrt(S[b].t/mx)*(wd<480?13:22)}});
+ const w1=wd<480?1.6:2.4,mid=(p,q)=>{const f=.82-.5*Math.min(1,Math.hypot((p.x-q.x)/rx,(p.y-q.y)/ry)/1.6);return[cx+((p.x+q.x)/2-cx)*f,cy+((p.y+q.y)/2-cy)*f]};
+ let o="",top="";
+ [...L].sort((a,b)=>(a.a===me||a.b===me)-(b.a===me||b.b===me)).forEach(k=>{const p=at[k.a],q=at[k.b],[mxx,my]=mid(p,q),d=`M${p.x} ${p.y}Q${mxx} ${my} ${q.x} ${q.y}`,on=k.a===me||k.b===me,i=L.indexOf(k);
+  o+=`<path class="k${me?on?" on":" off":""}" d="${d}" stroke-width="${k.l.length*w1}" data-k="${i}"/><path class="hit" d="${d}" data-k="${i}"/>`;
+  if(on){const m=k.a===me?p:q,z=k.a===me?q:p,t=.62,u=1-t;top+=`<text class="c" x="${u*u*m.x+2*u*t*mxx+t*t*z.x}" y="${u*u*m.y+2*u*t*my+t*t*z.y+5}">${k.l.length}</text>`}});
+ const near=new Set(L.filter(k=>k.a===me||k.b===me).flatMap(k=>[k.a,k.b]).concat(me));
+ for(const b of ring){const {x,y,c,s,r}=at[b],f=S[b].r,a=2*Math.PI*f-Math.PI/2,ri=r-1,side=Math.abs(c)>.2,tx=side?x+Math.sign(c)*(r+7):x,ty=side?y+5:y+(s>0?r+19:-r-9);
+  o+=`<g class="n${me&&!near.has(b)?" off":""}${b===me?" me":""}" tabindex="0" role="button" aria-pressed="${b===me}" data-brand="${esc(b)}" aria-label="${esc(b)}, ${(100*f).toFixed(0)}% of its sales are cars it shares with another brand"><circle class="halo" cx="${x}" cy="${y}" r="${r+3}"/><circle class="base" cx="${x}" cy="${y}" r="${r}"/>${f>.999?`<circle class="pie" cx="${x}" cy="${y}" r="${ri}"/>`:f>0?`<path class="pie" d="M${x} ${y}V${y-ri}A${ri} ${ri} 0 ${f>.5?1:0} 1 ${x+ri*Math.cos(a)} ${y+ri*Math.sin(a)}Z"/>`:""}<text x="${tx}" y="${ty}" text-anchor="${side?c>0?"start":"end":"middle"}">${esc(b)}</text></g>`}
+ svg.innerHTML=o+top;WEB=L;
+ const T=Object.values(S).reduce((s,x)=>[s[0]+x.x,s[1]+x.t],[0,0]),best=[...L].sort((a,b)=>b.l.length-a.l.length)[0];
+ $("wsum").textContent=best?`${(100*T[0]/T[1]).toFixed(0)}% of 2025 sales are cars that wear more than one brand's badge. The tightest pair is ${best.a} and ${best.b}, with ${plural(best.l.length,"car")} in common.`:"No two brands share a car at these settings.";
+ if(!me||!S[me]){$("bp").innerHTML=`<h4>How much of each brand is shared</h4><p>Share of 2025 sales that are cars another brand sells too</p>`+[...B].sort((a,b)=>S[b].r-S[a].r||S[b].t-S[a].t).map(b=>`<button type="button" class="br" data-brand="${esc(b)}"><span>${esc(b)}</span><i style="--w:${100*S[b].r}%"></i><b>${(100*S[b].r).toFixed(0)}%</b></button>`).join("");return}
+ const K=L.filter(k=>k.a===me||k.b===me).map(k=>({o:k.a===me?k.b:k.a,l:k.l})).sort((a,b)=>b.l.length-a.l.length||S[b.o].t-S[a.o].t);
+ $("bp").innerHTML=`<h4>${esc(me)}</h4><p>${K.length?`${(100*S[me].r).toFixed(0)}% of its 2025 sales are cars it shares, with ${plural(K.length,"other brand")}.`:"It shares no car with another brand at these settings."}</p><ul>${K.map(k=>`<li><b>${plural(k.l.length,"car")}</b>${esc(k.o)}<small>${k.l.map(g=>pairName(g,me,k.o)).join("; ")}</small></li>`).join("")}</ul><button type="button" class="btn" data-brand="${esc(me)}">Show every brand</button>`}
+let WEB=[];
+const lead=(g,b)=>g.filter(p=>p.b===b).sort((x,y)=>y.v25-x.v25)[0].s,pairName=(g,a,b)=>esc(lead(g,a)+" and "+lead(g,b));
+if(D.web){
+ const pick=(b,where)=>{$("fb").value=$("fb").value===b?"":b;drawFam();const e=$(where).querySelector(`[data-brand="${b}"]`);e&&e.focus({preventScroll:true})};
+ for(const i of ["web","bp"])$(i).addEventListener("click",e=>{const b=e.target.closest("[data-brand]");b&&pick(b.dataset.brand,i)});
+ $("web").addEventListener("keydown",e=>{const b=e.target.closest("[data-brand]");if(b&&(e.key==="Enter"||e.key===" ")){e.preventDefault();pick(b.dataset.brand,"web")}});
+ $("web").addEventListener("pointermove",e=>{const t=e.target.closest("[data-k]"),k=t&&WEB[t.dataset.k];if(!k){$("tip").hidden=true;return}
+  $("tip").innerHTML=`<b>${esc(k.a)} and ${esc(k.b)} share ${plural(k.l.length,"car")}</b>${k.l.map(g=>pairName(g,k.a,k.b)).join("<br>")}`;$("tip").hidden=false;const r=$("tip").getBoundingClientRect();$("tip").style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.clientX+14))+"px";$("tip").style.top=Math.max(8,e.clientY-r.height-12)+"px"});
+ $("web").addEventListener("pointerleave",()=>$("tip").hidden=true);
+ new ResizeObserver(()=>{if(view==="siblings")drawWeb()}).observe($("web"))}
 $("sliders").addEventListener("input",e=>{const k=e.target.id.slice(2);$("o-"+k).textContent=e.target.value;k==="cut"?cut=+e.target.value:w[k]=+e.target.value;if(!Object.values(w).some(Boolean))w.platform=5;FG=null;drawFam()});
 $("sreset").onclick=()=>{Object.assign(w,W0);cut=D.cut;for(const k in W0){$("w-"+k).value=W0[k];$("o-"+k).textContent=W0[k]}$("w-cut").value=cut;$("o-cut").textContent=cut;FG=null;drawFam()};
 /* plan */
